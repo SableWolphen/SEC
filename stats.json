@@ -360,9 +360,9 @@
         "rank": 1,
         "record": "10-1"
       },
-      "home_win_pct": 98.3,
+      "home_win_pct": 98.4,
       "source_url": "https://www.espn.com/college-football/game/_/gameId/401856760",
-      "updated_at": "2026-11-28T04:44:55Z"
+      "updated_at": "2026-11-28T18:58:08Z"
     },
     "2026-13-LOU-UK": {
       "away": {
@@ -373,9 +373,9 @@
         "rank": null,
         "record": "7-4"
       },
-      "home_win_pct": 35.6,
+      "home_win_pct": null,
       "source_url": "https://www.espn.com/college-football/game/_/gameId/401856761",
-      "updated_at": "2026-11-28T04:44:55Z"
+      "updated_at": "2026-11-28T18:58:08Z"
     },
     "2026-13-LSU-ARK": {
       "away": {
@@ -386,9 +386,9 @@
         "rank": null,
         "record": "4-7"
       },
-      "home_win_pct": 12.1,
+      "home_win_pct": null,
       "source_url": "https://www.espn.com/college-football/game/_/gameId/401856758",
-      "updated_at": "2026-11-28T04:44:55Z"
+      "updated_at": "2026-11-28T18:58:08Z"
     },
     "2026-13-OU-MIZ": {
       "away": {
@@ -399,9 +399,9 @@
         "rank": 23,
         "record": "7-4"
       },
-      "home_win_pct": 50.3,
+      "home_win_pct": 49.9,
       "source_url": "https://www.espn.com/college-football/game/_/gameId/401856763",
-      "updated_at": "2026-11-28T04:44:55Z"
+      "updated_at": "2026-11-28T18:58:08Z"
     },
     "2026-13-SC-CLEM": {
       "away": {
@@ -412,9 +412,9 @@
         "rank": null,
         "record": "7-4"
       },
-      "home_win_pct": 44.4,
+      "home_win_pct": 44.1,
       "source_url": "https://www.espn.com/college-football/game/_/gameId/401856764",
-      "updated_at": "2026-11-28T04:44:55Z"
+      "updated_at": "2026-11-28T18:58:08Z"
     },
     "2026-13-TENN-VAN": {
       "away": {
@@ -768,6 +768,6 @@
       "updated_at": "2026-11-03T18:27:40Z"
     }
   },
-  "generated_at": "2026-11-28T04:44:55Z",
+  "generated_at": "2026-11-28T18:58:08Z",
   "source": "ESPN public college football scoreboard and matchup predictor when provided"
 }
