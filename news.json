@@ -1,11 +1,142 @@
 {
-  "updated_at": "2026-11-28T11:53:40.736074Z",
-  "checked_at": "2026-11-28T11:53:40.736074Z",
+  "updated_at": "2026-11-28T20:11:08.487730Z",
+  "checked_at": "2026-11-28T20:11:08.487730Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "5f5f274a79aa1d1f",
+      "title": "Louisville top RB Isaac Brown hurts knee on opening kickoff",
+      "summary": "Louisville running back Isaac Brown, the team's leading rusher, suffered a knee injury on the opening kickoff against Kentucky and did not return to the game.",
+      "url": "https://www.espn.com/college-football/story/_/id/50623236/louisville-top-rb-isaac-brown-hurts-knee-opening-kickoff",
+      "source": "ESPN",
+      "published_at": "2026-11-28T18:51:26Z",
+      "sport": "football",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d6ed78c48ede1c64",
+      "title": "Florida QB Aaron Philo injured, exits in third quarter of win over Florida State",
+      "summary": "In the regular-season finale for both teams, Florida quarterback Aaron Philo was knocked out of the Gators' 26-10 win over Florida State in the third quarter after taking a hard hit following a run, and he was…",
+      "url": "https://www.espn.com/college-football/story/_/id/50616023/injured-florida-quarterback-aaron-philo-exits-3rd-quarter",
+      "source": "ESPN",
+      "published_at": "2026-11-28T17:28:50Z",
+      "sport": "football",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "9e81e3235ad35d5c",
+      "title": "Kalen DeBoer details what makes Rivalry Week so special",
+      "summary": "Alabama's DeBoer joins SEC Nation from Tuscaloosa ahead of the Iron Bowl to explain what makes this matchup special.",
+      "url": "https://www.espn.com/video/clip/_/id/50622460/kalen-deboer-details-makes-rivalry-week-special",
+      "source": "ESPN",
+      "published_at": "2026-11-28T17:25:30Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "910998a5d40fa0dd",
+      "title": "Russell sits down with Harper ahead of his first Iron Bowl",
+      "summary": "Keelon Russell tells SEC Network's Roman Harper how he handles the pressure of wearing #12 as Alabama's QB while discussing what he is learning about the rivalry with Auburn.",
+      "url": "https://www.espn.com/video/clip/_/id/50622459/russell-sits-harper-ahead-first-iron-bowl",
+      "source": "ESPN",
+      "published_at": "2026-11-28T17:24:34Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Auburn"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4098ddad60b0af1e",
+      "title": "SEC Nation crew previews the final SEC Championship game",
+      "summary": "SEC Nation's Paul Finebaum, Roman Harper, Tim Tebow, Chase Daniel and Matt Barrie break down what to expect from Texas and Georgia in the last conference championship.",
+      "url": "https://www.espn.com/video/clip/_/id/50622349/sec-nation-crew-previews-final-sec-championship-game",
+      "source": "ESPN",
+      "published_at": "2026-11-28T17:08:22Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b0c23725e790ac11",
+      "title": "McGee Essay: Thank You SEC",
+      "summary": "SEC Network's Ryan McGee curates a note appreciating the memories that teams around the conference have made this season.",
+      "url": "https://www.espn.com/video/clip/_/id/50622286/thank-sec",
+      "source": "ESPN",
+      "published_at": "2026-11-28T17:00:50Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "e51cdd5768907286",
+      "title": "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
+      "summary": "Kentucky will be without their leading running back against No. 19 Louisville, as CJ Baxter will not play due to an ankle injury, sources told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50620672/kentucky-rb-cj-baxter-play-vs-louisville-sources-say",
+      "source": "ESPN",
+      "published_at": "2026-11-28T16:51:57Z",
+      "sport": "football",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "01add779a48acef5",
+      "title": "Saturday Spin: Answering the questions with a Thanksgiving twist",
+      "summary": "The SEC Nation crew spins the wheel and answers questions regarding the outlook of SEC teams' seasons and what they should focus on to finish strong.",
+      "url": "https://www.espn.com/video/clip/_/id/50621884/answering-questions-thanksgiving-twist",
+      "source": "ESPN",
+      "published_at": "2026-11-28T16:31:40Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "7c4d9b774950c73a",
+      "title": "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot",
+      "summary": "Flaws and all, Texas grinded out its fifth win this season by 10 points or fewer, beating Texas A&M 16-6 to reach the SEC title game against Georgia.",
+      "url": "https://www.espn.com/college-football/story/_/id/50619461/texas-not-perfect-finds-way-again-win-texas-am",
+      "source": "ESPN",
+      "published_at": "2026-11-28T15:31:27Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas",
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2b3fc05ba90d4a7d",
+      "title": "Texas' jab at Texas A&M leads college football rivalry week trolls",
+      "summary": "The sport's annual showcase of some of its most intense rivalries did not disappoint in the postgame troll department.",
+      "url": "https://www.espn.com/college-football/story/_/id/50613517/college-football-rivalry-week-trolls",
+      "source": "ESPN",
+      "published_at": "2026-11-28T15:04:03Z",
+      "sport": "football",
+      "teams": [
+        "Texas",
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
     {
       "id": "68e00a0787acea04",
       "title": "Texas Longhorns vs. Texas A&M Aggies: Full Highlights",
@@ -21,34 +152,6 @@
       "breaking": false
     },
     {
-      "id": "7c4d9b774950c73a",
-      "title": "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot",
-      "summary": "Flaws and all, Texas grinded out its fifth win this season by 10 points or fewer, beating Texas A&M 16-6 on Friday night to reach the SEC title game against Georgia.",
-      "url": "https://www.espn.com/college-football/story/_/id/50619461/texas-not-perfect-finds-way-again-win-texas-am",
-      "source": "ESPN",
-      "published_at": "2026-11-28T06:56:47Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas",
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d6ed78c48ede1c64",
-      "title": "Florida QB Aaron Philo injured, exits in third quarter of win over Florida State",
-      "summary": "In the regular-season finale for both teams, Florida quarterback Aaron Philo was knocked out of the Gators' 26-10 win over the Florida State Seminoles in the third quarter after taking a hard hit following a…",
-      "url": "https://www.espn.com/college-football/story/_/id/50616023/injured-florida-quarterback-aaron-philo-exits-3rd-quarter",
-      "source": "ESPN",
-      "published_at": "2026-11-28T06:56:32Z",
-      "sport": "football",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": true
-    },
-    {
       "id": "6b651de7e64c3147",
       "title": "Greg Byrne shares wise words from Nick Saban, talks staffing process",
       "summary": "Bama AD Byrne says that Nick Saban taught him to constantly be evolving and he carries that into navigating the changing NIL landscape and hiring the right people.",
@@ -58,20 +161,6 @@
       "sport": "football",
       "teams": [
         "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2b3fc05ba90d4a7d",
-      "title": "Texas' jab at Texas A&M leads college football rivalry week trolls",
-      "summary": "The sport's annual showcase of some of its most intense rivalries did not disappoint in the postgame troll department.",
-      "url": "https://www.espn.com/college-football/story/_/id/50613517/college-football-rivalry-week-trolls",
-      "source": "ESPN",
-      "published_at": "2026-11-28T04:50:42Z",
-      "sport": "football",
-      "teams": [
-        "Texas",
-        "Texas A&M"
       ],
       "breaking": false
     },
@@ -125,21 +214,6 @@
       "teams": [
         "Tennessee",
         "Vanderbilt"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8966df5699aec227",
-      "title": "Mississippi State Bulldogs vs. Ole Miss Rebels: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50613782/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-28T00:56:27Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Mississippi State",
-        "Ole Miss"
       ],
       "breaking": false
     },
@@ -222,70 +296,6 @@
         "Georgia",
         "Mississippi State",
         "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3afe81b90aafec58",
-      "title": "Trinidad Chambliss discusses what it means to play for Ole Miss",
-      "summary": "After leading the Rebels to their fourth-straight Egg Bowl victory, Chambliss describes what it means to suit up for Ole Miss.",
-      "url": "https://www.espn.com/video/clip/_/id/50614025/trinidad-chambliss-discusses-means-play-ole-miss",
-      "source": "ESPN",
-      "published_at": "2026-11-27T20:59:44Z",
-      "sport": "football",
-      "teams": [
-        "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "672acee884687c9a",
-      "title": "Ole Miss hits infamous 'urinating dog' celly after final TD",
-      "summary": "New Video",
-      "url": "https://www.espn.com/video/clip/_/id/50613810/ole-miss-hits-infamous-urinating-dog-celly-final-td",
-      "source": "ESPN",
-      "published_at": "2026-11-27T20:46:14Z",
-      "sport": "football",
-      "teams": [
-        "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ba1e9ad57d93988c",
-      "title": "Future Headlines: Stein downs alma mater, Sellers ends Swinney era",
-      "summary": "SEC This Morning's Peter Burns and Chris Doering look into their crystal ball ahead of rivalry weekend and predict the conference will continue its impressive season.",
-      "url": "https://www.espn.com/video/clip/_/id/50612518/stein-downs-alma-mater-sellers-ends-swinney-era",
-      "source": "ESPN",
-      "published_at": "2026-11-27T17:18:28Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "0e6ac55763941c91",
-      "title": "Arkansas' David Oke helps feed the Fayetteville community",
-      "summary": "Monique Jones shares the mission of Squire Jehagen Outreach Center Food Pantry and discusses how Oke and other amazing volunteers help strengthen their community.",
-      "url": "https://www.espn.com/video/clip/_/id/50612430/arkansas-david-oke-helps-feed-fayetteville-community",
-      "source": "ESPN",
-      "published_at": "2026-11-27T17:18:15Z",
-      "sport": "football",
-      "teams": [
-        "Arkansas",
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "7e0aa5b2667a01b4",
-      "title": "How much margin for error does Texas have?",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50612381/how-much-margin-error-does-texas-have",
-      "source": "ESPN",
-      "published_at": "2026-11-27T16:53:36Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     },
