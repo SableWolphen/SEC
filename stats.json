@@ -354,67 +354,67 @@
     "2026-13-GATECH-UGA": {
       "away": {
         "rank": null,
-        "record": "3-8"
+        "record": "3-9"
       },
       "home": {
         "rank": 1,
-        "record": "10-1"
+        "record": "11-1"
       },
-      "home_win_pct": 98.4,
+      "home_win_pct": null,
       "source_url": "https://www.espn.com/college-football/game/_/gameId/401856760",
-      "updated_at": "2026-11-28T18:58:08Z"
+      "updated_at": "2026-11-29T03:45:22Z"
     },
     "2026-13-LOU-UK": {
       "away": {
         "rank": 19,
-        "record": "8-3"
+        "record": "8-4"
       },
       "home": {
         "rank": null,
-        "record": "7-4"
+        "record": "8-4"
       },
       "home_win_pct": null,
       "source_url": "https://www.espn.com/college-football/game/_/gameId/401856761",
-      "updated_at": "2026-11-28T18:58:08Z"
+      "updated_at": "2026-11-29T03:45:22Z"
     },
     "2026-13-LSU-ARK": {
       "away": {
         "rank": null,
-        "record": "6-5"
+        "record": "7-5"
       },
       "home": {
         "rank": null,
-        "record": "4-7"
+        "record": "4-8"
       },
       "home_win_pct": null,
       "source_url": "https://www.espn.com/college-football/game/_/gameId/401856758",
-      "updated_at": "2026-11-28T18:58:08Z"
+      "updated_at": "2026-11-29T03:45:22Z"
     },
     "2026-13-OU-MIZ": {
       "away": {
         "rank": 17,
-        "record": "7-4"
+        "record": "8-4"
       },
       "home": {
         "rank": 23,
-        "record": "7-4"
+        "record": "7-5"
       },
-      "home_win_pct": 49.9,
+      "home_win_pct": null,
       "source_url": "https://www.espn.com/college-football/game/_/gameId/401856763",
-      "updated_at": "2026-11-28T18:58:08Z"
+      "updated_at": "2026-11-29T03:45:22Z"
     },
     "2026-13-SC-CLEM": {
       "away": {
         "rank": null,
-        "record": "6-5"
+        "record": "6-6"
       },
       "home": {
         "rank": null,
-        "record": "7-4"
+        "record": "8-4"
       },
-      "home_win_pct": 44.1,
+      "home_win_pct": null,
       "source_url": "https://www.espn.com/college-football/game/_/gameId/401856764",
-      "updated_at": "2026-11-28T18:58:08Z"
+      "updated_at": "2026-11-29T03:45:22Z"
     },
     "2026-13-TENN-VAN": {
       "away": {
@@ -768,6 +768,6 @@
       "updated_at": "2026-11-03T18:27:40Z"
     }
   },
-  "generated_at": "2026-11-28T18:58:08Z",
+  "generated_at": "2026-11-29T03:45:22Z",
   "source": "ESPN public college football scoreboard and matchup predictor when provided"
 }
