@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T22:54:01.967482Z",
+  "updated_at": "2026-11-29T03:51:48.888028Z",
   "source": "ESPN",
   "sources_used": [
     "ESPN",
@@ -24,7 +24,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/333",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "6-2",
@@ -33,7 +33,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/333",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "42-21",
@@ -42,7 +42,7 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "ARK": {
@@ -53,7 +53,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/8",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "4-3",
@@ -62,7 +62,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/8",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "41-22",
@@ -71,7 +71,7 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "AUB": {
@@ -82,7 +82,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/2",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "4-3",
@@ -91,7 +91,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/2",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "42-22",
@@ -100,7 +100,7 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "FLA": {
@@ -111,7 +111,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/57",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "7-1",
@@ -120,7 +120,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/57",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "41-21",
@@ -129,18 +129,18 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "UGA": {
       "football": {
-        "overall": "10-1",
+        "overall": "11-1",
         "conference": null,
         "season": 2026,
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/61",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "6-2",
@@ -149,7 +149,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/61",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "53-14",
@@ -158,7 +158,7 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "UK": {
@@ -169,7 +169,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/96",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "4-3",
@@ -178,7 +178,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/96",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "33-23",
@@ -187,7 +187,7 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "LSU": {
@@ -198,7 +198,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/99",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "8-0",
@@ -207,7 +207,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/99",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "30-28",
@@ -216,7 +216,7 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "MISS": {
@@ -227,7 +227,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/145",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "6-1",
@@ -236,7 +236,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/145",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "41-23",
@@ -245,7 +245,7 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "MSST": {
@@ -256,7 +256,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/344",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "5-3",
@@ -265,7 +265,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/344",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "43-19",
@@ -274,18 +274,18 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "MIZ": {
       "football": {
-        "overall": "7-4",
+        "overall": "7-5",
         "conference": null,
         "season": 2026,
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/142",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "7-1",
@@ -294,7 +294,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/142",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "24-31",
@@ -303,18 +303,18 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "OU": {
       "football": {
-        "overall": "7-4",
+        "overall": "8-4",
         "conference": null,
         "season": 2026,
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/201",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "5-2",
@@ -323,7 +323,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/201",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "43-23",
@@ -332,18 +332,18 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "SC": {
       "football": {
-        "overall": "6-5",
+        "overall": "6-6",
         "conference": null,
         "season": 2026,
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/2579",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "6-1",
@@ -352,7 +352,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/2579",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "22-35",
@@ -361,18 +361,18 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "TENN": {
       "football": {
-        "overall": "9-2",
+        "overall": "10-2",
         "conference": null,
         "season": 2026,
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/2633",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "7-1",
@@ -381,7 +381,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/2633",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "38-22",
@@ -390,7 +390,7 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "TEX": {
@@ -401,7 +401,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/251",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "8-0",
@@ -410,7 +410,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/251",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "46-15",
@@ -419,7 +419,7 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "TAMU": {
@@ -430,7 +430,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/245",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "7-1",
@@ -439,7 +439,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/245",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "41-16",
@@ -448,18 +448,18 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     },
     "VAN": {
       "football": {
-        "overall": "4-7",
+        "overall": "4-8",
         "conference": null,
         "season": 2026,
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/college-football/team/_/id/238",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "basketball": {
         "overall": "8-0",
@@ -468,7 +468,7 @@
         "scope": "Season",
         "source": "ESPN",
         "source_url": "https://www.espn.com/mens-college-basketball/team/_/id/238",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       },
       "baseball": {
         "overall": "33-25",
@@ -477,7 +477,7 @@
         "scope": "Final 2026 season",
         "source": "SEC",
         "source_url": "https://www.secsports.com/standings/baseball",
-        "verified_at": "2026-11-28T22:54:01.967482Z"
+        "verified_at": "2026-11-29T03:51:48.888028Z"
       }
     }
   },
