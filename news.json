@@ -1,18 +1,32 @@
 {
-  "updated_at": "2026-11-29T01:20:17.198210Z",
-  "checked_at": "2026-11-29T01:20:17.198210Z",
+  "updated_at": "2026-11-29T08:52:35.287942Z",
+  "checked_at": "2026-11-29T08:52:35.287942Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "4498aa09d57c9ef5",
-      "title": "Georgia Tech Yellow Jackets vs. Georgia Bulldogs: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50627064/full-highlights",
+      "id": "b76ae71af4733a68",
+      "title": "Faizon Brandon rejoined Vols for trip home after hospital visit for knee injury",
+      "summary": "Tennessee backup quarterback Faizon Brandon was taken by ambulance to a hospital after injuring his knee Saturday against Vanderbilt, but returned to travel back to Knoxville with the team.",
+      "url": "https://www.espn.com/college-football/story/_/id/50628337/vols-qb-faizon-brandon-taken-hospital-knee-injury",
       "source": "ESPN",
-      "published_at": "2026-11-29T01:13:12Z",
+      "published_at": "2026-11-29T07:46:06Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee",
+        "Vanderbilt"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "1ce7ded48f05a4a3",
+      "title": "Oregon State Beavers vs. Fresno State Bulldogs: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50630313/full-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-29T07:15:34Z",
       "sport": "football",
       "teams": [
         "Georgia"
@@ -20,12 +34,54 @@
       "breaking": false
     },
     {
-      "id": "08303dfe0bf007c4",
-      "title": "Gunner Stockton on No. 1 Georgia's statement win vs. Georgia Tech",
-      "summary": "After stacking 233 passing yards and accounting for five touchdowns, Stockton reflects on his senior campaign emotions as he shifts focus to the SEC title matchup against Texas.",
-      "url": "https://www.espn.com/video/clip/_/id/50627698/gunner-stockton-no-1-georgia-statement-win-vs-georgia-tech",
+      "id": "95b45ff6673e8cf5",
+      "title": "Arizona State Sun Devils vs. Arizona Wildcats: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50630125/full-highlights",
       "source": "ESPN",
-      "published_at": "2026-11-29T01:05:19Z",
+      "published_at": "2026-11-29T07:15:28Z",
+      "sport": "football",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "da9de8de54309994",
+      "title": "Alabama's CFP hopes in peril after shocking loss to Auburn",
+      "summary": "No. 6 Alabama potentially got knocked out of the College Football Playoff with a 30-23 loss to Auburn in the rivalry game known as the Iron Bowl on Saturday night.",
+      "url": "https://www.espn.com/college-football/story/_/id/50629482/alabama-cfp-hopes-peril-shocking-loss-auburn",
+      "source": "ESPN",
+      "published_at": "2026-11-29T07:00:13Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Auburn"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "69af1cac55ee770e",
+      "title": "Beckham Black, No. 1 overall prospect in senior class, commits to Texas",
+      "summary": "Beckham Black, the No. 1 overall prospect in the senior class who took visits to Texas, Arkansas, Georgetown, Florida, North Carolina and USC, announced a commitment to the Longhorns Saturday, telling ESPN \"I…",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50628422/no-1-overall-senior-prospect-beckham-black-commits-texas",
+      "source": "ESPN",
+      "published_at": "2026-11-29T06:42:03Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas",
+        "Florida",
+        "Texas"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "8e41357fb085edb3",
+      "title": "Looking ahead to the SEC Championship by looking back at past play",
+      "summary": "SEC Network's Chris Doering and Benjamin Watson use the past to preview the SEC Championship between No. 1 Georgia and No. 3 Texas and name key factors for success.",
+      "url": "https://www.espn.com/video/clip/_/id/50630171/looking-ahead-sec-championship-looking-back-play",
+      "source": "ESPN",
+      "published_at": "2026-11-29T06:30:02Z",
       "sport": "football",
       "teams": [
         "Georgia",
@@ -34,43 +90,178 @@
       "breaking": false
     },
     {
-      "id": "691b398a7a1c8f26",
-      "title": "Oklahoma Sooners vs. Missouri Tigers: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50627577/full-highlights",
+      "id": "faface3675f485a5",
+      "title": "Vols close in on hosting CFP game at Neyland with win over Vandy",
+      "summary": "Tennessee took a big step toward hosting a College Football Playoff game by beating Vanderbilt on Saturday night.",
+      "url": "https://www.espn.com/college-football/story/_/id/50629155/vols-close-hosting-cfp-game-neyland-win-vandy",
       "source": "ESPN",
-      "published_at": "2026-11-29T01:02:12Z",
+      "published_at": "2026-11-29T06:27:48Z",
       "sport": "football",
       "teams": [
-        "Missouri",
-        "Oklahoma"
+        "Tennessee",
+        "Vanderbilt"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "74f336e647af8286",
+      "title": "Golesh soaks in historical Iron Bowl win, calls Brown a warrior",
+      "summary": "Alex Golesh is flushed with emotion as he cherishes Auburn's first Iron Bowl win in Bryant-Denny Stadium since 2010 while he praises the \"Auburn man\" mentality of QB Byrum Brown.",
+      "url": "https://www.espn.com/video/clip/_/id/50629656/golesh-soaks-historical-iron-bowl-win-calls-brown-warrior",
+      "source": "ESPN",
+      "published_at": "2026-11-29T06:22:29Z",
+      "sport": "football",
+      "teams": [
+        "Auburn"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0deebc317256c11e",
+      "title": "SEC College Football Playoff contender updated projections",
+      "summary": "The SEC Football Final crew takes a look at the updated possibilities for SEC contenders to make the CFP, including an adjusted projection for No. 6 Alabama.",
+      "url": "https://www.espn.com/video/clip/_/id/50630180/sec-college-football-playoff-contender-updated-projections",
+      "source": "ESPN",
+      "published_at": "2026-11-29T06:20:46Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "17a7ab0cb68700a7",
+      "title": "A dive into the separating factors that fueled Auburn's Iron Bowl win",
+      "summary": "The SEC Football Final crew analyzes No. 6 Alabama and Auburn's performances as they point to a tone-setting open drive, opportunistic plays and discipline as influential factors.",
+      "url": "https://www.espn.com/video/clip/_/id/50630172/a-dive-separating-factors-fueled-auburn-iron-bowl-win",
+      "source": "ESPN",
+      "published_at": "2026-11-29T06:13:45Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Auburn"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9214ce1314251924",
+      "title": "Auburn Tigers vs. Alabama Crimson Tide: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50629370/full-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-29T05:03:47Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Auburn"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5b4b373fb1423eab",
+      "title": "QB Byrum Brown spotlights Auburn's will to win, driven mentality",
+      "summary": "After completing eight of 11 passes and rushing for 127 yards for a total of three TDs to help the Tigers stun No. 6 Alabama, Brown reflects on his team's determination to execute.",
+      "url": "https://www.espn.com/video/clip/_/id/50629669/qb-byrum-brown-spotlights-auburn-win-driven-mentality",
+      "source": "ESPN",
+      "published_at": "2026-11-29T05:02:01Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Auburn"
       ],
       "breaking": false
     },
     {
       "id": "2b3fc05ba90d4a7d",
-      "title": "Texas' jab at Texas A&M leads college football rivalry week trolls",
+      "title": "Auburn's jab at Alabama leads college football rivalry week trolls",
       "summary": "The sport's annual showcase of some of its most intense rivalries did not disappoint in the postgame troll department.",
       "url": "https://www.espn.com/college-football/story/_/id/50613517/college-football-rivalry-week-trolls",
       "source": "ESPN",
-      "published_at": "2026-11-29T00:40:40Z",
+      "published_at": "2026-11-29T04:58:36Z",
       "sport": "football",
       "teams": [
-        "Texas",
-        "Texas A&M"
+        "Alabama",
+        "Auburn"
       ],
       "breaking": false
     },
     {
-      "id": "7aa72a0fef8a3721",
-      "title": "South Carolina Gamecocks vs. Clemson Tigers: Full Highlights",
+      "id": "61eef4b34c258b22",
+      "title": "Auburn wins Iron Bowl with upset victory over Alabama",
       "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50626739/full-highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50629445/auburn-wins-iron-bowl-upset-victory-alabama",
       "source": "ESPN",
-      "published_at": "2026-11-29T00:14:34Z",
+      "published_at": "2026-11-29T04:34:17Z",
       "sport": "football",
       "teams": [
-        "South Carolina"
+        "Alabama",
+        "Auburn"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "72c53f19b4f1ff05",
+      "title": "Tennessee Volunteers vs. Vanderbilt Commodores: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50629099/full-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-29T04:02:42Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee",
+        "Vanderbilt"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3d47e714c931898c",
+      "title": "South Carolina State Bulldogs vs. Duquesne Dukes: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50628698/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-29T02:56:41Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c34f7f962bde7dda",
+      "title": "Dallas Crusaders vs. Abilene Christian Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50628650/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-29T02:52:39Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "616734bfaad6529c",
+      "title": "Bethune-Cookman Wildcats vs. San Francisco Dons: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50628378/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-29T02:22:29Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0d19b0d9a9e670fb",
+      "title": "Toccoa Falls Eagles vs. Middle Tennessee Blue Raiders: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50627810/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-29T01:20:16Z",
+      "sport": "basketball",
+      "teams": [
+        "Tennessee"
       ],
       "breaking": false
     },
@@ -82,33 +273,6 @@
       "source": "ESPN",
       "published_at": "2026-11-29T00:01:09Z",
       "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9e371dc2ace57aa8",
-      "title": "Tennessee Tech Golden Eagles vs. Eastern Kentucky Colonels: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50626445/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-28T23:31:36Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky",
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d9960cadf26cbe30",
-      "title": "Western Illinois Leathernecks vs. Weber State Wildcats: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50626325/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-28T23:19:12Z",
-      "sport": "football",
       "teams": [
         "Kentucky"
       ],
