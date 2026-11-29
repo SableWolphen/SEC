@@ -1,71 +1,31 @@
 {
-  "updated_at": "2026-11-28T20:11:08.487730Z",
-  "checked_at": "2026-11-28T20:11:08.487730Z",
+  "updated_at": "2026-11-29T01:20:17.198210Z",
+  "checked_at": "2026-11-29T01:20:17.198210Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "5f5f274a79aa1d1f",
-      "title": "Louisville top RB Isaac Brown hurts knee on opening kickoff",
-      "summary": "Louisville running back Isaac Brown, the team's leading rusher, suffered a knee injury on the opening kickoff against Kentucky and did not return to the game.",
-      "url": "https://www.espn.com/college-football/story/_/id/50623236/louisville-top-rb-isaac-brown-hurts-knee-opening-kickoff",
+      "id": "4498aa09d57c9ef5",
+      "title": "Georgia Tech Yellow Jackets vs. Georgia Bulldogs: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50627064/full-highlights",
       "source": "ESPN",
-      "published_at": "2026-11-28T18:51:26Z",
+      "published_at": "2026-11-29T01:13:12Z",
       "sport": "football",
       "teams": [
-        "Kentucky"
+        "Georgia"
       ],
       "breaking": false
     },
     {
-      "id": "d6ed78c48ede1c64",
-      "title": "Florida QB Aaron Philo injured, exits in third quarter of win over Florida State",
-      "summary": "In the regular-season finale for both teams, Florida quarterback Aaron Philo was knocked out of the Gators' 26-10 win over Florida State in the third quarter after taking a hard hit following a run, and he was…",
-      "url": "https://www.espn.com/college-football/story/_/id/50616023/injured-florida-quarterback-aaron-philo-exits-3rd-quarter",
+      "id": "08303dfe0bf007c4",
+      "title": "Gunner Stockton on No. 1 Georgia's statement win vs. Georgia Tech",
+      "summary": "After stacking 233 passing yards and accounting for five touchdowns, Stockton reflects on his senior campaign emotions as he shifts focus to the SEC title matchup against Texas.",
+      "url": "https://www.espn.com/video/clip/_/id/50627698/gunner-stockton-no-1-georgia-statement-win-vs-georgia-tech",
       "source": "ESPN",
-      "published_at": "2026-11-28T17:28:50Z",
-      "sport": "football",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": true
-    },
-    {
-      "id": "9e81e3235ad35d5c",
-      "title": "Kalen DeBoer details what makes Rivalry Week so special",
-      "summary": "Alabama's DeBoer joins SEC Nation from Tuscaloosa ahead of the Iron Bowl to explain what makes this matchup special.",
-      "url": "https://www.espn.com/video/clip/_/id/50622460/kalen-deboer-details-makes-rivalry-week-special",
-      "source": "ESPN",
-      "published_at": "2026-11-28T17:25:30Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "910998a5d40fa0dd",
-      "title": "Russell sits down with Harper ahead of his first Iron Bowl",
-      "summary": "Keelon Russell tells SEC Network's Roman Harper how he handles the pressure of wearing #12 as Alabama's QB while discussing what he is learning about the rivalry with Auburn.",
-      "url": "https://www.espn.com/video/clip/_/id/50622459/russell-sits-harper-ahead-first-iron-bowl",
-      "source": "ESPN",
-      "published_at": "2026-11-28T17:24:34Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4098ddad60b0af1e",
-      "title": "SEC Nation crew previews the final SEC Championship game",
-      "summary": "SEC Nation's Paul Finebaum, Roman Harper, Tim Tebow, Chase Daniel and Matt Barrie break down what to expect from Texas and Georgia in the last conference championship.",
-      "url": "https://www.espn.com/video/clip/_/id/50622349/sec-nation-crew-previews-final-sec-championship-game",
-      "source": "ESPN",
-      "published_at": "2026-11-28T17:08:22Z",
+      "published_at": "2026-11-29T01:05:19Z",
       "sport": "football",
       "teams": [
         "Georgia",
@@ -74,52 +34,16 @@
       "breaking": false
     },
     {
-      "id": "b0c23725e790ac11",
-      "title": "McGee Essay: Thank You SEC",
-      "summary": "SEC Network's Ryan McGee curates a note appreciating the memories that teams around the conference have made this season.",
-      "url": "https://www.espn.com/video/clip/_/id/50622286/thank-sec",
+      "id": "691b398a7a1c8f26",
+      "title": "Oklahoma Sooners vs. Missouri Tigers: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50627577/full-highlights",
       "source": "ESPN",
-      "published_at": "2026-11-28T17:00:50Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "e51cdd5768907286",
-      "title": "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-      "summary": "Kentucky will be without their leading running back against No. 19 Louisville, as CJ Baxter will not play due to an ankle injury, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50620672/kentucky-rb-cj-baxter-play-vs-louisville-sources-say",
-      "source": "ESPN",
-      "published_at": "2026-11-28T16:51:57Z",
+      "published_at": "2026-11-29T01:02:12Z",
       "sport": "football",
       "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "01add779a48acef5",
-      "title": "Saturday Spin: Answering the questions with a Thanksgiving twist",
-      "summary": "The SEC Nation crew spins the wheel and answers questions regarding the outlook of SEC teams' seasons and what they should focus on to finish strong.",
-      "url": "https://www.espn.com/video/clip/_/id/50621884/answering-questions-thanksgiving-twist",
-      "source": "ESPN",
-      "published_at": "2026-11-28T16:31:40Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "7c4d9b774950c73a",
-      "title": "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot",
-      "summary": "Flaws and all, Texas grinded out its fifth win this season by 10 points or fewer, beating Texas A&M 16-6 to reach the SEC title game against Georgia.",
-      "url": "https://www.espn.com/college-football/story/_/id/50619461/texas-not-perfect-finds-way-again-win-texas-am",
-      "source": "ESPN",
-      "published_at": "2026-11-28T15:31:27Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas",
-        "Texas A&M"
+        "Missouri",
+        "Oklahoma"
       ],
       "breaking": false
     },
@@ -129,7 +53,7 @@
       "summary": "The sport's annual showcase of some of its most intense rivalries did not disappoint in the postgame troll department.",
       "url": "https://www.espn.com/college-football/story/_/id/50613517/college-football-rivalry-week-trolls",
       "source": "ESPN",
-      "published_at": "2026-11-28T15:04:03Z",
+      "published_at": "2026-11-29T00:40:40Z",
       "sport": "football",
       "teams": [
         "Texas",
@@ -138,164 +62,55 @@
       "breaking": false
     },
     {
-      "id": "68e00a0787acea04",
-      "title": "Texas Longhorns vs. Texas A&M Aggies: Full Highlights",
+      "id": "7aa72a0fef8a3721",
+      "title": "South Carolina Gamecocks vs. Clemson Tigers: Full Highlights",
       "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50618515/full-highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50626739/full-highlights",
       "source": "ESPN",
-      "published_at": "2026-11-28T07:24:04Z",
+      "published_at": "2026-11-29T00:14:34Z",
       "sport": "football",
       "teams": [
-        "Texas",
-        "Texas A&M"
+        "South Carolina"
       ],
       "breaking": false
     },
     {
-      "id": "6b651de7e64c3147",
-      "title": "Greg Byrne shares wise words from Nick Saban, talks staffing process",
-      "summary": "Bama AD Byrne says that Nick Saban taught him to constantly be evolving and he carries that into navigating the changing NIL landscape and hiring the right people.",
-      "url": "https://www.espn.com/video/clip/_/id/50619408/greg-byrne-shares-wise-words-nick-saban-talks-staffing-process",
+      "id": "3ece2ecab0537664",
+      "title": "Weber State Wildcats vs. CSU Fullerton Titans: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50626886/game-highlights",
       "source": "ESPN",
-      "published_at": "2026-11-28T06:10:54Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "55ab69162d9dfc41",
-      "title": "Steve Sarkisian praises Texas' resilience, looks to SEC title game",
-      "summary": "After clinching a spot in the SEC Championship, Sarkisian reflects on the No. 3 Longhorns' determination through adversity as he looks ahead to adjust for the conference title.",
-      "url": "https://www.espn.com/video/clip/_/id/50618646/steve-sarkisian-praises-texas-resilience-looks-sec-title-game",
-      "source": "ESPN",
-      "published_at": "2026-11-28T04:27:38Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4547f29da0d7e176",
-      "title": "Tim Tebow reveals 'welcome to the rivalry moment' from time as a Gator",
-      "summary": "Tebow discusses the historical friction within the Florida State vs. Florida rivalry through a few standout personal experiences from his time as a player.",
-      "url": "https://www.espn.com/video/clip/_/id/50617539/tim-tebow-reveals-welcome-rivalry-moment-gator",
-      "source": "ESPN",
-      "published_at": "2026-11-28T02:39:41Z",
-      "sport": "football",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "18670aa52124624a",
-      "title": "Lauren Sisler highlights what's at stake in the Governor's Cup",
-      "summary": "ESPN's Sisler emphasizes the significance of the No. 19 Louisville vs. Kentucky rivalry while revisiting Will Stein's perspective through his collegiate experience.",
-      "url": "https://www.espn.com/video/clip/_/id/50617024/lauren-sisler-highlights-stake-governor-cup",
-      "source": "ESPN",
-      "published_at": "2026-11-28T01:39:58Z",
-      "sport": "football",
+      "published_at": "2026-11-29T00:01:09Z",
+      "sport": "basketball",
       "teams": [
         "Kentucky"
       ],
       "breaking": false
     },
     {
-      "id": "9c9025340a7372d4",
-      "title": "Taylor Davis reviews Vols' 'reinvented identity', Vandy's young talent",
-      "summary": "ESPN's Davis highlights the new aspects that are drawing attention within No. 5 Tennessee as she discusses Vanderbilt's young quarterback Jared Curtis.",
-      "url": "https://www.espn.com/video/clip/_/id/50616902/taylor-davis-reviews-vols-reinvented-identity-vandy-young-talent",
-      "source": "ESPN",
-      "published_at": "2026-11-28T01:16:41Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee",
-        "Vanderbilt"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8ed77994540dba65",
-      "title": "Florida Gators vs. Florida State Seminoles: Full Highlights",
+      "id": "9e371dc2ace57aa8",
+      "title": "Tennessee Tech Golden Eagles vs. Eastern Kentucky Colonels: Game Highlights",
       "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50616576/full-highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50626445/game-highlights",
       "source": "ESPN",
-      "published_at": "2026-11-28T00:55:08Z",
-      "sport": "football",
+      "published_at": "2026-11-28T23:31:36Z",
+      "sport": "basketball",
       "teams": [
-        "Florida"
+        "Kentucky",
+        "Tennessee"
       ],
       "breaking": false
     },
     {
-      "id": "b6f7351ba86d8323",
-      "title": "Florida Gators vs. Florida State Seminoles: Full Highlights",
+      "id": "d9960cadf26cbe30",
+      "title": "Western Illinois Leathernecks vs. Weber State Wildcats: Full Highlights",
       "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50616567/full-highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50626325/full-highlights",
       "source": "ESPN",
-      "published_at": "2026-11-28T00:52:44Z",
+      "published_at": "2026-11-28T23:19:12Z",
       "sport": "football",
       "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "00f21f7d1979f7c1",
-      "title": "Florida Gators vs. Florida State Seminoles: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50616347/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-28T00:10:55Z",
-      "sport": "football",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "19e762ce15010dce",
-      "title": "Matt Barrie analyzes the weight of upcoming Iron Bowl, CFP rankings",
-      "summary": "ESPN's Barrie previews rivalry week's primetime matchup between No. 6 Alabama and Auburn, illustrating the significance of the competition before diving into CFP rankings.",
-      "url": "https://www.espn.com/video/clip/_/id/50615793/matt-barrie-analyzes-weight-upcoming-iron-bowl-cfp-rankings",
-      "source": "ESPN",
-      "published_at": "2026-11-27T23:21:11Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "75081f65278f9022",
-      "title": "Taylor Hicks explains new song 'Iron Bowl Dreams'",
-      "summary": "Alabama singer Hicks joins The Paul Finebaum Show to discuss the backstory of his new single and how it could bring Auburn and Crimson Tide fans together.",
-      "url": "https://www.espn.com/video/clip/_/id/50615613/taylor-hicks-explains-new-song-iron-bowl-dreams",
-      "source": "ESPN",
-      "published_at": "2026-11-27T23:01:42Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d6e709dbc427da23",
-      "title": "Mississippi State Bulldogs vs. Ole Miss Rebels: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50615121/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-27T22:30:08Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Mississippi State",
-        "Ole Miss"
+        "Kentucky"
       ],
       "breaking": false
     },
