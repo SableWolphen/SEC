@@ -1,24 +1,117 @@
 {
-  "updated_at": "2026-11-29T08:52:35.287942Z",
-  "checked_at": "2026-11-29T08:52:35.287942Z",
+  "updated_at": "2026-11-29T17:54:58.645159Z",
+  "checked_at": "2026-11-29T17:54:58.645159Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "b76ae71af4733a68",
-      "title": "Faizon Brandon rejoined Vols for trip home after hospital visit for knee injury",
-      "summary": "Tennessee backup quarterback Faizon Brandon was taken by ambulance to a hospital after injuring his knee Saturday against Vanderbilt, but returned to travel back to Knoxville with the team.",
-      "url": "https://www.espn.com/college-football/story/_/id/50628337/vols-qb-faizon-brandon-taken-hospital-knee-injury",
+      "id": "606a3509442ced87",
+      "title": "Saturday Stud: Benjamin Watson earns season champion title",
+      "summary": "The SEC Now crew crown Watson as Saturday Stud season champion as they take a look back at the top three plays and moments from Week 13.",
+      "url": "https://www.espn.com/video/clip/_/id/50634289/benjamin-watson-earns-season-champion-title",
       "source": "ESPN",
-      "published_at": "2026-11-29T07:46:06Z",
+      "published_at": "2026-11-29T17:49:15Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "8c6c91ff8c6628ee",
+      "title": "Georgia, Notre Dame, Texas favorites to win CFP championship",
+      "summary": "Georgia, Notre Dame and Texas are the three favorites to win the national championship. But first, the Bulldogs and Longhorns will meet in the SEC title game.",
+      "url": "https://www.espn.com/college-football/story/_/id/50634059/georgia-notre-dame-texas-favorites-win-cfp-championship",
+      "source": "ESPN",
+      "published_at": "2026-11-29T17:44:17Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "309ee13a42dca4d8",
+      "title": "New Mexico State fires coach Tony Sanchez after 3 losing seasons",
+      "summary": "New Mexico State has fired coach Tony Sanchez, as the former Aggies wide receiver failed to post a winning season in his three years at the helm.",
+      "url": "https://www.espn.com/college-football/story/_/id/50632749/sources-new-mexico-state-fires-tony-sanchez-coach",
+      "source": "ESPN",
+      "published_at": "2026-11-29T17:35:43Z",
+      "sport": "football",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "69af1cac55ee770e",
+      "title": "Beckham Black, No. 1 overall prospect in senior class, commits to Texas",
+      "summary": "Beckham Black, the No. 1 overall prospect in the senior class who took visits to Texas, Arkansas, Georgetown, Florida, North Carolina and USC, announced a commitment to the Longhorns, telling ESPN \"I was born…",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50628422/no-1-overall-senior-prospect-beckham-black-commits-texas",
+      "source": "ESPN",
+      "published_at": "2026-11-29T16:39:35Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas",
+        "Florida",
+        "Texas"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "faface3675f485a5",
+      "title": "Tennessee closes in on hosting CFP game at Neyland with win over Vanderbilt",
+      "summary": "Tennessee took a big step toward hosting a College Football Playoff game by beating Vanderbilt on Saturday night.",
+      "url": "https://www.espn.com/college-football/story/_/id/50629155/vols-close-hosting-cfp-game-neyland-win-vandy",
+      "source": "ESPN",
+      "published_at": "2026-11-29T15:27:01Z",
       "sport": "football",
       "teams": [
         "Tennessee",
         "Vanderbilt"
       ],
-      "breaking": true
+      "breaking": false
+    },
+    {
+      "id": "0deebc317256c11e",
+      "title": "SEC College Football Playoff contender updated projections",
+      "summary": "The SEC Football Final crew takes a look at the updated possibilities for SEC contenders to make the CFP, including an adjusted projection for No. 6 Alabama.",
+      "url": "https://www.espn.com/video/clip/_/id/50630180/sec-college-football-playoff-contender-updated-projections",
+      "source": "ESPN",
+      "published_at": "2026-11-29T14:57:06Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "88a89dc859c67d01",
+      "title": "Heather Dinich: Alabama's CFP chances are 'dire at best'",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50632020/alabama-cfp-chances-dire-best",
+      "source": "ESPN",
+      "published_at": "2026-11-29T13:27:36Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "da9de8de54309994",
+      "title": "Alabama's CFP hopes in peril after shocking loss to Auburn",
+      "summary": "No. 6 Alabama potentially got knocked out of the College Football Playoff with a 30-23 loss to Auburn.",
+      "url": "https://www.espn.com/college-football/story/_/id/50629482/alabama-cfp-hopes-peril-shocking-loss-auburn",
+      "source": "ESPN",
+      "published_at": "2026-11-29T13:11:43Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Auburn"
+      ],
+      "breaking": false
     },
     {
       "id": "1ce7ded48f05a4a3",
@@ -47,35 +140,6 @@
       "breaking": false
     },
     {
-      "id": "da9de8de54309994",
-      "title": "Alabama's CFP hopes in peril after shocking loss to Auburn",
-      "summary": "No. 6 Alabama potentially got knocked out of the College Football Playoff with a 30-23 loss to Auburn in the rivalry game known as the Iron Bowl on Saturday night.",
-      "url": "https://www.espn.com/college-football/story/_/id/50629482/alabama-cfp-hopes-peril-shocking-loss-auburn",
-      "source": "ESPN",
-      "published_at": "2026-11-29T07:00:13Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "69af1cac55ee770e",
-      "title": "Beckham Black, No. 1 overall prospect in senior class, commits to Texas",
-      "summary": "Beckham Black, the No. 1 overall prospect in the senior class who took visits to Texas, Arkansas, Georgetown, Florida, North Carolina and USC, announced a commitment to the Longhorns Saturday, telling ESPN \"I…",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50628422/no-1-overall-senior-prospect-beckham-black-commits-texas",
-      "source": "ESPN",
-      "published_at": "2026-11-29T06:42:03Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas",
-        "Florida",
-        "Texas"
-      ],
-      "breaking": true
-    },
-    {
       "id": "8e41357fb085edb3",
       "title": "Looking ahead to the SEC Championship by looking back at past play",
       "summary": "SEC Network's Chris Doering and Benjamin Watson use the past to preview the SEC Championship between No. 1 Georgia and No. 3 Texas and name key factors for success.",
@@ -90,20 +154,6 @@
       "breaking": false
     },
     {
-      "id": "faface3675f485a5",
-      "title": "Vols close in on hosting CFP game at Neyland with win over Vandy",
-      "summary": "Tennessee took a big step toward hosting a College Football Playoff game by beating Vanderbilt on Saturday night.",
-      "url": "https://www.espn.com/college-football/story/_/id/50629155/vols-close-hosting-cfp-game-neyland-win-vandy",
-      "source": "ESPN",
-      "published_at": "2026-11-29T06:27:48Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee",
-        "Vanderbilt"
-      ],
-      "breaking": false
-    },
-    {
       "id": "74f336e647af8286",
       "title": "Golesh soaks in historical Iron Bowl win, calls Brown a warrior",
       "summary": "Alex Golesh is flushed with emotion as he cherishes Auburn's first Iron Bowl win in Bryant-Denny Stadium since 2010 while he praises the \"Auburn man\" mentality of QB Byrum Brown.",
@@ -113,19 +163,6 @@
       "sport": "football",
       "teams": [
         "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0deebc317256c11e",
-      "title": "SEC College Football Playoff contender updated projections",
-      "summary": "The SEC Football Final crew takes a look at the updated possibilities for SEC contenders to make the CFP, including an adjusted projection for No. 6 Alabama.",
-      "url": "https://www.espn.com/video/clip/_/id/50630180/sec-college-football-playoff-contender-updated-projections",
-      "source": "ESPN",
-      "published_at": "2026-11-29T06:20:46Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
       ],
       "breaking": false
     },
@@ -246,32 +283,6 @@
       "url": "https://www.espn.com/video/clip/_/id/50628378/game-highlights",
       "source": "ESPN",
       "published_at": "2026-11-29T02:22:29Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0d19b0d9a9e670fb",
-      "title": "Toccoa Falls Eagles vs. Middle Tennessee Blue Raiders: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50627810/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T01:20:16Z",
-      "sport": "basketball",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3ece2ecab0537664",
-      "title": "Weber State Wildcats vs. CSU Fullerton Titans: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50626886/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T00:01:09Z",
       "sport": "basketball",
       "teams": [
         "Kentucky"
