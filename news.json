@@ -1,11 +1,247 @@
 {
-  "updated_at": "2026-11-30T09:54:19.930921Z",
-  "checked_at": "2026-11-30T09:54:19.930921Z",
+  "updated_at": "2026-11-30T23:26:00.170310Z",
+  "checked_at": "2026-11-30T23:26:00.170310Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "351e90dc8f12d076",
+      "title": "Shane Beamer to return as South Carolina's coach in 2027",
+      "summary": "South Carolina coach Shane Beamer will return in 2027, the school's athletic director announced in a letter Monday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50648253/shane-beamer-return-south-carolina-coach-2027",
+      "source": "ESPN",
+      "published_at": "2026-11-30T23:21:14Z",
+      "sport": "football",
+      "teams": [
+        "South Carolina"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "457df6b82a85f6dc",
+      "title": "Sources: Texas A&M targeting Mike Norvell to be new offensive coordinator",
+      "summary": "Texas A&M coach Mike Elko is targeting Mike Norvell to become his new offensive coordinator, sources told ESPN's Pete Thamel on Monday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50648134/sources-texas-targeting-mike-norvell-new-oc",
+      "source": "ESPN",
+      "published_at": "2026-11-30T23:20:00Z",
+      "sport": "football",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "38bb8bda7f94bc57",
+      "title": "Georgia's Smart breaks down how Sarkisian's offense helps Texas",
+      "summary": "Looking ahead to face the Longhorns in the SEC Championship, Kirby Smart explains what makes Steve Sarkisian's offense so effective and why he expects the Bulldogs to continue their explosive starts.",
+      "url": "https://www.espn.com/video/clip/_/id/50647877/georgia-smart-breaks-how-sarkisian-offense-helps-texas",
+      "source": "ESPN",
+      "published_at": "2026-11-30T22:22:55Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0777aa7a12d043c3",
+      "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 4",
+      "summary": "Houston stays No. 1, Texas joins top-5 and Louisville makes a big jump in the latest Top-25 AP men's basketball poll.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50639322/ap-mens-top-25-poll-reaction-week-4",
+      "source": "ESPN",
+      "published_at": "2026-11-30T19:04:25Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "4903ca7ed2cdbf28",
+      "title": "SW Adventist Knights vs. Texas A&M-CC Islanders: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50646685/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-30T18:50:23Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "df560b3ad8c07a58",
+      "title": "Could LSU really get kicked out of the SEC? Everything you need to know",
+      "summary": "The long-simmering feud between the SEC and LSU could come to a head this week. Here's where things stand now.",
+      "url": "https://www.espn.com/college-football/story/_/id/50640254/lsu-sec-fight-kicked-explained",
+      "source": "ESPN",
+      "published_at": "2026-11-30T18:50:11Z",
+      "sport": "football",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "df560b3ad8c07a58",
+      "title": "Could LSU really get kicked out of the SEC? Everything you need to know",
+      "summary": "The long-simmering feud between the SEC and LSU could come to a head this week. Here's where things stand now.",
+      "url": "https://www.espn.com/college-football/story/_/id/50640254/lsu-sec-fight-kicked-explained",
+      "source": "ESPN",
+      "published_at": "2026-11-30T18:50:11Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e22695abf28eeb28",
+      "title": "Alex Golesh discusses importance of Auburn beating Alabama",
+      "summary": "After Auburn's first Iron Bowl win since 2019, Golesh joins SEC This Morning to explain why the victory over Alabama was so important for the program and its community.",
+      "url": "https://www.espn.com/video/clip/_/id/50646628/alex-golesh-discusses-importance-auburn-beating-alabama",
+      "source": "ESPN",
+      "published_at": "2026-11-30T18:46:22Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Auburn"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "313e31fd29cd5728",
+      "title": "Kentucky's Adam Zouagui on game-winning kick: 'Yeah, I knew it was good'",
+      "summary": "Wildcats' Zouagui joins SEC This Morning to break down the moments leading up to his game-winning kick against rival Louisville.",
+      "url": "https://www.espn.com/video/clip/_/id/50646558/yeah-knew-was-good",
+      "source": "ESPN",
+      "published_at": "2026-11-30T18:43:39Z",
+      "sport": "football",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4156e454a4798cfc",
+      "title": "Doering, Burns analyze college football's Week 13 highs and lows",
+      "summary": "SEC This Morning's Chris Doering and Peter Burns power-rank what went right and wrong in the final week of the college football regular season.",
+      "url": "https://www.espn.com/video/clip/_/id/50646526/doering-burns-analyze-college-football-week-13-highs-lows",
+      "source": "ESPN",
+      "published_at": "2026-11-30T18:38:36Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "e5c1d8855c65b515",
+      "title": "Georgia RB Nate Frazier to try to practice on injured ankle",
+      "summary": "Georgia starting tailback Nate Frazier will try to practice Monday after injuring his left ankle in last week's 63-0 victory against Georgia Tech.",
+      "url": "https://www.espn.com/college-football/story/_/id/50646053/georgia-rb-nate-frazier-try-practice-injured-ankle",
+      "source": "ESPN",
+      "published_at": "2026-11-30T18:28:02Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "452061e5c45f7cd7",
+      "title": "Connelly: Who rose to the occasion on Rivalry Week, and who didn't?",
+      "summary": "We break down what's next after flexes by the Big 12 and Georgia and face-plants by the Big Ten and Bama.",
+      "url": "https://www.espn.com/college-football/story/_/id/50635047/connelly-rivalry-week-georgia-alabama-michigan",
+      "source": "ESPN",
+      "published_at": "2026-11-30T18:23:30Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ad0b3d5307930513",
+      "title": "LSU hires legal counsel to defend SEC membership",
+      "summary": "LSU president Dr. Wade Rousse said in a letter sent to his fellow SEC leaders that they've hired outside counsel to defend against the threat of expulsion.",
+      "url": "https://www.espn.com/college-football/story/_/id/50645259/lsu-hires-legal-counsel-defend-sec-membership",
+      "source": "ESPN",
+      "published_at": "2026-11-30T18:21:24Z",
+      "sport": "football",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "ad0b3d5307930513",
+      "title": "LSU hires legal counsel to defend SEC membership",
+      "summary": "LSU president Dr. Wade Rousse said in a letter sent to his fellow SEC leaders that they've hired outside counsel to defend against the threat of expulsion.",
+      "url": "https://www.espn.com/college-football/story/_/id/50645259/lsu-hires-legal-counsel-defend-sec-membership",
+      "source": "ESPN",
+      "published_at": "2026-11-30T18:21:24Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "364a7842552bbd5d",
+      "title": "Betting lines for conference championships: Utes, Hurricanes slim favorites",
+      "summary": "Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50645400/2026-college-football-conference-championship-betting-lines-odds",
+      "source": "ESPN",
+      "published_at": "2026-11-30T17:35:53Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d5867cf21776118e",
+      "title": "Sources: Tennessee loses QB Faizon Brandon (knee) ahead of likely CFP berth",
+      "summary": "Tennessee Volunteers quarterback Faizon Brandon will miss the rest of the season following knee surgery, a source confirmed to ESPN on Monday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50645372/sources-vols-qb-brandon-season-ending-knee-surgery",
+      "source": "ESPN",
+      "published_at": "2026-11-30T16:37:58Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9986d066bab97687",
+      "title": "14 can't-miss December men's games that could impact the March Madness bracket",
+      "summary": "December is full of potential Final Four previews (Kansas-UConn), rematches (Duke-Florida), rivalries (Xavier-Cincinnati) and more.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50638527/december-games-watch-impact-bracket",
+      "source": "ESPN",
+      "published_at": "2026-11-30T12:56:47Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f0c70e07d871f6f7",
+      "title": "College football Power Rankings: Top 25 changes following Rivalry Week",
+      "summary": "Alabama and UCLA drop, and three teams join the list. What else is new in our top 25?",
+      "url": "https://www.espn.com/college-football/story/_/id/50628042/2026-power-rankings-top-25-rivalry-week",
+      "source": "ESPN",
+      "published_at": "2026-11-30T12:22:56Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
     {
       "id": "ebd96d9f782c7c6d",
       "title": "Alabama drops to No. 13 in AP poll after costly loss; BYU, Indiana rejoin top 10",
@@ -21,59 +257,6 @@
       "breaking": false
     },
     {
-      "id": "27b99a1ef3fadecf",
-      "title": "Florida Gulf Coast Eagles vs. LSU New Orleans Privateers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50639537/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-30T00:07:31Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida",
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "56763d1efcbcb30a",
-      "title": "Point University Skyhawks vs. Samford Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50639435/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T23:57:46Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "cbdb2649b8db3e83",
-      "title": "Morehead State Eagles vs. East Tennessee State Buccaneers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50638750/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T23:12:00Z",
-      "sport": "basketball",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f3b40bd594d0adb9",
-      "title": "Iona Gaels vs. Bryant Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50638596/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T22:58:28Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
       "id": "a5f244d57e51d70c",
       "title": "Georgia Tech fires offensive coordinator George Godsey",
       "summary": "Georgia Tech fired first-year offensive coordinator George Godsey on Sunday, a day after the team ended a 3-9 season with a 63-0 loss at rival Georgia.",
@@ -82,33 +265,6 @@
       "published_at": "2026-11-29T22:26:52Z",
       "sport": "football",
       "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6a69251e7566d10c",
-      "title": "West Florida Argonauts vs. Florida State Seminoles: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50638014/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T22:20:31Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "452061e5c45f7cd7",
-      "title": "Connelly: Who rose to the occasion on Rivalry Week, and who didn't?",
-      "summary": "We break down what's next after flexes by the Big 12 and Georgia and faceplants by the Big Ten and Bama.",
-      "url": "https://www.espn.com/college-football/story/_/id/50635047/connelly-rivalry-week-georgia-alabama-michigan",
-      "source": "ESPN",
-      "published_at": "2026-11-29T22:19:24Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
         "Georgia"
       ],
       "breaking": false
@@ -189,113 +345,6 @@
       "breaking": false
     },
     {
-      "id": "0deebc317256c11e",
-      "title": "SEC College Football Playoff contender updated projections",
-      "summary": "The SEC Football Final crew takes a look at the updated possibilities for SEC contenders to make the CFP, including an adjusted projection for No. 6 Alabama.",
-      "url": "https://www.espn.com/video/clip/_/id/50630180/sec-college-football-playoff-contender-updated-projections",
-      "source": "ESPN",
-      "published_at": "2026-11-29T14:57:06Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "88a89dc859c67d01",
-      "title": "Heather Dinich: Alabama's CFP chances are 'dire at best'",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50632020/alabama-cfp-chances-dire-best",
-      "source": "ESPN",
-      "published_at": "2026-11-29T13:27:36Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1ce7ded48f05a4a3",
-      "title": "Oregon State Beavers vs. Fresno State Bulldogs: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50630313/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T07:15:34Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "95b45ff6673e8cf5",
-      "title": "Arizona State Sun Devils vs. Arizona Wildcats: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50630125/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T07:15:28Z",
-      "sport": "football",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8e41357fb085edb3",
-      "title": "Looking ahead to the SEC Championship by looking back at past play",
-      "summary": "SEC Network's Chris Doering and Benjamin Watson use the past to preview the SEC Championship between No. 1 Georgia and No. 3 Texas and name key factors for success.",
-      "url": "https://www.espn.com/video/clip/_/id/50630171/looking-ahead-sec-championship-looking-back-play",
-      "source": "ESPN",
-      "published_at": "2026-11-29T06:30:02Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "74f336e647af8286",
-      "title": "Golesh soaks in historical Iron Bowl win, calls Brown a warrior",
-      "summary": "Alex Golesh is flushed with emotion as he cherishes Auburn's first Iron Bowl win in Bryant-Denny Stadium since 2010 while he praises the \"Auburn man\" mentality of QB Byrum Brown.",
-      "url": "https://www.espn.com/video/clip/_/id/50629656/golesh-soaks-historical-iron-bowl-win-calls-brown-warrior",
-      "source": "ESPN",
-      "published_at": "2026-11-29T06:22:29Z",
-      "sport": "football",
-      "teams": [
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "17a7ab0cb68700a7",
-      "title": "A dive into the separating factors that fueled Auburn's Iron Bowl win",
-      "summary": "The SEC Football Final crew analyzes No. 6 Alabama and Auburn's performances as they point to a tone-setting open drive, opportunistic plays and discipline as influential factors.",
-      "url": "https://www.espn.com/video/clip/_/id/50630172/a-dive-separating-factors-fueled-auburn-iron-bowl-win",
-      "source": "ESPN",
-      "published_at": "2026-11-29T06:13:45Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "5b4b373fb1423eab",
-      "title": "QB Byrum Brown spotlights Auburn's will to win, driven mentality",
-      "summary": "After completing eight of 11 passes and rushing for 127 yards for a total of three TDs to help the Tigers stun No. 6 Alabama, Brown reflects on his team's determination to execute.",
-      "url": "https://www.espn.com/video/clip/_/id/50629669/qb-byrum-brown-spotlights-auburn-win-driven-mentality",
-      "source": "ESPN",
-      "published_at": "2026-11-29T05:02:01Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
       "id": "fca5d0b162e007e8",
       "title": "Vanderbilt basketball eyeing new heights behind veteran guard Tyler Tanner",
       "summary": "Coming off a heartbreaking March Madness loss in 2026, junior point guard Tyler Tanner chose to stay in Nashville to lead a young Vanderbilt roster hungry for a deep tournament run.",
@@ -319,19 +368,6 @@
       "teams": [
         "Alabama",
         "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "620849f3b749cbf3",
-      "title": "With Indiana, Kentucky hoping to return to glory, Hoosiers look a step closer",
-      "summary": "Two college basketball giants faced off Friday night, and only the Hoosiers left one step closer to postseason glory.",
-      "url": "https://www.ncaa.com/news/basketball-men/article/2026-11-21/indiana-kentucky-hoping-return-glory-hoosiers-look-step-closer",
-      "source": "NCAA",
-      "published_at": "2026-11-21T17:08:03Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
       ],
       "breaking": false
     }
