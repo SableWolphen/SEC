@@ -1,11 +1,25 @@
 {
-  "updated_at": "2026-11-30T00:22:21.160669Z",
-  "checked_at": "2026-11-30T00:22:21.160669Z",
+  "updated_at": "2026-11-30T09:54:19.930921Z",
+  "checked_at": "2026-11-30T09:54:19.930921Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "ebd96d9f782c7c6d",
+      "title": "Alabama drops to No. 13 in AP poll after costly loss; BYU, Indiana rejoin top 10",
+      "summary": "BYU and Indiana moved back into the top 10 of the AP Top 25, Wake Forest earned its highest ranking in program history at No. 7, and Alabama plunged seven spots to No. 13 following its loss to Auburn.",
+      "url": "https://www.espn.com/college-football/story/_/id/50635506/alabama-drops-no-13-ap-poll-costly-loss",
+      "source": "ESPN",
+      "published_at": "2026-11-30T01:24:54Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Auburn"
+      ],
+      "breaking": false
+    },
     {
       "id": "27b99a1ef3fadecf",
       "title": "Florida Gulf Coast Eagles vs. LSU New Orleans Privateers: Game Highlights",
@@ -70,7 +84,7 @@
       "teams": [
         "Georgia"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "6a69251e7566d10c",
@@ -86,19 +100,6 @@
       "breaking": false
     },
     {
-      "id": "1c33cd4fe252a26f",
-      "title": "Rice Owls vs. Arkansas St Red Wolves: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50638012/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T22:20:26Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas"
-      ],
-      "breaking": false
-    },
-    {
       "id": "452061e5c45f7cd7",
       "title": "Connelly: Who rose to the occasion on Rivalry Week, and who didn't?",
       "summary": "We break down what's next after flexes by the Big 12 and Georgia and faceplants by the Big Ten and Bama.",
@@ -109,33 +110,6 @@
       "teams": [
         "Alabama",
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9eaa37541ba1b14d",
-      "title": "Tennessee State Tigers vs. Oklahoma State Cowboys: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50637935/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T22:14:18Z",
-      "sport": "basketball",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ebd96d9f782c7c6d",
-      "title": "Alabama drops to No. 13 in AP poll after costly loss; BYU, Indiana rejoin top 10",
-      "summary": "BYU and Indiana moved back into the top 10 of the AP Top 25, Wake Forest earned its highest ranking in program history at No. 7, and Alabama plunged seven spots to No. 13 following its loss to Auburn.",
-      "url": "https://www.espn.com/college-football/story/_/id/50635506/alabama-drops-no-13-ap-poll-costly-loss",
-      "source": "ESPN",
-      "published_at": "2026-11-29T21:38:19Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Auburn"
       ],
       "breaking": false
     },
@@ -241,20 +215,6 @@
       "breaking": false
     },
     {
-      "id": "da9de8de54309994",
-      "title": "Alabama's CFP hopes in peril after shocking loss to Auburn",
-      "summary": "No. 6 Alabama potentially got knocked out of the College Football Playoff with a 30-23 loss to Auburn.",
-      "url": "https://www.espn.com/college-football/story/_/id/50629482/alabama-cfp-hopes-peril-shocking-loss-auburn",
-      "source": "ESPN",
-      "published_at": "2026-11-29T13:11:43Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
       "id": "1ce7ded48f05a4a3",
       "title": "Oregon State Beavers vs. Fresno State Bulldogs: Full Highlights",
       "summary": "",
@@ -328,20 +288,6 @@
       "url": "https://www.espn.com/video/clip/_/id/50629669/qb-byrum-brown-spotlights-auburn-win-driven-mentality",
       "source": "ESPN",
       "published_at": "2026-11-29T05:02:01Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2b3fc05ba90d4a7d",
-      "title": "Auburn's jab at Alabama leads college football rivalry week trolls",
-      "summary": "The sport's annual showcase of some of its most intense rivalries did not disappoint in the postgame troll department.",
-      "url": "https://www.espn.com/college-football/story/_/id/50613517/college-football-rivalry-week-trolls",
-      "source": "ESPN",
-      "published_at": "2026-11-29T04:58:36Z",
       "sport": "football",
       "teams": [
         "Alabama",
