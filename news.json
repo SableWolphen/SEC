@@ -1,11 +1,184 @@
 {
-  "updated_at": "2026-11-29T17:54:58.645159Z",
-  "checked_at": "2026-11-29T17:54:58.645159Z",
+  "updated_at": "2026-11-30T00:22:21.160669Z",
+  "checked_at": "2026-11-30T00:22:21.160669Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "27b99a1ef3fadecf",
+      "title": "Florida Gulf Coast Eagles vs. LSU New Orleans Privateers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50639537/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-30T00:07:31Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida",
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "56763d1efcbcb30a",
+      "title": "Point University Skyhawks vs. Samford Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50639435/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-29T23:57:46Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "cbdb2649b8db3e83",
+      "title": "Morehead State Eagles vs. East Tennessee State Buccaneers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50638750/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-29T23:12:00Z",
+      "sport": "basketball",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f3b40bd594d0adb9",
+      "title": "Iona Gaels vs. Bryant Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50638596/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-29T22:58:28Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a5f244d57e51d70c",
+      "title": "Georgia Tech fires offensive coordinator George Godsey",
+      "summary": "Georgia Tech fired first-year offensive coordinator George Godsey on Sunday, a day after the team ended a 3-9 season with a 63-0 loss at rival Georgia.",
+      "url": "https://www.espn.com/college-football/story/_/id/50637929/georgia-tech-fires-offensive-coordinator-george-godsey",
+      "source": "ESPN",
+      "published_at": "2026-11-29T22:26:52Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "6a69251e7566d10c",
+      "title": "West Florida Argonauts vs. Florida State Seminoles: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50638014/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-29T22:20:31Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1c33cd4fe252a26f",
+      "title": "Rice Owls vs. Arkansas St Red Wolves: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50638012/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-29T22:20:26Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "452061e5c45f7cd7",
+      "title": "Connelly: Who rose to the occasion on Rivalry Week, and who didn't?",
+      "summary": "We break down what's next after flexes by the Big 12 and Georgia and faceplants by the Big Ten and Bama.",
+      "url": "https://www.espn.com/college-football/story/_/id/50635047/connelly-rivalry-week-georgia-alabama-michigan",
+      "source": "ESPN",
+      "published_at": "2026-11-29T22:19:24Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9eaa37541ba1b14d",
+      "title": "Tennessee State Tigers vs. Oklahoma State Cowboys: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50637935/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-11-29T22:14:18Z",
+      "sport": "basketball",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ebd96d9f782c7c6d",
+      "title": "Alabama drops to No. 13 in AP poll after costly loss; BYU, Indiana rejoin top 10",
+      "summary": "BYU and Indiana moved back into the top 10 of the AP Top 25, Wake Forest earned its highest ranking in program history at No. 7, and Alabama plunged seven spots to No. 13 following its loss to Auburn.",
+      "url": "https://www.espn.com/college-football/story/_/id/50635506/alabama-drops-no-13-ap-poll-costly-loss",
+      "source": "ESPN",
+      "published_at": "2026-11-29T21:38:19Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Auburn"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a834f7cbed413241",
+      "title": "Sources: Mississippi State makes two more staff changes with eye toward 2027",
+      "summary": "Mississippi State coach Jeff Lebby informed his safeties and head strength coaches Sunday morning that they won't return next season, sources told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50635933/sources-mississippi-state-lebby-fires-two-more-assistants",
+      "source": "ESPN",
+      "published_at": "2026-11-29T19:59:58Z",
+      "sport": "football",
+      "teams": [
+        "Mississippi State"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "51fb2207a8e25791",
+      "title": "Glenn Schumann leaning on others to make FSU-Georgia juggling act work",
+      "summary": "New Florida State coach Glenn Schumann says he will keep \"alternating hats\" and remain a part of the Bulldogs' staff through their postseason run while putting his staff together, making recruiting calls and…",
+      "url": "https://www.espn.com/college-football/story/_/id/50635558/schumann-leaning-others-make-fsu-georgia-juggling-act-work",
+      "source": "ESPN",
+      "published_at": "2026-11-29T19:54:30Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "8c6c91ff8c6628ee",
+      "title": "Georgia, Notre Dame, Texas favorites to win CFP championship",
+      "summary": "Georgia, Notre Dame and Texas are the three favorites to win the national championship. But first, the Bulldogs and Longhorns will meet in the SEC title game.",
+      "url": "https://www.espn.com/college-football/story/_/id/50634059/georgia-notre-dame-texas-favorites-win-cfp-championship",
+      "source": "ESPN",
+      "published_at": "2026-11-29T18:41:01Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
     {
       "id": "606a3509442ced87",
       "title": "Saturday Stud: Benjamin Watson earns season champion title",
@@ -15,20 +188,6 @@
       "published_at": "2026-11-29T17:49:15Z",
       "sport": "football",
       "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "8c6c91ff8c6628ee",
-      "title": "Georgia, Notre Dame, Texas favorites to win CFP championship",
-      "summary": "Georgia, Notre Dame and Texas are the three favorites to win the national championship. But first, the Bulldogs and Longhorns will meet in the SEC title game.",
-      "url": "https://www.espn.com/college-football/story/_/id/50634059/georgia-notre-dame-texas-favorites-win-cfp-championship",
-      "source": "ESPN",
-      "published_at": "2026-11-29T17:44:17Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
       "breaking": false
     },
     {
@@ -42,35 +201,17 @@
       "teams": [
         "Texas A&M"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
-      "id": "69af1cac55ee770e",
-      "title": "Beckham Black, No. 1 overall prospect in senior class, commits to Texas",
-      "summary": "Beckham Black, the No. 1 overall prospect in the senior class who took visits to Texas, Arkansas, Georgetown, Florida, North Carolina and USC, announced a commitment to the Longhorns, telling ESPN \"I was born…",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50628422/no-1-overall-senior-prospect-beckham-black-commits-texas",
-      "source": "ESPN",
-      "published_at": "2026-11-29T16:39:35Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas",
-        "Florida",
-        "Texas"
-      ],
-      "breaking": true
-    },
-    {
-      "id": "faface3675f485a5",
-      "title": "Tennessee closes in on hosting CFP game at Neyland with win over Vanderbilt",
-      "summary": "Tennessee took a big step toward hosting a College Football Playoff game by beating Vanderbilt on Saturday night.",
-      "url": "https://www.espn.com/college-football/story/_/id/50629155/vols-close-hosting-cfp-game-neyland-win-vandy",
-      "source": "ESPN",
-      "published_at": "2026-11-29T15:27:01Z",
+      "id": "7d2b9c07c2110235",
+      "title": "2026 SEC Championship Game: Date, time, TV channel, history",
+      "summary": "Here's the quick guide to the 2026 SEC Football Championship Game.",
+      "url": "https://www.ncaa.com/news/football/article/2026-11-29/2026-sec-championship-game-date-time-tv-channel-history",
+      "source": "NCAA",
+      "published_at": "2026-11-29T15:45:05Z",
       "sport": "football",
-      "teams": [
-        "Tennessee",
-        "Vanderbilt"
-      ],
+      "teams": [],
       "breaking": false
     },
     {
@@ -181,20 +322,6 @@
       "breaking": false
     },
     {
-      "id": "9214ce1314251924",
-      "title": "Auburn Tigers vs. Alabama Crimson Tide: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50629370/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T05:03:47Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
       "id": "5b4b373fb1423eab",
       "title": "QB Byrum Brown spotlights Auburn's will to win, driven mentality",
       "summary": "After completing eight of 11 passes and rushing for 127 yards for a total of three TDs to help the Tigers stun No. 6 Alabama, Brown reflects on his team's determination to execute.",
@@ -223,73 +350,6 @@
       "breaking": false
     },
     {
-      "id": "61eef4b34c258b22",
-      "title": "Auburn wins Iron Bowl with upset victory over Alabama",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50629445/auburn-wins-iron-bowl-upset-victory-alabama",
-      "source": "ESPN",
-      "published_at": "2026-11-29T04:34:17Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "72c53f19b4f1ff05",
-      "title": "Tennessee Volunteers vs. Vanderbilt Commodores: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50629099/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T04:02:42Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee",
-        "Vanderbilt"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3d47e714c931898c",
-      "title": "South Carolina State Bulldogs vs. Duquesne Dukes: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50628698/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T02:56:41Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c34f7f962bde7dda",
-      "title": "Dallas Crusaders vs. Abilene Christian Wildcats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50628650/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T02:52:39Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "616734bfaad6529c",
-      "title": "Bethune-Cookman Wildcats vs. San Francisco Dons: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50628378/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-29T02:22:29Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
       "id": "fca5d0b162e007e8",
       "title": "Vanderbilt basketball eyeing new heights behind veteran guard Tyler Tanner",
       "summary": "Coming off a heartbreaking March Madness loss in 2026, junior point guard Tyler Tanner chose to stay in Nashville to lead a young Vanderbilt roster hungry for a deep tournament run.",
@@ -314,17 +374,6 @@
         "Alabama",
         "Tennessee"
       ],
-      "breaking": false
-    },
-    {
-      "id": "2e7a3cf1d01b33d4",
-      "title": "2026 SEC Championship Game: Date, time, TV channel, history",
-      "summary": "Here's the quick guide to the 2026 SEC Football Championship Game.",
-      "url": "https://www.ncaa.com/news/football/article/2026-11-21/2026-sec-championship-game-date-time-tv-channel-history",
-      "source": "NCAA",
-      "published_at": "2026-11-22T03:45:05Z",
-      "sport": "football",
-      "teams": [],
       "breaking": false
     },
     {
