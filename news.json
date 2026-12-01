@@ -1,34 +1,165 @@
 {
-  "updated_at": "2026-11-30T23:26:00.170310Z",
-  "checked_at": "2026-11-30T23:26:00.170310Z",
+  "updated_at": "2026-12-01T16:10:52.918537Z",
+  "checked_at": "2026-12-01T16:10:52.918537Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "351e90dc8f12d076",
-      "title": "Shane Beamer to return as South Carolina's coach in 2027",
-      "summary": "South Carolina coach Shane Beamer will return in 2027, the school's athletic director announced in a letter Monday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50648253/shane-beamer-return-south-carolina-coach-2027",
+      "id": "a6fb9c36c23cad5e",
+      "title": "Kentucky rewards coach Will Stein with new deal through 2032 after 8-4 season",
+      "summary": "The energizing debut season for Kentucky coach Will Stein has been rewarded with a new contract through the 2032 season, the school announced Tuesday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50654201/kentucky-rewards-coach-stein-new-deal-2032",
       "source": "ESPN",
-      "published_at": "2026-11-30T23:21:14Z",
+      "published_at": "2026-12-01T15:40:11Z",
       "sport": "football",
       "teams": [
-        "South Carolina"
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9e3369f2c43a0018",
+      "title": "Is going independent a viable option if LSU is expelled from the SEC?",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50654046/is-going-independent-viable-option-lsu-expelled-sec",
+      "source": "ESPN",
+      "published_at": "2026-12-01T15:05:04Z",
+      "sport": "football",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c3156d6f7c238835",
+      "title": "Teams with the most at stake in the men's SEC/ACC Challenge",
+      "summary": "Who needs a quality win to save their season -- or their coach? Breaking down four teams, and two marquee matchups.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50648002/mens-sec-acc-challenge",
+      "source": "ESPN",
+      "published_at": "2026-12-01T13:12:59Z",
+      "sport": "basketball",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "4d86105a742549bf",
+      "title": "Oklahoma promotes Witten to offensive coordinator; will still coach TEs",
+      "summary": "Oklahoma has promoted former Dallas Cowboys All-Pro Jason Witten to offensive coordinator, the school announced Monday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50648187/oklahoma-sooners-promote-witten-offensive-coordinator",
+      "source": "ESPN",
+      "published_at": "2026-12-01T05:21:32Z",
+      "sport": "football",
+      "teams": [
+        "Oklahoma"
       ],
       "breaking": false
     },
     {
       "id": "457df6b82a85f6dc",
-      "title": "Sources: Texas A&M targeting Mike Norvell to be new offensive coordinator",
-      "summary": "Texas A&M coach Mike Elko is targeting Mike Norvell to become his new offensive coordinator, sources told ESPN's Pete Thamel on Monday.",
+      "title": "Texas A&M hires Mike Norvell as new offensive coordinator",
+      "summary": "Texas A&M on Monday hired former Florida State coach Mike Norvell as its new offensive coordinator.",
       "url": "https://www.espn.com/college-football/story/_/id/50648134/sources-texas-targeting-mike-norvell-new-oc",
       "source": "ESPN",
-      "published_at": "2026-11-30T23:20:00Z",
+      "published_at": "2026-12-01T02:34:52Z",
       "sport": "football",
       "teams": [
         "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1998a3acb4e4806b",
+      "title": "Alabama leaves its CFP fate in the committee's hands",
+      "summary": "The Crimson Tide had a chance to lock up a CFP spot, but Roman Harper and Cole Cubelic argue that Alabama failed to handle business and now must await the committee's verdict.",
+      "url": "https://www.espn.com/video/clip/_/id/50648774/alabama-leaves-cfp-fate-committee-hands",
+      "source": "ESPN",
+      "published_at": "2026-12-01T00:33:14Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6ff3e86f73cbc639",
+      "title": "Cubelic, Harper discuss what's naughty or nice for Texas, UGA",
+      "summary": "As the Bulldogs and Longhorns are facing each other for the SEC Championship, Roman Harper and Cole Cubelic preview this matchup looking at each team's strengths and weaknesses.",
+      "url": "https://www.espn.com/video/clip/_/id/50648785/cubelic-harper-discuss-naughty-nice-texas-uga",
+      "source": "ESPN",
+      "published_at": "2026-12-01T00:28:44Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "842d317c088176d6",
+      "title": "Roman Harper points out Tennessee's need to improve the passing game",
+      "summary": "With problems looming with passes downfield for the Volunteers, Read & React's Harper breaks down how George MacIntyre needs to be more consistent throwing the ball.",
+      "url": "https://www.espn.com/video/clip/_/id/50648731/roman-harper-points-tennessee-need-improve-passing-game",
+      "source": "ESPN",
+      "published_at": "2026-12-01T00:19:20Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "8222be6427bbcdaf",
+      "title": "Texas' defensive dominance starts in the trenches",
+      "summary": "Read & React's Cole Cubelic takes a look at how Maraad Watson's commanding presence up front is a big reason why the Longhorns one of the best defenses in the country.",
+      "url": "https://www.espn.com/video/clip/_/id/50648687/texas-defensive-dominance-starts-trenches",
+      "source": "ESPN",
+      "published_at": "2026-12-01T00:08:25Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "7972751c02b6bbce",
+      "title": "Cubelic brings Iron Bowl receipts for Harper",
+      "summary": "Auburn alum Cole Cubelic lets the Iron Bowl tweets do the talking before Roman Harper delivers his verdict: Alabama wasn't ready and left its potential untapped.",
+      "url": "https://www.espn.com/video/clip/_/id/50648679/cubelic-brings-iron-bowl-receipts-harper",
+      "source": "ESPN",
+      "published_at": "2026-12-01T00:07:18Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Auburn"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0c479bf2e57b4330",
+      "title": "Auburn's Brown delivers on his Iron Bowl promise to Cubelic",
+      "summary": "On Read & React, Cole Cubelic recalls Byrum Brown's SEC Media Days promise to beat Alabama like he did—a win Brown later calls a \"full circle moment.\"",
+      "url": "https://www.espn.com/video/clip/_/id/50648637/auburn-brown-delivers-iron-bowl-promise-cubelic",
+      "source": "ESPN",
+      "published_at": "2026-12-01T00:07:01Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Auburn"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "351e90dc8f12d076",
+      "title": "Shane Beamer to return as South Carolina's coach in 2027",
+      "summary": "South Carolina coach Shane Beamer will return in 2027, the school's athletic director announced in a letter Monday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50648253/shane-beamer-return-south-carolina-coach-2027",
+      "source": "ESPN",
+      "published_at": "2026-11-30T23:54:04Z",
+      "sport": "football",
+      "teams": [
+        "South Carolina"
       ],
       "breaking": false
     },
@@ -47,32 +178,6 @@
       "breaking": false
     },
     {
-      "id": "0777aa7a12d043c3",
-      "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 4",
-      "summary": "Houston stays No. 1, Texas joins top-5 and Louisville makes a big jump in the latest Top-25 AP men's basketball poll.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50639322/ap-mens-top-25-poll-reaction-week-4",
-      "source": "ESPN",
-      "published_at": "2026-11-30T19:04:25Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": true
-    },
-    {
-      "id": "4903ca7ed2cdbf28",
-      "title": "SW Adventist Knights vs. Texas A&M-CC Islanders: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50646685/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-11-30T18:50:23Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
       "id": "df560b3ad8c07a58",
       "title": "Could LSU really get kicked out of the SEC? Everything you need to know",
       "summary": "The long-simmering feud between the SEC and LSU could come to a head this week. Here's where things stand now.",
@@ -80,19 +185,6 @@
       "source": "ESPN",
       "published_at": "2026-11-30T18:50:11Z",
       "sport": "football",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "df560b3ad8c07a58",
-      "title": "Could LSU really get kicked out of the SEC? Everything you need to know",
-      "summary": "The long-simmering feud between the SEC and LSU could come to a head this week. Here's where things stand now.",
-      "url": "https://www.espn.com/college-football/story/_/id/50640254/lsu-sec-fight-kicked-explained",
-      "source": "ESPN",
-      "published_at": "2026-11-30T18:50:11Z",
-      "sport": "basketball",
       "teams": [
         "LSU"
       ],
@@ -147,20 +239,6 @@
       "teams": [
         "Georgia"
       ],
-      "breaking": true
-    },
-    {
-      "id": "452061e5c45f7cd7",
-      "title": "Connelly: Who rose to the occasion on Rivalry Week, and who didn't?",
-      "summary": "We break down what's next after flexes by the Big 12 and Georgia and face-plants by the Big Ten and Bama.",
-      "url": "https://www.espn.com/college-football/story/_/id/50635047/connelly-rivalry-week-georgia-alabama-michigan",
-      "source": "ESPN",
-      "published_at": "2026-11-30T18:23:30Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Georgia"
-      ],
       "breaking": false
     },
     {
@@ -174,20 +252,7 @@
       "teams": [
         "LSU"
       ],
-      "breaking": true
-    },
-    {
-      "id": "ad0b3d5307930513",
-      "title": "LSU hires legal counsel to defend SEC membership",
-      "summary": "LSU president Dr. Wade Rousse said in a letter sent to his fellow SEC leaders that they've hired outside counsel to defend against the threat of expulsion.",
-      "url": "https://www.espn.com/college-football/story/_/id/50645259/lsu-hires-legal-counsel-defend-sec-membership",
-      "source": "ESPN",
-      "published_at": "2026-11-30T18:21:24Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "364a7842552bbd5d",
@@ -217,19 +282,6 @@
       "breaking": false
     },
     {
-      "id": "9986d066bab97687",
-      "title": "14 can't-miss December men's games that could impact the March Madness bracket",
-      "summary": "December is full of potential Final Four previews (Kansas-UConn), rematches (Duke-Florida), rivalries (Xavier-Cincinnati) and more.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50638527/december-games-watch-impact-bracket",
-      "source": "ESPN",
-      "published_at": "2026-11-30T12:56:47Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
       "id": "f0c70e07d871f6f7",
       "title": "College football Power Rankings: Top 25 changes following Rivalry Week",
       "summary": "Alabama and UCLA drop, and three teams join the list. What else is new in our top 25?",
@@ -239,97 +291,6 @@
       "sport": "football",
       "teams": [
         "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ebd96d9f782c7c6d",
-      "title": "Alabama drops to No. 13 in AP poll after costly loss; BYU, Indiana rejoin top 10",
-      "summary": "BYU and Indiana moved back into the top 10 of the AP Top 25, Wake Forest earned its highest ranking in program history at No. 7, and Alabama plunged seven spots to No. 13 following its loss to Auburn.",
-      "url": "https://www.espn.com/college-football/story/_/id/50635506/alabama-drops-no-13-ap-poll-costly-loss",
-      "source": "ESPN",
-      "published_at": "2026-11-30T01:24:54Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a5f244d57e51d70c",
-      "title": "Georgia Tech fires offensive coordinator George Godsey",
-      "summary": "Georgia Tech fired first-year offensive coordinator George Godsey on Sunday, a day after the team ended a 3-9 season with a 63-0 loss at rival Georgia.",
-      "url": "https://www.espn.com/college-football/story/_/id/50637929/georgia-tech-fires-offensive-coordinator-george-godsey",
-      "source": "ESPN",
-      "published_at": "2026-11-29T22:26:52Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a834f7cbed413241",
-      "title": "Sources: Mississippi State makes two more staff changes with eye toward 2027",
-      "summary": "Mississippi State coach Jeff Lebby informed his safeties and head strength coaches Sunday morning that they won't return next season, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50635933/sources-mississippi-state-lebby-fires-two-more-assistants",
-      "source": "ESPN",
-      "published_at": "2026-11-29T19:59:58Z",
-      "sport": "football",
-      "teams": [
-        "Mississippi State"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "51fb2207a8e25791",
-      "title": "Glenn Schumann leaning on others to make FSU-Georgia juggling act work",
-      "summary": "New Florida State coach Glenn Schumann says he will keep \"alternating hats\" and remain a part of the Bulldogs' staff through their postseason run while putting his staff together, making recruiting calls and…",
-      "url": "https://www.espn.com/college-football/story/_/id/50635558/schumann-leaning-others-make-fsu-georgia-juggling-act-work",
-      "source": "ESPN",
-      "published_at": "2026-11-29T19:54:30Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8c6c91ff8c6628ee",
-      "title": "Georgia, Notre Dame, Texas favorites to win CFP championship",
-      "summary": "Georgia, Notre Dame and Texas are the three favorites to win the national championship. But first, the Bulldogs and Longhorns will meet in the SEC title game.",
-      "url": "https://www.espn.com/college-football/story/_/id/50634059/georgia-notre-dame-texas-favorites-win-cfp-championship",
-      "source": "ESPN",
-      "published_at": "2026-11-29T18:41:01Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "606a3509442ced87",
-      "title": "Saturday Stud: Benjamin Watson earns season champion title",
-      "summary": "The SEC Now crew crown Watson as Saturday Stud season champion as they take a look back at the top three plays and moments from Week 13.",
-      "url": "https://www.espn.com/video/clip/_/id/50634289/benjamin-watson-earns-season-champion-title",
-      "source": "ESPN",
-      "published_at": "2026-11-29T17:49:15Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "309ee13a42dca4d8",
-      "title": "New Mexico State fires coach Tony Sanchez after 3 losing seasons",
-      "summary": "New Mexico State has fired coach Tony Sanchez, as the former Aggies wide receiver failed to post a winning season in his three years at the helm.",
-      "url": "https://www.espn.com/college-football/story/_/id/50632749/sources-new-mexico-state-fires-tony-sanchez-coach",
-      "source": "ESPN",
-      "published_at": "2026-11-29T17:35:43Z",
-      "sport": "football",
-      "teams": [
-        "Texas A&M"
       ],
       "breaking": false
     },
