@@ -220,7 +220,7 @@ main{padding:37px 0 64px}.eyebrow{font-size:10px;letter-spacing:2.35px;font-weig
 <link rel="stylesheet" href="./sec-score-hub.css?v=20261018-scores-carousel-v1">
 <link rel="stylesheet" href="./sec-cleanup.css?v=20261031-all-sport-swipe-v6">
 <link rel="stylesheet" href="./sec-redesign.css?v=20261031-keyboard-nav-v8">
-<link rel="stylesheet" href="./sec-unified-mobile.css?v=20261202-simple-v3">
+<link rel="stylesheet" href="./sec-unified-mobile.css?v=20261202-clubhouse-v1">
 </head>
 <body>
 <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
@@ -392,7 +392,7 @@ main{padding:37px 0 64px}.eyebrow{font-size:10px;letter-spacing:2.35px;font-weig
 
     <section id="more-view" class="view hidden" aria-labelledby="more-heading">
       <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR SEC CLUBHOUSE</div>
-      <div class="page-intro"><div><h1 id="more-heading">More</h1></div></div>
+      <div class="page-intro"><div><h1 id="more-heading">Clubhouse</h1></div><button type="button" class="gd-club-gear" data-nav="settings" aria-label="Settings">⚙</button></div>
       <div id="sec-access-more" class="sec-access-more" aria-label="Complete app directory">
         <div class="sec-access-fallback" aria-label="Basic navigation">
           <button type="button" data-nav="trophies">🏆 Trophy Room</button>
@@ -405,9 +405,10 @@ main{padding:37px 0 64px}.eyebrow{font-size:10px;letter-spacing:2.35px;font-weig
     <section id="settings-view" class="view hidden" aria-labelledby="settings-heading">
       <div class="eyebrow"><span class="eyebrow-dot"></span> MAKE IT YOURS</div>
       <div class="page-intro"><div><h1 id="settings-heading">Settings</h1></div></div>
-      <div id="settings-content"></div>
-      <section id="gd-appearance" aria-label="Appearance preferences"></section>
-      <section class="gd-settings-notifications" aria-label="Notifications"><h2>Notifications</h2><div id="sds-settings-notifications"></div><div id="sec-next-push"></div></section>
+      <button type="button" class="gd-settings-back" data-nav="more">‹ Clubhouse</button>
+      <details class="gd-settings-category"><summary>Account &amp; privacy</summary><div id="settings-content"></div></details>
+      <details class="gd-settings-category"><summary>Appearance</summary><section id="gd-appearance" aria-label="Appearance preferences"></section></details>
+      <details class="gd-settings-category"><summary>Notifications</summary><div id="sds-settings-notifications"></div><div id="sec-next-push"></div></details>
     </section>
   </main>
 
@@ -1020,10 +1021,10 @@ main{padding:37px 0 64px}.eyebrow{font-size:10px;letter-spacing:2.35px;font-weig
 <script src="./sec-premium.js?v=20261018-scores-carousel-v1"></script>
 <script src="./sec-score-hub.js?v=20261018-scores-carousel-v1"></script>
 <script src="./sec-next.js?v=20261014-recent-v1"></script>
-<script src="./sec-access.js?v=20261202-simple-v3"></script>
+<script src="./sec-access.js?v=20261202-clubhouse-v1"></script>
 <script src="./sec-play-by-play.js?v=20261012-plays-v1"></script>
 <script src="./sec-game-impact.js?v=20261013-impact-v1"></script>
 <script src="./sec-fan-moments.js?v=20261015-savage-v2"></script>
-<script src="./sec-redesign.js?v=20261202-simple-v3"></script>
+<script src="./sec-redesign.js?v=20261202-clubhouse-v1"></script>
 </body>
 </html>
