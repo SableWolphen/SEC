@@ -184,9 +184,8 @@ function render(ctx){
    '<div class="museum-school-list" id="museum-school-list"></div></section>':'')+
   '<p class="museum-muted">League titles and weekly medals reflect verified league standings. Personal achievements follow your saved picks and confirmed finals. Rivalries show recorded trophy history across seasons. All awards are digital fan collectibles.</p>';
  if(selectedSport==="all"||selectedSport==="football"){
-  const featured=["tennessee-vanderbilt","iron-bowl","golden-boot","golden-egg"];
   const earned=ctx.trophies.filter(t=>ctx.lastWin(t.id)).sort((a,b)=>ctx.lastWin(b.id).year-ctx.lastWin(a.id).year||a.name.localeCompare(b.name));
-  const rival=showAllRivals?[...earned,...ctx.trophies.filter(t=>!ctx.lastWin(t.id))]:earned.length?earned:featured.map(id=>ctx.trophies.find(t=>t.id===id)).filter(Boolean);
+  const rival=showAllRivals?[...earned,...ctx.trophies.filter(t=>!ctx.lastWin(t.id))]:earned;
   const collection=root.querySelector("#museum-rivalries");
   const summary=document.createElement("p");summary.className="museum-muted";summary.textContent=earned.length?earned.length+" of "+ctx.trophies.length+" unique rivalry trophies earned":"No verified rivalry trophies yet. Your winning picks will appear here automatically.";
   collection.before(summary);

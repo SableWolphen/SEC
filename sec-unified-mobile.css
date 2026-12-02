@@ -130,3 +130,80 @@ html[data-gd-theme] .desktop-nav .nav-link.active{background:var(--gd-bg)!import
  html[data-gd-theme] .museum-filter{max-width:100%}
  html[data-gd-theme] #sds-trophy-case .museum-rivalries{gap:10px}
 }
+
+/* Professional release: one coherent, theme-aware presentation layer. */
+html[data-gd-theme]{--gd-radius:14px}
+html[data-gd-theme] .view>.page-intro{margin:12px 0 18px}
+html[data-gd-theme] .page-intro h1{font-weight:850;letter-spacing:-1px}
+html[data-gd-theme] .eyebrow{color:var(--gd-muted);letter-spacing:1.4px}
+html[data-gd-theme] .eyebrow-dot{background:var(--gd-gold);box-shadow:none}
+html[data-gd-theme] :is(.hq-calm-links button,.sec-news-card,.sec-news-head,.sec-news-controls,.sec-news-empty,.museum-champ,.museum-achieve,.legacy-case,.legacy-extras,.sec-more-row,.sec-profile-stat-row,.sec-settings-shortcuts button){background:var(--gd-panel)!important;border:1px solid var(--gd-border)!important;color:var(--gd-text)!important;box-shadow:none!important;border-radius:var(--gd-radius)!important}
+html[data-gd-theme] :is(.sec-news-card-title,.sec-news-head h2,.sec-news-stories-heading h3,.museum-brand h2,.museum-section-head h3,.legacy-heading h3){color:var(--gd-text)!important;letter-spacing:-.4px}
+html[data-gd-theme] :is(.sec-news-card-summary,.sec-news-head p,.sec-news-time,.sec-news-byline,.sec-news-result-count,.museum-brand p,.museum-section-head p,.legacy-heading p){color:var(--gd-muted)!important}
+html[data-gd-theme] :is(.sec-news-eyebrow,.sec-news-open,.hq-calm-links button span,.museum-section-cta){color:var(--gd-gold)!important}
+html[data-gd-theme] :is(.sec-news-sport-choice,.sec-news-filter,.museum-sports button,.museum-filter,.sec-news-refresh,.sec-news-more,.sec-news-school,.sec-news-search){background:var(--gd-panel)!important;color:var(--gd-text)!important;border-color:var(--gd-border)!important;min-height:44px;border-radius:10px}
+html[data-gd-theme] :is(.sec-news-sport-choice.active,.sec-news-filter.active,.museum-sports button.active){background:var(--gd-gold)!important;color:var(--gd-on-accent)!important}
+html[data-gd-theme] #sds-trophy-case.sds-museum{background:var(--gd-bg)!important;color:var(--gd-text)!important;border:0;padding:0;--museum-gold:var(--gd-gold);--museum-line:var(--gd-border)}
+html[data-gd-theme] #sds-trophy-case .museum-seal{background:var(--gd-panel);color:var(--gd-gold);border-color:var(--gd-gold);box-shadow:none}
+html[data-gd-theme] #sds-trophy-case .museum-sports{background:transparent;border:0}
+html[data-gd-theme] #sds-trophy-case .museum-section-cta{background:var(--gd-panel);border-color:var(--gd-border);min-height:44px}
+html[data-gd-theme] .hq-calm-links{gap:8px}
+html[data-gd-theme] .hq-calm-links button{min-height:52px;padding:12px;font-size:13px}
+html[data-gd-theme] .sec-news-card{padding:16px}
+html[data-gd-theme] .sec-news-card-title{font-size:clamp(17px,2.5vw,23px);line-height:1.3}
+html[data-gd-theme] .sec-news-card-labels{display:flex;flex-wrap:wrap;gap:6px}
+html[data-gd-theme] :is(.sec-news-source,.sec-news-sport-tag,.sec-news-team){color:var(--gd-muted)!important;background:var(--gd-bg)!important;border-color:var(--gd-border)!important}
+html[data-gd-theme] .sec-news-open{min-height:44px;display:inline-flex;align-items:center}
+html[data-gd-theme] .gd-theme-option{min-height:92px}
+@media(max-width:790px){
+ html[data-gd-theme] .view>.page-intro{margin:8px 0 14px}
+ html[data-gd-theme] .hq-calm-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+ html[data-gd-theme] .sec-news-grid{grid-template-columns:minmax(0,1fr)!important;gap:12px}
+ html[data-gd-theme] .sec-news-controls{display:flex;flex-wrap:wrap;gap:8px}
+ html[data-gd-theme] :is(.sec-news-search,.sec-news-school){width:100%;min-width:0;max-width:100%}
+ html[data-gd-theme] .museum-section-head{flex-wrap:wrap}
+ html[data-gd-theme] #sds-trophy-case .museum-champ-grid{grid-template-columns:minmax(0,1fr)}
+ html[data-gd-theme] .sport-standings{font-size:12px}
+}
+
+/* Approved preview: dashboard, live scoreboard and visual hierarchy. */
+html[data-gd-theme] #sec-home-root{display:grid!important;grid-template-columns:minmax(0,1fr);gap:12px}
+html[data-gd-theme] #sec-home-root>.hq-app-metrics{order:0;grid-column:1/-1;margin:0}
+html[data-gd-theme] #sec-home-root>.hq-sport-tabs{order:-1;grid-column:1/-1;margin:0}
+html[data-gd-theme] #sec-home-root>.hq-stadium-hero{order:1;grid-column:1/-1;border:1px solid var(--gd-border);box-shadow:none}
+html[data-gd-theme] #sec-home-root>.hq-calm-picks{order:2;grid-column:1/-1;margin:0}
+html[data-gd-theme] #sec-home-root>.gd-home-scores{order:3;grid-column:1/-1;margin:0}
+html[data-gd-theme] #sec-home-root>.hq-explore{order:4;grid-column:1/-1}
+html[data-gd-theme] #sec-home-root>.hq-around-news{order:5;grid-column:1/-1;margin:0}
+html[data-gd-theme] #sec-home-root>.hq-home-chats{order:6;grid-column:1/-1;margin:0}
+html[data-gd-theme] #sec-home-root>.hq-disclaimer{order:7;grid-column:1/-1}
+html[data-gd-theme] #sec-home-root .hq-stadium-hero:after{background:var(--gd-gold);height:3px}
+html[data-gd-theme] #sec-home-root .hq-stadium-hero h2{font-size:clamp(27px,4vw,45px);line-height:1.06;letter-spacing:-1px;color:#fff}
+html[data-gd-theme] #sec-home-root .hq-stadium-hero h2 em{color:#fff;font-style:normal}
+html[data-gd-theme] #sec-home-root .gd-home-scores .hq-matchup{display:block!important;background:var(--gd-bg);border:1px solid var(--gd-border);border-radius:12px;padding:12px;margin-top:8px;color:var(--gd-text)}
+html[data-gd-theme] #sec-home-root .gd-home-scores .hq-matchup-body{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px}
+html[data-gd-theme] #sec-home-root .gd-home-scores .hq-matchup-team{display:flex;flex-direction:column;align-items:center;gap:5px;color:var(--gd-text)}
+html[data-gd-theme] #sec-home-root .gd-home-scores .hq-game-score{font-size:clamp(22px,5vw,32px);color:var(--gd-text);font-variant-numeric:tabular-nums;white-space:nowrap}
+html[data-gd-theme] #sec-home-root .gd-home-scores .hq-time{color:var(--gd-muted)}
+html[data-gd-theme] #sec-home-root .hq-panel-header>span{color:var(--gd-muted);letter-spacing:.8px}
+html[data-gd-theme] #sec-home-root .hq-inline{color:var(--gd-gold)}
+@media(min-width:900px){html[data-gd-theme] #sec-home-root{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}html[data-gd-theme] #sec-home-root>.hq-calm-picks,html[data-gd-theme] #sec-home-root>.gd-home-scores,html[data-gd-theme] #sec-home-root>.hq-around-news,html[data-gd-theme] #sec-home-root>.hq-home-chats{grid-column:auto}}
+
+/* Simple directory and settings: one place per task. */
+html[data-gd-theme] :is(#more-view,#settings-view)> .eyebrow{display:none}
+html[data-gd-theme] .gd-directory-search{width:100%;text-align:left;background:var(--gd-panel);color:var(--gd-muted);border:1px solid var(--gd-border);font-size:14px;padding:12px 16px;border-radius:12px}
+html[data-gd-theme] .gd-directory-group{margin:22px 0}
+html[data-gd-theme] .gd-directory-group h2{color:var(--gd-muted);font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.8px;margin:0 0 8px}
+html[data-gd-theme] .gd-directory-list{border:1px solid var(--gd-border);border-radius:14px;background:var(--gd-panel);overflow:hidden}
+html[data-gd-theme] .gd-directory-list .sec-access-row{background:transparent;border:0;border-radius:0}
+html[data-gd-theme] .gd-directory-list .sec-access-row+.sec-access-row{border-top:1px solid var(--gd-border)}
+html[data-gd-theme] .gd-directory-list .sec-access-link{color:var(--gd-text);min-height:64px;padding:12px;gap:12px}
+html[data-gd-theme] .gd-directory-list .sec-access-link:hover{background:var(--gd-bg)}
+html[data-gd-theme] .gd-directory-list .sec-access-icon{background:var(--gd-bg);color:var(--gd-gold)}
+html[data-gd-theme] .gd-directory-list .sec-access-copy strong{font-size:14px}
+html[data-gd-theme] .gd-directory-list .sec-access-copy small{font-size:12px;color:var(--gd-muted)}
+html[data-gd-theme] .gd-directory-list .sec-access-chevron{color:var(--gd-muted)}
+html[data-gd-theme] #settings-view .gd-settings-notifications{background:var(--gd-panel);border:1px solid var(--gd-border);border-radius:14px;padding:16px;margin:12px 0}
+html[data-gd-theme] #settings-view .gd-settings-notifications h2{font-size:20px;margin:0 0 10px}
+html[data-gd-theme] #sds-trophy-case .museum-filter{display:none}
+html[data-gd-theme] #sds-trophy-case .museum-sports button{min-height:44px}

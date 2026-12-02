@@ -195,17 +195,9 @@ function navigate(id){
 function renderMore(){
  const root=$("sec-access-more");if(!root)return;
  loadPins();
- root.innerHTML='<div class="sec-access-more-top">'+
-  '<div><strong>Find anything, faster.</strong><p>One-tap access to every part of the app.</p></div>'+
-  '<button class="sec-access-more-search" type="button" data-sec-find>⌕ Find a page or feature</button></div>'+
-  '<section class="sec-access-shortcuts" aria-label="Pinned shortcuts"><div class="sec-access-heading"><h2>Your shortcuts</h2>'+
-  '<small>Use ☆ to customize</small></div>'+
-  '<div class="sec-access-pin-grid">'+pins.map(item).filter(Boolean).map(x=>
-  '<button type="button" data-sec-jump="'+esc(x.id)+'"><span aria-hidden="true">'+iconSvg(x.id)+
-  '</span><strong>'+esc(x.title)+'</strong></button>').join("")+'</div></section>'+
-  groups.map(group=>'<section class="sec-access-group" aria-label="'+esc(group)+'">'+
-  '<h2>'+esc(group)+'</h2><div class="sec-access-more-grid">'+entries.filter(x=>x.group===group).map(x=>
-  makeRow(x,true,true)).join("")+'</div></section>').join("");
+ const sections=[["My game",["trophies","results"]],["Follow the SEC",["news","team","teams"]],["Preferences",["settings"]]];
+ root.innerHTML='<button class="sec-access-more-search gd-directory-search" type="button" data-sec-find>⌕ Find a feature</button>'+
+ sections.map(([group,ids])=>'<section class="sec-access-group gd-directory-group" aria-label="'+esc(group)+'"><h2>'+esc(group)+'</h2><div class="gd-directory-list">'+ids.map(id=>makeRow(item(id),false,true)).join("")+'</div></section>').join("");
 }
 function togglePin(id){
  if(!item(id))return;loadPins();

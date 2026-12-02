@@ -344,6 +344,12 @@ function match(g){
    ((!g.updated||Date.now()-g.updated>180000)?" · Score may be delayed":"")+'</small>':"")+
   '</article>';
 }
+function scorePreview(model){
+ const games=model.visible||[];
+ return '<section class="hq-panel gd-home-scores" aria-label="Verified scoreboard">'+
+ '<div class="hq-panel-header"><span>'+ (model.liveCount?'LIVE SCOREBOARD':'SCOREBOARD')+'</span><button type="button" class="hq-inline" data-hq-route="game-center">View all →</button></div>'+
+ (games.length?games.map(match).join(""):'<p class="hq-empty">No verified games in this week yet. Open Scores to explore the schedule.</p>')+'</section>';
+}
 function standings(model){
  if(!model.loggedIn)return '<p class="hq-empty">Sign in to see your private league and compete with friends.</p>';
  if(!model.leaderboard.length)return '<p class="hq-empty">Join a league or open its standings to see the verified race.</p>';
@@ -395,7 +401,7 @@ function render(model){
  (signedOut?'<p class="hq-note">Sign in to save picks to your account.</p>':"")+
  '<button type="button" data-hq-route="picks" data-hq-focus="'+(p.unpickedOpen?"next":"all")+
  '" class="hq-primary">'+(p.unpickedOpen?"Make my picks →":"Review my picks →")+'</button></section>'+
- hero(model)+homeChats()+extraNews(model)+
+ hero(model)+scorePreview(model)+
  '<section class="hq-explore" aria-label="All the important SEC features">'+
  '<div class="hq-panel-header"><span>EXPLORE</span><button type="button" data-sec-find class="hq-find-all">Find anything ⌕</button></div>'+
  '<nav class="hq-calm-links" aria-label="Go directly to a feature">'+
@@ -406,7 +412,8 @@ function render(model){
  '<button type="button" data-hq-route="results">✓ My Results <span>→</span></button>'+
  '<button type="button" data-hq-route="team-hub">★ My Team <span>→</span></button>'+
  '<button type="button" data-hq-route="teams">▦ All Teams <span>→</span></button>'+
- '</nav></section>'+
+ '<button type="button" data-hq-route="settings">⚙ Settings <span>→</span></button>'+
+ '</nav></section>'+extraNews(model)+homeChats()+
  '<p class="hq-disclaimer">Independent SEC fan game · Scores and news are shown only from available sources.</p>';
  // Do not tear down Home's interactive DOM every 30 seconds if nothing changed:
  // refreshing while users swipe the page should not reset buttons or scroll.
