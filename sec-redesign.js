@@ -141,36 +141,8 @@ function enhanceSportCards(){
   card.classList.add('sec-card-enhanced');
  });
 }
-function enhanceSecondary(){
- const league=document.getElementById('league-view');
- if(league&&!document.getElementById('sec-league-intro')){
-  const t=make('div','sec-screen-intro');t.id='sec-league-intro';
-  t.innerHTML='<strong>🏆 Your league</strong><p>See your standings, members and competition in one place.</p>';
-  league.querySelector('.page-intro')?.after(t);
- }
- const scores=document.getElementById('game-center-view');
- if(scores&&!document.getElementById('sec-score-shortcuts')){
-  const shortcuts=make('div','sec-score-shortcuts');shortcuts.id='sec-score-shortcuts';
-  [['football','🏈 Football'],['basketball','🏀 Basketball'],['baseball','⚾ Baseball']].forEach(([id,label])=>{
-   const b=make('button','sec-score-shortcut',label);b.type='button';b.dataset.simpleSport=id;shortcuts.append(b);
-  });
-  scores.querySelector('h1')?.after(shortcuts);
- }
- const profile=document.getElementById('settings-view');
- if(profile&&!document.getElementById('sec-profile-intro')){
-  const intro=make('div','sec-screen-intro');intro.id='sec-profile-intro';
-  intro.innerHTML='<strong>👤 Your profile</strong><p>Manage your account, notifications, preferences and game settings.</p>';
-  profile.querySelector('.page-intro')?.after(intro);
- }
- const more=document.getElementById('more-view');
- if(more&&!document.getElementById('sec-more-guide')){
-  const guide=make('div','sec-more-guide');guide.id='sec-more-guide';
-  [['settings','👤 My profile & settings','Manage your account, reminders and preferences'],['trophies','🏆 Trophies','Your wins and achievements'],['news','📰 SEC news','Stay informed'],['teams','🏟️ Teams','Browse SEC schools']].forEach(([id,label,desc])=>{
-   const b=make('button','sec-more-row');b.type='button';b.dataset.nav=id;
-   const name=make('strong','',label);const sub=make('small','',desc);b.append(name,sub);guide.append(b);
-  });more.querySelector('.page-intro')?.after(guide);
- }
-}
+// Native page titles, directory and sport filters already provide these controls.
+function enhanceSecondary(){}
 function enhanceNextGame(){
  const pane=document.getElementById('sec-simple-home');if(!pane)return;
  let area=pane.querySelector('.sec-next-match');
@@ -286,7 +258,7 @@ function enhanceFootballSwipe(){
  requestAnimationFrame(()=>{if(grid.scrollLeft===0&&current>0)grid.scrollLeft=cards[current].offsetLeft-cards[0].offsetLeft;update();});
 }
 function enhance(){
- enhanceFootballSwipe();enhanceSportCards();enhanceSecondary();enhanceLeagueSports();enhanceProfileStats();
+ enhanceFootballSwipe();enhanceSportCards();enhanceSecondary();enhanceProfileStats();
 }
 
 document.addEventListener('click',e=>{
