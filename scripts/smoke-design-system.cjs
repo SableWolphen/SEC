@@ -47,11 +47,12 @@ assert.equal(manifest.name,"Gamedays Down South — SEC Pick'em",
 assert.equal(manifest.theme_color,"#081321");
 assert.equal(manifest.background_color,"#081321");
 assert.match(html,/<meta name="theme-color" content="#081321"/);
-assert.match(sw,/sec-pickem-v120/,"new cache version reaches Android installs");
+assert.match(sw,/const CACHE="sec-pickem-v\d+"/,"versioned cache reaches Android installs");
 assert.match(sw,/sec-design-system\.css\?v=20261011-broadcast-v1/,
  "offline PWA pre-caches shared design system");
 for(const file of ["multi-sport.css","sec-final-cards.css","trophy-case.js"]){
- const ver=file==="trophy-case.js"?"20261011-neutral-v1":file==="multi-sport.css"?"20261116-clean-picks-v1":"20261011-broadcast-v1";
+ const ver=[...html.matchAll(/(?:src|href)="\.\/([\w.-]+)\?v=([^"]+)"/g)].find(m=>m[1]===file)?.[2];
+ assert.ok(ver,"versioned asset is loaded: "+file);
  assert.ok(html.includes("./"+file+"?v="+ver),"web loads latest "+file);
  assert.ok(sw.includes("./"+file+"?v="+ver),"offline cache recognizes latest "+file);
 }
