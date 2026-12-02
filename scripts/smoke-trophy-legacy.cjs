@@ -78,3 +78,33 @@ assert.equal(engine.sportFacts(c,"basketball").correct,0,"incorrect spread shoul
 sportStates.basketball.active=null;
 assert.equal(engine.sportFacts(c,"basketball").graded,0,"inactive sport league cannot award");
 console.log("SEC Trophy Legacy: verified awards, league isolation, spread picks, no data mutation PASS");
+
+
+/* Regression: partial refreshes and reloads must not replay earned trophy toasts. */
+const notices=[];
+const storage=new Map();
+const celebrationSource=src.slice(src.indexOf(" const celebrationLedger=new Map();"),src.indexOf(" function render(ctx,root)"));
+assert.match(celebrationSource,/function maybeCelebrate/);
+function newCelebrationSession(){
+ const env={user:()=>({id:"u1"}),read:k=>storage.get(k)||null,write:(k,v)=>storage.set(k,v),
+  document:{visibilityState:"visible"},window:{SEC_BRIDGE:{toast:(msg)=>notices.push(msg)}}};
+ vm.createContext(env);
+ vm.runInContext(celebrationSource+"\nthis.celebrate=maybeCelebrate;",env);
+ return env.celebrate;
+}
+const scope={signedIn:true,leagueId:"L1"};
+const award=tier=>({awards:[{id:"first-call",earned:tier>0,tier}]});
+let celebrate=newCelebrationSession();
+celebrate(award(1),scope);
+assert.equal(notices.length,0,"historical awards must not toast on first load");
+celebrate(award(2),scope);
+assert.equal(notices.length,1,"new tier should toast once");
+celebrate({awards:[]},scope);
+celebrate(award(2),scope);
+assert.equal(notices.length,1,"partial refresh must not replay award");
+celebrate=newCelebrationSession();
+celebrate(award(2),scope);
+assert.equal(notices.length,1,"reload must not replay award");
+celebrate(award(3),scope);
+assert.equal(notices.length,2,"a genuine new tier still earns a toast");
+console.log("SEC Trophy Legacy: celebration replay regression PASS");
