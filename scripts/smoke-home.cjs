@@ -66,13 +66,13 @@ assert.equal(model.moment,"live","real live scores take priority on Home");
 assert.equal(model.leaderboard.length,2);
 assert.equal(model.leaderboard[0].user_id,"friend");
 current="home";home.mount();
-// Home is intentionally a calm pick/league dashboard; scores and plays live in Scores.
+// Home shows a compact, verified scoreboard; detailed game coverage stays in Scores.
 assert.ok(root.innerHTML.includes("Games are <em>live.</em>"));
 assert.match(root.innerHTML,/GAMEDAYS DOWN SOUTH/);
 assert.match(root.innerHTML,/data-hq-route="game-center"[^>]*class="hq-primary">Watch live scores →/,
  "Live hero directs viewers to the dedicated Scores tab");
-assert.doesNotMatch(root.innerHTML,/class="hq-game-score"/,
- "Do not duplicate a live scoreboard below Picks or on the Home hero");
+assert.match(root.innerHTML,/aria-label="Verified scoreboard"/,"Home exposes the approved score preview");
+assert.match(root.innerHTML,/class="hq-game-score">24 – 21</,"Preview must use actual verified scores");
 assert.match(root.innerHTML,/FOLLOWING YOUR SCHOOL/);
 assert.match(root.innerHTML,/data-hq-route="team-hub">Team Hub →/);
 assert.match(root.innerHTML,/data-hq-route="teams">Edit school/);
