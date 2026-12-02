@@ -195,9 +195,14 @@ function navigate(id){
 function renderMore(){
  const root=$("sec-access-more");if(!root)return;
  loadPins();
- const sections=[["My game",["trophies","results"]],["Follow the SEC",["news","team","teams"]],["Preferences",["settings"]]];
- root.innerHTML='<button class="sec-access-more-search gd-directory-search" type="button" data-sec-find>⌕ Find a feature</button>'+
- sections.map(([group,ids])=>'<section class="sec-access-group gd-directory-group" aria-label="'+esc(group)+'"><h2>'+esc(group)+'</h2><div class="gd-directory-list">'+ids.map(id=>makeRow(item(id),false,true)).join("")+'</div></section>').join("");
+ const user=window.secOnline?.getUser?.();
+ const name=user?($("header-name")?.textContent?.trim()||"My profile"):"My profile";
+ const league=window.secOnline?.getLeague?.();
+ const champ=user&&league?(window.SEC_SOCIAL?.getChampions?.()||[]).filter(c=>c.league_id===league.id&&c.champion_user_id===user.id).sort((a,b)=>b.season-a.season)[0]:null;
+ const cards=[["trophies","Trophy Room","Your collection"],["results","My Stats","Your performance"],["news","News","Latest SEC stories"],["teams","Teams","Follow your school"]];
+ root.innerHTML='<button type="button" class="gd-club-profile" data-nav="settings"><span class="gd-club-avatar">'+esc(name.slice(0,1).toUpperCase())+'</span><span><strong>'+esc(name)+'</strong><small>'+esc(champ?champ.season+" Football Champion":user?"My account":"Sign in to personalize")+'</small></span><span aria-hidden="true">›</span></button>'+
+ (champ?'<section class="gd-club-champion"><div><small>'+esc(league.name)+'</small><h2>Champion of '+esc(champ.season)+'</h2><strong>'+esc(Number(champ.points).toLocaleString())+' points</strong></div><span aria-hidden="true">🏆</span></section>':'')+
+ '<div class="gd-club-grid">'+cards.map(([id,title,sub])=>'<button type="button" data-sec-jump="'+id+'"><span class="gd-club-icon">'+iconSvg(id)+'</span><strong>'+esc(title)+'</strong><small>'+esc(sub)+'</small></button>').join("")+'</div>';
 }
 function togglePin(id){
  if(!item(id))return;loadPins();
