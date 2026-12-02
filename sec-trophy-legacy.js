@@ -259,22 +259,33 @@
   if(sportsNav){sportsNav.insertAdjacentElement("afterend",top);top.insertAdjacentElement("afterend",content);}
   else{root.append(top,content);}
  }
+ // A temporary empty/partial score refresh must never erase a previously seen award.
+ const celebrationLedger=new Map();
  function maybeCelebrate(data,ctx){
-  if(!ctx.signedIn||!ctx.leagueId)return;
-  const key=prefKey("unlocked"),owned=data.awards.filter(a=>a.earned).map(a=>a.id+"="+a.tier).sort();
-  const old=read(key);
-  if(old!==null){
-   try{
-    const before=new Set(JSON.parse(old));
-    const added=owned.filter(x=>!before.has(x));
-    if(added.length&&read(prefKey("initialized"))==="1"){
-     const root=ctx.root;
-     if(root){root.classList.remove("legacy-celebrate");void root.offsetWidth;root.classList.add("legacy-celebrate");}
-     window.SEC_BRIDGE?.toast?.("🏆 Trophy unlocked! Tap to see your achievements.","trophies");
-    }
-   }catch{}
+  const uid=user()?.id;
+  if(!ctx.signedIn||!ctx.leagueId||!uid)return;
+  const key="sds:trophy:celebrated:v3:"+uid+":"+ctx.leagueId;
+  let previous=celebrationLedger.get(key);
+  if(!previous){
+   try{const parsed=JSON.parse(read(key)||"null");if(parsed&&typeof parsed==="object"&&!Array.isArray(parsed))previous=parsed;}catch{}
   }
-  write(key,JSON.stringify(owned));write(prefKey("initialized"),"1");
+  const initialized=Boolean(previous);
+  const next=Object.assign(Object.create(null),previous||{});
+  let added=0;
+  for(const award of data.awards){
+   if(!award.earned||!Number.isInteger(award.tier)||award.tier<1)continue;
+   const before=Number(next[award.id])||0;
+   if(award.tier>before){next[award.id]=award.tier;added++;}
+  }
+  // Save before displaying, so reentrant renders and repeated refreshes cannot replay.
+  celebrationLedger.set(key,next);
+  write(key,JSON.stringify(next));
+  if(!initialized||!added)return;
+  // Avoid replaying notifications when first loading historical awards or partial data.
+  if(document.visibilityState==="hidden")return;
+  const root=ctx.root;
+  if(root){root.classList.remove("legacy-celebrate");void root.offsetWidth;root.classList.add("legacy-celebrate");}
+  window.SEC_BRIDGE?.toast?.(added===1?"🏆 New trophy milestone earned!":"🏆 "+added+" new trophy milestones earned!","trophies");
  }
  function render(ctx,root){
   if(!ctx?.root||!root)return;
