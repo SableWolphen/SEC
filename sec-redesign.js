@@ -25,10 +25,37 @@ function dashboard(){
  });pane.append(row);
  host.parentNode.insertBefore(pane,host); // Keep dashboard persistent when live Home content refreshes.
 }
+const appearanceKey='gd-appearance-v1';
+const themes=[['stadium','Stadium','#090e17','#151e2c','#c6f65e'],['broadcast','Broadcast','#0a1428','#192a44','#67aaff'],['championship','Championship','#111110','#242422','#edc477'],['light','Modern Light','#f1f4f8','#ffffff','#2054d6']];
+function themeChoice(value){return themes.find(t=>t[0]===value)||themes[0];}
+function applyAppearance(value,persist=false){
+ const t=themeChoice(value);
+ document.documentElement.dataset.gdTheme=t[0];
+ document.querySelector('meta[name="theme-color"]')?.setAttribute('content',t[2]);
+ if(persist){try{localStorage.setItem(appearanceKey,t[0]);}catch{window.SEC_BRIDGE?.toast?.('Theme changed for this visit only.');}}
+ document.querySelectorAll('[data-gd-theme-option]').forEach(b=>{
+ const active=b.dataset.gdThemeOption===t[0];b.setAttribute('aria-pressed',String(active));
+ const label=b.querySelector('.gd-theme-selected');if(label)label.textContent=active?'Selected':'Tap to apply';
+ });
+}
+function mountAppearance(){
+ const root=document.getElementById('gd-appearance');if(!root)return;
+ const heading=make('h2','','Appearance');const desc=make('p','','Choose your app theme. Saved on this device.');
+ const grid=make('div','gd-theme-grid');
+ for(const t of themes){
+ const b=make('button','gd-theme-option');b.type='button';b.dataset.gdThemeOption=t[0];b.setAttribute('aria-label',t[1]+' theme');
+ const swatches=make('span','gd-theme-swatches');swatches.setAttribute('aria-hidden','true');
+ for(const color of t.slice(2)){const sw=make('i','');sw.style.backgroundColor=color;swatches.append(sw);}
+ b.append(swatches,make('strong','gd-theme-label',t[1]),make('span','gd-theme-selected','Tap to apply'));
+ b.addEventListener('click',()=>applyAppearance(t[0],true));grid.append(b);
+ }
+ root.replaceChildren(heading,desc,grid);applyAppearance(document.documentElement.dataset.gdTheme);
+}
 function simplify(){
- // Primary navigation: Home, Picks, League, Scores, Trophies. Profile remains in header.
+ mountAppearance();
+ // Five main destinations; account and appearance stay reachable through profile.
  document.querySelectorAll('.bottom-nav [data-nav="settings"],.desktop-nav [data-nav="settings"]').forEach(b=>{
- b.dataset.nav='trophies';b.setAttribute('aria-label','Trophy Room');const span=b.querySelector('span');if(span){span.textContent='Trophies';const svg=b.querySelector('svg');if(svg)svg.innerHTML='<path d="M7 3h10v6a5 5 0 0 1-10 0V3ZM7 5H4v4a4 4 0 0 0 4 4m9-8h3v4a4 4 0 0 1-4 4M12 14v5m-5 2h10M9 19h6"/>';}else b.textContent='Trophies';
+ b.dataset.nav='more';b.setAttribute('aria-label','More destinations');const span=b.querySelector('span');if(span)span.textContent='More';else b.textContent='More';
  });
  // The native Home already has progress, sport links, and quick actions.
  // Do not mount a second dashboard above it.
