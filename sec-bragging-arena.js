@@ -314,19 +314,19 @@ function featuredRivalry(m,me,roster,opponent){
 function featuredBulletin(m){
  const stories=bulletin(m);
  return '<section class="brag-showcase-section" aria-label="League bulletin">'+
-  '<div class="brag-showcase-heading"><h3>📣 LEAGUE BULLETIN</h3>'+
+  '<div class="brag-showcase-heading"><h3>🔥 LATEST ROASTS</h3>'+
   (item()?.kind==="football"?'<button type="button" class="brag-showcase-link" data-brag-chat>Talk trash in chat ↗</button>':
    '<span>Share the best calls and biggest misses</span>')+'</div>'+
   (stories.length?'<div class="brag-showcase-stories">'+stories.slice(0,2).map((n,i)=>
    '<article class="brag-showcase-story"><span class="brag-story-mark">📣</span>'+
    '<p>'+esc(n.text)+'</p><button type="button" class="fan-small" data-brag-bulletin="'+i+
-   '">↗ Copy brag</button></article>').join("")+'</div>':
+   '">↗ Share roast</button></article>').join("")+'</div>':
    '<div class="brag-showcase-empty">The league bulletin comes alive after verified results. Be ready to claim that first upset.</div>')+
   (stories.length>2?'<details class="brag-showcase-more" data-brag-panel="bulletins"'+fold("bulletins")+
    '><summary>More league stories <span>View all</span></summary><div class="brag-showcase-more-body">'+
    stories.slice(2).map((n,j)=>'<div class="brag-bulletin"><p>'+esc(n.text)+
    '</p><button type="button" class="fan-small" data-brag-bulletin="'+(j+2)+
-   '">↗ Copy brag</button></div>').join("")+'</div></details>':"")+
+   '">↗ Share roast</button></div>').join("")+'</div></details>':"")+
   '</section>';
 }
 function featuredReceipts(m,me){
@@ -395,14 +395,13 @@ function render(data,itemInfo){
  el.innerHTML='<div class="brag-arena brag-showcase" aria-label="League Bragging Arena">'+
   '<header class="brag-showcase-hero"><span class="brag-hero-crown" aria-hidden="true">👑</span>'+
    '<div class="brag-hero-copy"><span class="brag-hero-kicker">THE LOCKER ROOM · '+esc(itemInfo.name||"My league")+'</span>'+
-    '<h2>BRAGGING <em>RIGHTS</em></h2><p>Rivalries. Receipts. League honors. <b>Talk big. Back it up.</b></p></div>'+
+    '<h2>Roast Room</h2><p>Friendly banter backed by verified picks.</p></div>'+
    '<button type="button" class="fan-small brag-hero-refresh" data-brag-refresh>↻ Refresh</button>'+
   '</header>'+
-  highlightCards(m)+
-  featuredRivalry(m,me,roster,opponent)+
   featuredBulletin(m)+
-  featuredReceipts(m,me)+
-  featuredHonors(m)+
+  '<details class="brag-showcase-more" data-brag-panel="duels"'+fold("duels")+'><summary>Head-to-head challenges</summary><div class="brag-showcase-more-body">'+featuredRivalry(m,me,roster,opponent)+'</div></details>'+
+  '<details class="brag-showcase-more" data-brag-panel="pickproof"'+fold("pickproof")+'><summary>Pick receipts</summary><div class="brag-showcase-more-body">'+featuredReceipts(m,me)+'</div></details>'+
+  '<details class="brag-showcase-more" data-brag-panel="leaguehonors"'+fold("leaguehonors")+'><summary>League honors &amp; highlights</summary><div class="brag-showcase-more-body">'+highlightCards(m)+featuredHonors(m)+'</div></details>'+
   (m.limited?'<p class="fan-subtle">These comparisons cover only the 2,000 most recent post-kickoff league picks.</p>':"")+
   '</div>';
 }
