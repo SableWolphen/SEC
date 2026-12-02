@@ -49,7 +49,7 @@ function mountAppearance(){
  b.append(swatches,make('strong','gd-theme-label',t[1]),make('span','gd-theme-selected','Tap to apply'));
  b.addEventListener('click',()=>applyAppearance(t[0],true));grid.append(b);
  }
- root.replaceChildren(heading,desc,grid);applyAppearance(document.documentElement.dataset.gdTheme);
+ root.replaceChildren(heading,desc,grid);let saved=null;try{saved=localStorage.getItem(appearanceKey);}catch{}applyAppearance(saved||document.documentElement.dataset.gdTheme);
 }
 function simplify(){
  mountAppearance();
