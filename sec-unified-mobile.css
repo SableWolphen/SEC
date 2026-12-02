@@ -99,3 +99,34 @@ html[data-gd-theme="light"] :is(.page-intro h1,.hq-panel h3,.hq-panel h2,.museum
 html[data-gd-theme="light"] :is(input,select,textarea){background:var(--gd-panel);color:var(--gd-text);border-color:var(--gd-border)}
 html[data-gd-theme="light"] :is(.hq-feature-card,.hq-calm-links,.hq-around-news,.museum-achieve,.museum-champ-grid,.sport-standings,.sport-week-list,.sec-settings-shortcuts){background:var(--gd-panel)!important;color:var(--gd-text)!important}
 html[data-gd-theme="light"] :is(.hq-stadium-hero,.sport-team-option,.team-choice){color:#f7f9fb}
+
+/* Consistent broadcast presentation, without changing sport-specific controls. */
+html[data-gd-theme] .brand-mark{transform:none;border-radius:10px}
+html[data-gd-theme] .brand-mark svg{transform:none}
+html[data-gd-theme] .brand-title{letter-spacing:-.6px}
+html[data-gd-theme] :is(.hq-panel,.sport-game-card,.game-card,.content-card,.museum-rivalry,.museum-school){box-shadow:none!important;border-radius:14px!important}
+html[data-gd-theme] :is(.hq-app-metric,.hq-feature-card,.sec-more-row,.museum-section-cta){border-radius:12px!important}
+html[data-gd-theme] :is(.hq-panel-header,.museum-head,.museum-section-head,.sport-game-top){gap:10px;min-width:0}
+html[data-gd-theme] :is(.sport-team-name,.team-name,.sds-trophy-name,.museum-school-button){overflow-wrap:normal;word-break:normal}
+html[data-gd-theme] :is(.hq-progress,.sport-progress){border-radius:99px}
+html[data-gd-theme] .hq-progress>span{background:var(--gd-gold)!important}
+html[data-gd-theme] :is(.museum-filter,.sport-quick-league select,.gd-theme-option){min-height:44px}
+html[data-gd-theme] .museum-sports{display:flex!important;flex-wrap:wrap;gap:6px}
+html[data-gd-theme] .museum-sports button{flex:1 1 auto;min-height:38px;padding:7px 9px!important;font-size:12px!important;white-space:nowrap}
+html[data-gd-theme] .museum-sports button.active{background:var(--gd-gold)!important;color:var(--gd-on-accent)!important}
+html[data-gd-theme] .museum-rivalry-status{font-size:12px;line-height:1.5}
+html[data-gd-theme] .museum-rivalry-status.earned{font-weight:700}
+html[data-gd-theme] :is(.sport-standings,.standings-table) tr{border-color:var(--gd-border)!important}
+html[data-gd-theme] :is(.sport-standings,.standings-table) :is(th,td){font-variant-numeric:tabular-nums}
+html[data-gd-theme] .desktop-nav .nav-link.active{background:var(--gd-bg)!important}
+@media(max-width:790px){
+ html[data-gd-theme] .bottom-nav{border-radius:0!important;gap:0!important}
+ html[data-gd-theme] .mobile-nav-btn.active{background:transparent!important}
+ html[data-gd-theme] .mobile-nav-btn.active span{font-weight:850}
+ html[data-gd-theme] .mobile-nav-btn{min-height:56px!important;font-size:10px!important}
+ html[data-gd-theme] .hq-app-metric{padding:12px 8px;min-width:0}
+ html[data-gd-theme] .hq-app-metric>span{font-size:10px;letter-spacing:0;line-height:1.35}
+ html[data-gd-theme] .museum-head{flex-wrap:wrap}
+ html[data-gd-theme] .museum-filter{max-width:100%}
+ html[data-gd-theme] #sds-trophy-case .museum-rivalries{gap:10px}
+}
