@@ -26,11 +26,13 @@ function dashboard(){
  host.parentNode.insertBefore(pane,host); // Keep dashboard persistent when live Home content refreshes.
 }
 function simplify(){
- // The main five destinations match the visual redesign; account settings live under More.
+ // Primary navigation: Home, Picks, League, Scores, Trophies. Profile remains in header.
  document.querySelectorAll('.bottom-nav [data-nav="settings"],.desktop-nav [data-nav="settings"]').forEach(b=>{
- b.dataset.nav='more';const span=b.querySelector('span');if(span)span.textContent='More';else b.textContent='More';
+ b.dataset.nav='trophies';b.setAttribute('aria-label','Trophy Room');const span=b.querySelector('span');if(span){span.textContent='Trophies';const svg=b.querySelector('svg');if(svg)svg.innerHTML='<path d="M7 3h10v6a5 5 0 0 1-10 0V3ZM7 5H4v4a4 4 0 0 0 4 4m9-8h3v4a4 4 0 0 1-4 4M12 14v5m-5 2h10M9 19h6"/>';}else b.textContent='Trophies';
  });
- dashboard();enhance();
+ // The native Home already has progress, sport links, and quick actions.
+ // Do not mount a second dashboard above it.
+ enhance();
  // Existing sport modules redraw asynchronously; enhance after those redraws.
  const root=document.querySelector('main');if(root){
    // Coalesce bursts of async widget updates. Avoid running expensive card
@@ -257,7 +259,7 @@ function enhanceFootballSwipe(){
  requestAnimationFrame(()=>{if(grid.scrollLeft===0&&current>0)grid.scrollLeft=cards[current].offsetLeft-cards[0].offsetLeft;update();});
 }
 function enhance(){
- enhanceFootballSwipe();enhanceSportCards();enhanceSecondary();enhanceDashboardProgress();enhanceNextGame();enhanceLeagueSports();enhanceProfileStats();
+ enhanceFootballSwipe();enhanceSportCards();enhanceSecondary();enhanceLeagueSports();enhanceProfileStats();
 }
 
 document.addEventListener('click',e=>{
