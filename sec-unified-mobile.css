@@ -188,3 +188,22 @@ html[data-gd-theme] #sec-home-root .gd-home-scores .hq-time{color:var(--gd-muted
 html[data-gd-theme] #sec-home-root .hq-panel-header>span{color:var(--gd-muted);letter-spacing:.8px}
 html[data-gd-theme] #sec-home-root .hq-inline{color:var(--gd-gold)}
 @media(min-width:900px){html[data-gd-theme] #sec-home-root{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}html[data-gd-theme] #sec-home-root>.hq-calm-picks,html[data-gd-theme] #sec-home-root>.gd-home-scores,html[data-gd-theme] #sec-home-root>.hq-around-news,html[data-gd-theme] #sec-home-root>.hq-home-chats{grid-column:auto}}
+
+/* Simple directory and settings: one place per task. */
+html[data-gd-theme] :is(#more-view,#settings-view)> .eyebrow{display:none}
+html[data-gd-theme] .gd-directory-search{width:100%;text-align:left;background:var(--gd-panel);color:var(--gd-muted);border:1px solid var(--gd-border);font-size:14px;padding:12px 16px;border-radius:12px}
+html[data-gd-theme] .gd-directory-group{margin:22px 0}
+html[data-gd-theme] .gd-directory-group h2{color:var(--gd-muted);font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.8px;margin:0 0 8px}
+html[data-gd-theme] .gd-directory-list{border:1px solid var(--gd-border);border-radius:14px;background:var(--gd-panel);overflow:hidden}
+html[data-gd-theme] .gd-directory-list .sec-access-row{background:transparent;border:0;border-radius:0}
+html[data-gd-theme] .gd-directory-list .sec-access-row+.sec-access-row{border-top:1px solid var(--gd-border)}
+html[data-gd-theme] .gd-directory-list .sec-access-link{color:var(--gd-text);min-height:64px;padding:12px;gap:12px}
+html[data-gd-theme] .gd-directory-list .sec-access-link:hover{background:var(--gd-bg)}
+html[data-gd-theme] .gd-directory-list .sec-access-icon{background:var(--gd-bg);color:var(--gd-gold)}
+html[data-gd-theme] .gd-directory-list .sec-access-copy strong{font-size:14px}
+html[data-gd-theme] .gd-directory-list .sec-access-copy small{font-size:12px;color:var(--gd-muted)}
+html[data-gd-theme] .gd-directory-list .sec-access-chevron{color:var(--gd-muted)}
+html[data-gd-theme] #settings-view .gd-settings-notifications{background:var(--gd-panel);border:1px solid var(--gd-border);border-radius:14px;padding:16px;margin:12px 0}
+html[data-gd-theme] #settings-view .gd-settings-notifications h2{font-size:20px;margin:0 0 10px}
+html[data-gd-theme] #sds-trophy-case .museum-filter{display:none}
+html[data-gd-theme] #sds-trophy-case .museum-sports button{min-height:44px}
