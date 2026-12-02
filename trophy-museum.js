@@ -176,8 +176,8 @@ function render(ctx){
    '<small class="achieve-meta '+(x.earned?"earned-text":"")+'">'+(x.earned?"✓ ":"")+esc(x.meta)+'</small></div>').join("")+'</div></section>'+
   ((selectedSport==="all"||selectedSport==="football")?
    '<section class="museum-section"><div id="museum-rivalry-head">'+
-   sectionHead("⚔️","FEATURED RIVALRIES","A few classics from the larger school collection",
-    '<button type="button" class="museum-section-cta" data-museum-all-rivalries aria-expanded="'+showAllRivals+'">'+ctx.owned().length+' / '+ctx.trophies.length+' ›</button>')+
+   sectionHead("⚔️","YOUR RIVALRY COLLECTION","Earned trophies first · verified winning picks and seasons",
+    '<button type="button" class="museum-section-cta" data-museum-all-rivalries aria-expanded="'+showAllRivals+'">'+(showAllRivals?'My trophies':'Browse all '+ctx.trophies.length)+' ›</button>')+
    '</div><div class="museum-rivalries" id="museum-rivalries"></div></section>'+
    '<section class="museum-section">'+sectionHead("🏛️","BROWSE BY SCHOOL","Open a school to explore its named rivalry trophies",
      '<button type="button" class="museum-section-cta" data-museum-schools>'+ (expandedAllSchools?"Collapse All":"Expand All")+' ›</button>')+
@@ -185,8 +185,11 @@ function render(ctx){
   '<p class="museum-muted">League titles and weekly medals reflect verified league standings. Personal achievements follow your saved picks and confirmed finals. Rivalries show recorded trophy history across seasons. All awards are digital fan collectibles.</p>';
  if(selectedSport==="all"||selectedSport==="football"){
   const featured=["tennessee-vanderbilt","iron-bowl","golden-boot","golden-egg"];
-  const rival=showAllRivals?ctx.trophies:[...new Map([...ctx.trophies.filter(t=>ctx.lastWin(t.id)),...featured.map(id=>ctx.trophies.find(t=>t.id===id)).filter(Boolean)].map(t=>[t.id,t])).values()];
+  const earned=ctx.trophies.filter(t=>ctx.lastWin(t.id)).sort((a,b)=>ctx.lastWin(b.id).year-ctx.lastWin(a.id).year||a.name.localeCompare(b.name));
+  const rival=showAllRivals?[...earned,...ctx.trophies.filter(t=>!ctx.lastWin(t.id))]:earned.length?earned:featured.map(id=>ctx.trophies.find(t=>t.id===id)).filter(Boolean);
   const collection=root.querySelector("#museum-rivalries");
+  const summary=document.createElement("p");summary.className="museum-muted";summary.textContent=earned.length?earned.length+" of "+ctx.trophies.length+" unique rivalry trophies earned":"No verified rivalry trophies yet. Your winning picks will appear here automatically.";
+  collection.before(summary);
   for(const t of rival){
    const unlocked=Boolean(ctx.lastWin(t.id));
    const tile=document.createElement("article");
