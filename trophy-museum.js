@@ -185,7 +185,7 @@ function render(ctx){
   '<p class="museum-muted">League titles and weekly medals reflect verified league standings. Personal achievements follow your saved picks and confirmed finals. Rivalries show recorded trophy history across seasons. All awards are digital fan collectibles.</p>';
  if(selectedSport==="all"||selectedSport==="football"){
   const featured=["tennessee-vanderbilt","iron-bowl","golden-boot","golden-egg"];
-  const rival=showAllRivals?ctx.trophies:featured.map(id=>ctx.trophies.find(t=>t.id===id)).filter(Boolean);
+  const rival=showAllRivals?ctx.trophies:[...new Map([...ctx.trophies.filter(t=>ctx.lastWin(t.id)),...featured.map(id=>ctx.trophies.find(t=>t.id===id)).filter(Boolean)].map(t=>[t.id,t])).values()];
   const collection=root.querySelector("#museum-rivalries");
   for(const t of rival){
    const unlocked=Boolean(ctx.lastWin(t.id));
@@ -208,13 +208,13 @@ function render(ctx){
    btn.dataset.museumSchool=entry.code;btn.setAttribute("aria-expanded",String(opened));btn.setAttribute("aria-label",(opened?"Collapse ":"Expand ")+entry.name+" trophy collection");
    btn.innerHTML='<span class="school-mark">'+esc(window.SDS_VISUALS?.shortLabel?.(entry.code)||"•")+'</span>'+
     '<span class="school-name"><strong>'+esc(entry.name)+'</strong><small>'+entry.earned+' / '+entry.count+' earned</small></span>'+
-    '<span class="school-preview" aria-hidden="true">'+previews.map(t=>'<span class="'+(ctx.lastWin(t.id)?"":"locked")+'">'+esc(t.symbol)+'</span>').join("")+'</span>'+
+    '<span class="school-preview" aria-hidden="true">'+previews.map(t=>'<span class="'+(ctx.lastWin(t.id,entry.code)?"":"locked")+'">'+esc(t.symbol)+'</span>').join("")+'</span>'+
     '<span class="school-chevron" aria-hidden="true">⌄</span>';
    outer.append(btn);
    if(opened){
     const body=document.createElement("div");body.className="museum-school-expanded";
     const grid=document.createElement("div");grid.className="sds-trophy-grid";
-    for(const t of ctx.schoolTrophies(entry.code))grid.append(ctx.trophyCard(t,ctx.version));
+    for(const t of ctx.schoolTrophies(entry.code))grid.append(ctx.trophyCard(t,ctx.version,entry.code));
     body.append(grid);outer.append(body);
    }
    list.append(outer);
