@@ -8,7 +8,7 @@
  const TITLES={football:"Football",basketball:"Basketball",baseball:"Baseball"};
  const ICONS={football:"🏈",basketball:"🏀",baseball:"⚾"};
  const LEVELS=[{label:"Bronze",icon:"🥉"},{label:"Silver",icon:"🥈"},{label:"Gold",icon:"🥇"},{label:"Diamond",icon:"💎"}];
- let activeCase="league",compareId="",lastScope="",achievementView="all",clickBound=false;
+ let activeCase="school",compareId="",lastScope="",achievementView="all",clickBound=false;
  function league(){return window.secOnline?.getLeague?.()||null;}
  function user(){return window.secOnline?.getUser?.()||null;}
  function standings(){return window.secOnline?.getStandings?.()||[];}
@@ -236,7 +236,7 @@
     extra:(!rival&&!schools?'<p class="legacy-empty">Rivalry trophies are currently a football collection. Select Football to explore.</p>':"")}
   ];
   const content=document.createElement("div");content.className="legacy-cases";
-  for(const part of parts){
+  for(const part of [parts[2],parts[0],parts[1]]){
    const details=document.createElement("details");details.className="legacy-case";
    details.dataset.legacyCase=part.id;
    details.open=activeCase===part.id;
@@ -290,7 +290,7 @@
  function render(ctx,root){
   if(!ctx?.root||!root)return;
   const scope=String(user()?.id||"guest")+"|"+String(league()?.id||"none");
-  if(scope!==lastScope){activeCase="league";compareId="";lastScope=scope;}
+  if(scope!==lastScope){activeCase="school";compareId="";lastScope=scope;}
   const data=catalog(ctx);
   wrap(root,ctx,data);
   maybeCelebrate(data,ctx);
