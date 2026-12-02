@@ -377,12 +377,12 @@ function render(model){
  const thirdLabel=model.moment==="live"?"LIVE NOW":model.moment==="finals"?
   "FINAL GAMES":p.unpickedOpen?"TO PICK":"PICK STATUS";
  const thirdValue=model.moment==="live"?model.liveCount:model.moment==="finals"?
-  model.finalCount:p.unpickedOpen||"✓";
+  model.finalCount:p.unpickedOpen||(p.total?"✓":"—");
  const appMetrics='<div class="hq-app-metrics" aria-label="Your game day snapshot">'+
   '<div class="hq-app-metric"><span>YOUR PICKS</span><strong>'+p.chosen+'<small>/'+p.total+'</small></strong></div>'+
   '<div class="hq-app-metric"><span>LEAGUE RANK</span><strong>'+(leaguePosition>=0?'#'+(leaguePosition+1):'—')+'</strong></div>'+
   '<div class="hq-app-metric"><span>'+thirdLabel+'</span><strong>'+thirdValue+'</strong></div></div>';
- const markup=hero(model)+
+ const markup=appMetrics+
  '<div class="hq-sport-tabs" role="group" aria-label="Choose sport">'+sportNames.map(s=>
  '<button type="button" data-hq-route="'+routeFor(s)+'"'+(model.recommended===s?' class="suggested"':'')+'>'+
  sportIcon[s]+' '+sportText[s]+'</button>').join("")+'</div>'+
@@ -395,7 +395,7 @@ function render(model){
  (signedOut?'<p class="hq-note">Sign in to save picks to your account.</p>':"")+
  '<button type="button" data-hq-route="picks" data-hq-focus="'+(p.unpickedOpen?"next":"all")+
  '" class="hq-primary">'+(p.unpickedOpen?"Make my picks →":"Review my picks →")+'</button></section>'+
- homeChats()+extraNews(model)+
+ hero(model)+homeChats()+extraNews(model)+
  '<section class="hq-explore" aria-label="All the important SEC features">'+
  '<div class="hq-panel-header"><span>EXPLORE</span><button type="button" data-sec-find class="hq-find-all">Find anything ⌕</button></div>'+
  '<nav class="hq-calm-links" aria-label="Go directly to a feature">'+
