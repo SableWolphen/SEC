@@ -168,6 +168,9 @@
  "#sds-trophy-case .sds-trophy-teams{color:#a5b5c8;font-size:12px;line-height:1.5;min-height:33px}",
  "#sds-trophy-case .sds-trophy-year{display:inline-block;background:#233447;color:#f5f7fb;border-radius:20px;padding:7px 11px;font-size:11px;font-weight:800;margin-top:10px}",
  "#sds-trophy-case .sds-trophy-owned{background:#f0c775;color:#09121e}",
+ "#sds-trophy-case .sds-trophy-earned-teams{display:grid;gap:5px;margin-top:10px}",
+ "#sds-trophy-case .sds-trophy-earned-team{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 9px;padding:8px 9px;background:#20392f;border:1px solid #668448;border-radius:9px;color:#f6e0a0;font-size:11px}",
+ "#sds-trophy-case .sds-trophy-earned-team strong{font-size:12px;color:#f6e0a0;overflow-wrap:anywhere}",
  "#sds-trophy-case .sds-trophy-history{display:grid;gap:9px}",
  "#sds-trophy-case .sds-trophy-history-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px;background:#142334;border:1px solid #314359;border-radius:12px}",
  "#sds-trophy-case .sds-trophy-history-row strong{font-size:13px}",
@@ -335,6 +338,7 @@
   }catch(err){/* Missing model: keep placeholder. */}
  }
  function trophyCard(t,version,schoolCode=school){
+  if(schoolCode==="schools")schoolCode="all";
   const result=last(t.id),won=lastWin(t.id,schoolCode),earned=Boolean(won);
   const card=document.createElement("article");card.className="sds-trophy-card"+(earned?" earned":"");
   card.style.setProperty("--sds-trophy-accent",t.tone);
@@ -357,6 +361,26 @@
     const unscheduled=document.createElement('div');unscheduled.className='sds-trophy-schedule';
     unscheduled.textContent='Not on the current season slate · stays in your collection';
     info.append(title,teams,category,unscheduled,year);
+  }
+  // Display the actual successful pick and award season, never just the matchup.
+  if(earned){
+    const wins=records.filter(r=>r.trophyId===t.id&&r.correct===true&&r.pick===r.winner&&r.pick&&
+      (schoolCode==="all"||schoolCode==="schools"||r.pick===schoolCode));
+    const uniqueWins=[...new Map(wins.map(r=>[r.year+"|"+r.pick,r])).values()]
+      .sort((a,b)=>b.year-a.year||String(a.pick).localeCompare(String(b.pick)));
+    const history=document.createElement("div");history.className="sds-trophy-earned-teams";
+    history.setAttribute("aria-label","Winning picks and seasons");
+    for(const win of uniqueWins){
+      const line=document.createElement("div");line.className="sds-trophy-earned-team";
+      const team=document.createElement("strong");
+      const index=t.codes.indexOf(win.pick);
+      const matchupNames=String(t.teams||"").split(/\s+vs\.?\s+/i);
+      const schoolName=SCHOOL_BY_CODE.get(win.pick)?.name;
+      team.textContent=schoolName||(matchupNames.length===t.codes.length&&index>=0?matchupNames[index]:win.pick);
+      const season=document.createElement("span");season.textContent="Won "+win.year;
+      line.append(team,season);history.append(line);
+    }
+    info.append(history);
   }
   if(t.nicknameNote){
     const context=document.createElement("p");context.className="sds-nickname-note";
