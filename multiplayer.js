@@ -247,20 +247,31 @@
         catch(err){status(err.message);inviteCode=null;}
       }
       if(active)localStorage.setItem("ss-sec-league",active);
-      if(window.SEC_FEATURES?.reload)await window.SEC_FEATURES.reload(client,currentLeague(),user,app);
+      // Load actual league picks and persisted personal trophies independently of optional features.
+      var trophyReads=await Promise.allSettled([
+        active?client.from("sec_league_picks").select("game_id,pick_code").eq("league_id",active).eq("user_id",user.id):Promise.resolve({data:[]}),
+        client.from("sec_trophy_history").select("trophy_id,season,correct,game_id,pick_code,winner_code,league_id").eq("user_id",user.id)
+      ]);
       if(version!==refreshVersion||user?.id!==session?.user?.id)return;
+      var leaguePickResult=trophyReads[0].status==="fulfilled"?trophyReads[0].value:null;
+      var leagueTrophyPicks=leaguePickResult&&!leaguePickResult.error?Object.fromEntries((leaguePickResult.data||[]).map(p=>[p.game_id,p.pick_code])):{};
       window.SDSTrophyCase?.sync({
-        games:results[3].data||[],picks:app.state().picks,schedule:app.gameById,
+        games:results[3].data||[],picks:leagueTrophyPicks,schedule:app.gameById,
         leagueId:currentLeague()?.id||null,leagueName:currentLeague()?.name||"",
         authenticated:!!user,userId:user.id
       });
+      var savedTrophies=trophyReads[1].status==="fulfilled"?trophyReads[1].value:null;
+      if(savedTrophies&&!savedTrophies.error)window.SDSTrophyCase?.setPermanentResults?.(savedTrophies.data||[]);
       if(currentLeague()&&window.SDSTrophyCase?.setPermanentResults){
         try{
           var historyRows=extract(await client.rpc("sec_sync_trophy_history",{p_league:active}))||[];
           if(version!==refreshVersion||user?.id!==session?.user?.id)return;
           window.SDSTrophyCase.setPermanentResults(historyRows);
-        }catch(trophyErr){console.warn("Saved trophy history unavailable",trophyErr);}
+        }catch(trophyErr){console.warn("Saved trophy refresh unavailable; retained database history",trophyErr);}
       }
+      try{if(window.SEC_FEATURES?.reload)await window.SEC_FEATURES.reload(client,currentLeague(),user,app);}
+      catch(featureErr){console.warn("Optional league features unavailable",featureErr);}
+      if(version!==refreshVersion||user?.id!==session?.user?.id)return;
       await refreshStandings(false);
       if(version!==refreshVersion||user?.id!==session?.user?.id)return;
       window.SEC_SOCIAL?.connect?.(client,currentLeague(),user,standings);
