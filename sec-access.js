@@ -16,7 +16,7 @@ const entries=Object.freeze([
  {id:"results",title:"My Results & Career",sub:"Wins, accuracy and victory cards",icon:"▥",group:"Game Day",terms:"career statistics history wins losses share recap",view:"results"},
  {id:"league",title:"League Standings",sub:"See your position in the race",icon:"▤",group:"Leagues",terms:"leaderboard rankings points",view:"league",pane:"scores"},
  {id:"league-chat",title:"League Chat",sub:"Talk with league members",icon:"💬",group:"Leagues",terms:"messages conversation",view:"league",pane:"chat"},
- {id:"league-brags",title:"League Brags & Rivals",sub:"Rivalries, receipts and honors",icon:"⚔",group:"Leagues",terms:"challenge rivals weekly receipts",view:"league",pane:"brags"},
+ {id:"league-brags",title:"Roast Room",sub:"Friendly banter, pick receipts and challenges",icon:"⚔",group:"Leagues",terms:"roast trash talk challenge rivals weekly receipts",view:"league",pane:"brags"},
  {id:"friend",title:"Friend Challenges",sub:"Send and accept head-to-head invites",icon:"⇄",group:"Leagues",terms:"friend head to head invite",view:"league",extra:"friend"},
  {id:"trends",title:"League Pick Trends",sub:"Revealed choices after kickoff",icon:"▥",group:"Leagues",terms:"percentages voting",view:"league",extra:"trends"},
  {id:"race",title:"Championship Race",sub:"Points behind and what-if scenarios",icon:"🏁",group:"Leagues",terms:"projected leader race",view:"league",extra:"race"},
