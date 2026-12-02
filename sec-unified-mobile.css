@@ -165,3 +165,26 @@ html[data-gd-theme] .gd-theme-option{min-height:92px}
  html[data-gd-theme] #sds-trophy-case .museum-champ-grid{grid-template-columns:minmax(0,1fr)}
  html[data-gd-theme] .sport-standings{font-size:12px}
 }
+
+/* Approved preview: dashboard, live scoreboard and visual hierarchy. */
+html[data-gd-theme] #sec-home-root{display:grid!important;grid-template-columns:minmax(0,1fr);gap:12px}
+html[data-gd-theme] #sec-home-root>.hq-app-metrics{order:0;grid-column:1/-1;margin:0}
+html[data-gd-theme] #sec-home-root>.hq-sport-tabs{order:-1;grid-column:1/-1;margin:0}
+html[data-gd-theme] #sec-home-root>.hq-stadium-hero{order:1;grid-column:1/-1;border:1px solid var(--gd-border);box-shadow:none}
+html[data-gd-theme] #sec-home-root>.hq-calm-picks{order:2;grid-column:1/-1;margin:0}
+html[data-gd-theme] #sec-home-root>.gd-home-scores{order:3;grid-column:1/-1;margin:0}
+html[data-gd-theme] #sec-home-root>.hq-explore{order:4;grid-column:1/-1}
+html[data-gd-theme] #sec-home-root>.hq-around-news{order:5;grid-column:1/-1;margin:0}
+html[data-gd-theme] #sec-home-root>.hq-home-chats{order:6;grid-column:1/-1;margin:0}
+html[data-gd-theme] #sec-home-root>.hq-disclaimer{order:7;grid-column:1/-1}
+html[data-gd-theme] #sec-home-root .hq-stadium-hero:after{background:var(--gd-gold);height:3px}
+html[data-gd-theme] #sec-home-root .hq-stadium-hero h2{font-size:clamp(27px,4vw,45px);line-height:1.06;letter-spacing:-1px;color:#fff}
+html[data-gd-theme] #sec-home-root .hq-stadium-hero h2 em{color:#fff;font-style:normal}
+html[data-gd-theme] #sec-home-root .gd-home-scores .hq-matchup{display:block!important;background:var(--gd-bg);border:1px solid var(--gd-border);border-radius:12px;padding:12px;margin-top:8px;color:var(--gd-text)}
+html[data-gd-theme] #sec-home-root .gd-home-scores .hq-matchup-body{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px}
+html[data-gd-theme] #sec-home-root .gd-home-scores .hq-matchup-team{display:flex;flex-direction:column;align-items:center;gap:5px;color:var(--gd-text)}
+html[data-gd-theme] #sec-home-root .gd-home-scores .hq-game-score{font-size:clamp(22px,5vw,32px);color:var(--gd-text);font-variant-numeric:tabular-nums;white-space:nowrap}
+html[data-gd-theme] #sec-home-root .gd-home-scores .hq-time{color:var(--gd-muted)}
+html[data-gd-theme] #sec-home-root .hq-panel-header>span{color:var(--gd-muted);letter-spacing:.8px}
+html[data-gd-theme] #sec-home-root .hq-inline{color:var(--gd-gold)}
+@media(min-width:900px){html[data-gd-theme] #sec-home-root{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}html[data-gd-theme] #sec-home-root>.hq-calm-picks,html[data-gd-theme] #sec-home-root>.gd-home-scores,html[data-gd-theme] #sec-home-root>.hq-around-news,html[data-gd-theme] #sec-home-root>.hq-home-chats{grid-column:auto}}
