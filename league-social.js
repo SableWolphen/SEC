@@ -10,6 +10,22 @@ const esc=value=>String(value??"").replace(/[&<>"']/g,x=>({"&":"&amp;","<":"&lt;
 const extract=result=>{if(result?.error)throw result.error;return result?.data||[];};
 const toast=message=>window.SEC_BRIDGE?.toast?.(message);
 function memberName(id){return standings.find(s=>s.user_id===id)?.display_name||"League member";}
+const announcedChampions=new Set();
+function announceChampions(){
+ if(!user?.id||!league?.id||document.visibilityState==="hidden"||!window.SEC_BRIDGE?.toast)return;
+ for(const c of champions){
+  if(c.league_id!==league.id||!c.champion_user_id||!c.crowned_at)continue;
+  const name=standings.find(x=>x.user_id===c.champion_user_id)?.display_name;
+  if(!name&&c.champion_user_id!==user.id)continue;
+  const key="sec:champion-announced:v1:"+user.id+":"+league.id+":"+c.season;
+  if(announcedChampions.has(key))continue;
+  try{if(localStorage.getItem(key)==="1"){announcedChampions.add(key);continue;}}catch{}
+  announcedChampions.add(key);
+  try{localStorage.setItem(key,"1");}catch{}
+  toast("🏆 "+(c.champion_user_id===user.id?"You won":name+" won")+" the "+c.season+" "+league.name+" Football Championship! "+Number(c.points).toLocaleString()+" points.");
+  break;
+ }
+}
 function isOwner(){return league?.owner_id===user?.id;}
 function names(){return messages.map(m=>m.user_id);}
 function stamp(date){const d=new Date(date);return Number.isNaN(d.valueOf())?"":d.toLocaleString(undefined,{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});}
@@ -94,7 +110,7 @@ async function load(force=false){
   }
   if(token!==requestId||id!==league?.id)return;
   messages=rows.slice().reverse();reactions=reactionsData;champions=winnerRows;
-  error="";loaded=true;update();
+  error="";loaded=true;update();announceChampions();
  }catch(e){
   if(token===requestId&&id===league?.id){
    error="League chat temporarily unavailable. "+String(e.message||"Please try again.").slice(0,125);
@@ -108,7 +124,7 @@ function connect(c,l,u,rows){
  client=c;league=l||null;user=u||null;standings=Array.isArray(rows)?rows:[];
  if(c&&l&&u)void load();
 }
-function setStandings(rows){standings=Array.isArray(rows)?rows:[];update();}
+function setStandings(rows){standings=Array.isArray(rows)?rows:[];update();announceChampions();}
 async function act(type,el){
  if(!client||!league||!user)throw Error("Sign in and join a league first.");
  if(type==="send"){
@@ -151,7 +167,7 @@ document.addEventListener("keydown",event=>{
  document.querySelector('[data-sec-social="send"]')?.click();
 });
 setInterval(()=>{
- if(document.visibilityState==="visible"&&["league","trophies"].includes(window.SEC_BRIDGE?.view?.())&&league&&user)void load();
+ if(document.visibilityState==="visible"&&league&&user)void load();
 },15000);
 window.SEC_SOCIAL={connect,setStandings,render,renderChampionship:championshipHtml,load,refreshDisplay:update,getChampions:()=>champions.map(c=>({...c}))};
 })();
