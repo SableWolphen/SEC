@@ -55,7 +55,7 @@ function simplify(){
  mountAppearance();
  // Five main destinations; account and appearance stay reachable through profile.
  document.querySelectorAll('.bottom-nav [data-nav="settings"],.desktop-nav [data-nav="settings"]').forEach(b=>{
- b.dataset.nav='more';b.setAttribute('aria-label','More destinations');const span=b.querySelector('span');if(span)span.textContent='More';else b.textContent='More';
+ b.dataset.nav='more';b.setAttribute('aria-label','Clubhouse');const span=b.querySelector('span');if(span)span.textContent='Clubhouse';else b.textContent='Clubhouse';
  });
  // The native Home already has progress, sport links, and quick actions.
  // Do not mount a second dashboard above it.
