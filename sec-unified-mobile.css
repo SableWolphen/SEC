@@ -73,3 +73,29 @@ button:disabled{cursor:not-allowed}
  #sds-trophy-case .museum-rivalries{grid-template-columns:minmax(0,1fr)}
  #sds-trophy-case .museum-school-expanded .sds-trophy-grid{grid-template-columns:minmax(0,1fr)!important}
 }
+
+/* Gamedays 3.0: device-local appearance; team and outcome colors remain semantic. */
+:root[data-gd-theme="stadium"]{color-scheme:dark;--gd-bg:#090e17;--gd-panel:#151e2c;--gd-border:#26364a;--gd-gold:#c6f65e;--gd-text:#edf3fa;--gd-muted:#aab8ca;--gd-on-accent:#10180b;--bg:var(--gd-bg);--bg2:var(--gd-bg);--panel:var(--gd-panel);--panel2:var(--gd-panel);--card:var(--gd-panel);--border:var(--gd-border);--text:var(--gd-text);--muted:var(--gd-muted);--soft:var(--gd-muted);--lime:var(--gd-gold);--lime-dark:var(--gd-gold);--sds-gold:var(--gd-gold);--sds-panel:var(--gd-panel)}
+:root[data-gd-theme="broadcast"]{color-scheme:dark;--gd-bg:#0a1428;--gd-panel:#192a44;--gd-border:#344b6b;--gd-gold:#67aaff;--gd-text:#f2f6fc;--gd-muted:#b5c5dc;--gd-on-accent:#09182a;--bg:var(--gd-bg);--bg2:var(--gd-bg);--panel:var(--gd-panel);--panel2:var(--gd-panel);--card:var(--gd-panel);--border:var(--gd-border);--text:var(--gd-text);--muted:var(--gd-muted);--soft:var(--gd-muted);--lime:var(--gd-gold);--lime-dark:var(--gd-gold);--sds-gold:var(--gd-gold);--sds-panel:var(--gd-panel)}
+:root[data-gd-theme="championship"]{color-scheme:dark;--gd-bg:#111110;--gd-panel:#242422;--gd-border:#45443e;--gd-gold:#edc477;--gd-text:#f8f5ed;--gd-muted:#bdbbb0;--gd-on-accent:#19170f;--bg:var(--gd-bg);--bg2:var(--gd-bg);--panel:var(--gd-panel);--panel2:var(--gd-panel);--card:var(--gd-panel);--border:var(--gd-border);--text:var(--gd-text);--muted:var(--gd-muted);--soft:var(--gd-muted);--lime:var(--gd-gold);--lime-dark:var(--gd-gold);--sds-gold:var(--gd-gold);--sds-panel:var(--gd-panel)}
+:root[data-gd-theme="light"]{color-scheme:light;--gd-bg:#f1f4f8;--gd-panel:#ffffff;--gd-border:#cbd5e1;--gd-gold:#2054d6;--gd-text:#172339;--gd-muted:#526177;--gd-on-accent:#ffffff;--bg:var(--gd-bg);--bg2:var(--gd-bg);--panel:var(--gd-panel);--panel2:var(--gd-panel);--card:var(--gd-panel);--border:var(--gd-border);--text:var(--gd-text);--muted:var(--gd-muted);--soft:var(--gd-muted);--lime:var(--gd-gold);--lime-dark:var(--gd-gold);--sds-gold:var(--gd-gold);--sds-panel:var(--gd-panel)}
+
+html[data-gd-theme] body{color:var(--gd-text)!important;background:var(--gd-bg)!important}
+html[data-gd-theme] :is(.site-header,.bottom-nav,.desktop-nav,.profile-chip,.hq-app-metric,.hq-panel,.game-card,.sport-game-card,.content-card,.sport-league-shell,.museum-rivalry,.museum-school,.sds-notice-card,.sec-screen-intro,.sec-more-row,.sec-pick-modal,.weekly-score-strip,.league-hero){background:var(--gd-panel)!important;border-color:var(--gd-border)!important;color:var(--gd-text)!important}
+html[data-gd-theme] :is(.primary-btn,.hq-primary,.sec-pick-save,.hq-sport-tabs button.suggested,.brand-mark){background:var(--gd-gold)!important;color:var(--gd-on-accent)!important}
+html[data-gd-theme] :is(.nav-link.active,.mobile-nav-btn.active,.brand-title>span,.hq-app-metric>strong,.page-intro h1 em){color:var(--gd-gold)!important}
+html[data-gd-theme] :is(.nav-link,.mobile-nav-btn):not(.active){color:var(--gd-muted)!important}
+html[data-gd-theme] :is(.ambient-one,.ambient-two){opacity:0}
+html[data-gd-theme] :is(.page-intro p,.museum-muted,.hq-app-metric>span,.hq-app-metric small){color:var(--gd-muted)!important}
+html[data-gd-theme] #gd-appearance{background:var(--gd-panel);border:1px solid var(--gd-border);border-radius:16px;padding:16px;margin:12px 0;color:var(--gd-text)}
+#gd-appearance h2{font-size:20px;margin:0 0 4px;color:var(--gd-text)}
+#gd-appearance p{color:var(--gd-muted);font-size:13px;margin:0 0 12px}
+.gd-theme-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gd-theme-option{min-width:0;min-height:78px;border:1px solid var(--gd-border);border-radius:12px;background:var(--gd-bg);color:var(--gd-text);text-align:left;padding:10px;display:grid;gap:6px}
+.gd-theme-option[aria-pressed="true"]{outline:2px solid var(--gd-gold);outline-offset:1px}
+.gd-theme-swatches{display:flex;gap:5px}.gd-theme-swatches i{display:block;height:20px;flex:1;border:1px solid #8391a577;border-radius:5px}
+.gd-theme-label{font-size:13px;font-weight:800}.gd-theme-selected{font-size:11px;color:var(--gd-muted)}
+html[data-gd-theme="light"] :is(.page-intro h1,.hq-panel h3,.hq-panel h2,.museum-section h3,.sds-trophy-name,.sport-game-card .sport-team-name,.game-card .team-name,.sport-standings td,.sport-standings th){color:var(--gd-text)!important}
+html[data-gd-theme="light"] :is(input,select,textarea){background:var(--gd-panel);color:var(--gd-text);border-color:var(--gd-border)}
+html[data-gd-theme="light"] :is(.hq-feature-card,.hq-calm-links,.hq-around-news,.museum-achieve,.museum-champ-grid,.sport-standings,.sport-week-list,.sec-settings-shortcuts){background:var(--gd-panel)!important;color:var(--gd-text)!important}
+html[data-gd-theme="light"] :is(.hq-stadium-hero,.sport-team-option,.team-choice){color:#f7f9fb}
