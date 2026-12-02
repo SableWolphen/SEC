@@ -207,3 +207,23 @@ html[data-gd-theme] #settings-view .gd-settings-notifications{background:var(--g
 html[data-gd-theme] #settings-view .gd-settings-notifications h2{font-size:20px;margin:0 0 10px}
 html[data-gd-theme] #sds-trophy-case .museum-filter{display:none}
 html[data-gd-theme] #sds-trophy-case .museum-sports button{min-height:44px}
+
+html[data-gd-theme] #more-view .page-intro{display:flex;align-items:center;justify-content:space-between;gap:12px}
+html[data-gd-theme] .gd-club-gear,html[data-gd-theme] .gd-settings-back{border:1px solid var(--gd-border);background:var(--gd-panel);color:var(--gd-text);border-radius:12px;padding:10px 15px;min-height:44px}
+html[data-gd-theme] .gd-club-profile{display:flex;align-items:center;gap:14px;width:100%;border:0;background:transparent;color:var(--gd-text);text-align:left;padding:10px 0 20px}
+html[data-gd-theme] .gd-club-profile>span:nth-child(2){flex:1;display:grid;gap:4px}
+html[data-gd-theme] .gd-club-profile small,html[data-gd-theme] .gd-club-grid small{color:var(--gd-muted);font-size:12px}
+html[data-gd-theme] .gd-club-avatar{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--gd-panel);font-size:24px;font-weight:800;color:var(--gd-gold)}
+html[data-gd-theme] .gd-club-champion{display:flex;justify-content:space-between;align-items:center;padding:20px;border:1px solid var(--gd-border);background:var(--gd-panel);border-radius:16px;margin-bottom:16px;color:var(--gd-text)}
+html[data-gd-theme] .gd-club-champion h2{margin:5px 0;font-size:22px}
+html[data-gd-theme] .gd-club-champion strong{color:var(--gd-gold)}
+html[data-gd-theme] .gd-club-champion>span{font-size:48px}
+html[data-gd-theme] .gd-club-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+html[data-gd-theme] .gd-club-grid>button{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;padding:18px 14px;min-height:130px;background:var(--gd-panel);color:var(--gd-text);border:1px solid var(--gd-border);border-radius:15px}
+html[data-gd-theme] .gd-club-icon{color:var(--gd-gold)}
+html[data-gd-theme] .gd-club-icon svg{width:30px;height:30px}
+html[data-gd-theme] .gd-settings-category{background:var(--gd-panel);border:1px solid var(--gd-border);border-radius:14px;margin:12px 0;padding:0 14px;color:var(--gd-text)}
+html[data-gd-theme] .gd-settings-category>summary{cursor:pointer;padding:17px 0;font-size:16px;font-weight:750}
+html[data-gd-theme] .gd-settings-category[open]{padding-bottom:14px}
+html[data-gd-theme] .gd-settings-category .secondary-grid{grid-template-columns:minmax(0,1fr)}
+@media(max-width:540px){html[data-gd-theme] .bottom-nav button[data-nav="more"] span{font-size:10px}}
