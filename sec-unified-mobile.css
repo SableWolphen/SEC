@@ -227,3 +227,15 @@ html[data-gd-theme] .gd-settings-category>summary{cursor:pointer;padding:17px 0;
 html[data-gd-theme] .gd-settings-category[open]{padding-bottom:14px}
 html[data-gd-theme] .gd-settings-category .secondary-grid{grid-template-columns:minmax(0,1fr)}
 @media(max-width:540px){html[data-gd-theme] .bottom-nav button[data-nav="more"] span{font-size:10px}}
+
+/* League-first social experience */
+html[data-gd-theme] #fan-league-tabs{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px}
+html[data-gd-theme] #fan-league-tabs[hidden]{display:none}
+html[data-gd-theme] #fan-league-tabs button{flex:1 0 auto;min-height:44px;border-radius:10px;font-size:12px;white-space:nowrap;background:var(--gd-panel);color:var(--gd-muted);border:1px solid var(--gd-border)}
+html[data-gd-theme] #fan-league-tabs button[hidden]{display:none}
+html[data-gd-theme] #fan-league-tabs button[aria-selected="true"]{background:var(--gd-gold);color:var(--gd-on-accent);border-color:var(--gd-gold)}
+html[data-gd-theme] #fan-brag-arena .brag-showcase-hero{padding:16px;background:var(--gd-panel);color:var(--gd-text);border:1px solid var(--gd-border);border-radius:14px;box-shadow:none}
+html[data-gd-theme] #fan-brag-arena .brag-showcase-hero h2{font-size:clamp(24px,4vw,32px);color:var(--gd-text);letter-spacing:-.5px}
+html[data-gd-theme] #fan-brag-arena .brag-showcase-story,html[data-gd-theme] #fan-brag-arena .brag-showcase-more{background:var(--gd-panel);color:var(--gd-text);border:1px solid var(--gd-border);border-radius:12px}
+html[data-gd-theme] #fan-brag-arena .brag-showcase-more>summary{min-height:44px;padding:12px;color:var(--gd-text)}
+html[data-gd-theme] #fan-brag-arena .brag-showcase-stories{grid-template-columns:minmax(0,1fr)}
