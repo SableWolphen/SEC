@@ -1,34 +1,59 @@
 {
-  "updated_at": "2026-12-04T09:11:10.492525Z",
-  "checked_at": "2026-12-04T09:11:10.492525Z",
+  "updated_at": "2026-12-04T18:03:26.111491Z",
+  "checked_at": "2026-12-04T18:03:26.111491Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "fd1eaa11a3d732ec",
-      "title": "Sources: LSU's Will Wade to serve multigame suspension for playing RJ Luis Jr.",
-      "summary": "Will Wade will serve a multigame suspension as part of LSU's punishment for playing RJ Luis Jr. last month, sources told ESPN.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50681025/sources-lsu-wade-serve-multigame-suspension",
+      "id": "b0d5e63fe6e6581f",
+      "title": "Georgia DE Gabe Harris Jr. arrested for DUI, speeding",
+      "summary": "Georgia defensive end Gabe Harris Jr. was arrested and charged with driving under the influence and speeding last week.",
+      "url": "https://www.espn.com/college-football/story/_/id/50685486/georgia-de-gabe-harris-jr-arrested-dui-speeding",
       "source": "ESPN",
-      "published_at": "2026-12-04T05:53:28Z",
-      "sport": "basketball",
+      "published_at": "2026-12-04T17:46:54Z",
+      "sport": "football",
       "teams": [
-        "LSU"
+        "Georgia"
       ],
       "breaking": false
     },
     {
-      "id": "8ab5c77d35a355cb",
-      "title": "Weber State Wildcats vs. Utah Tech Trailblazers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50681510/game-highlights",
+      "id": "3ad12d704846716f",
+      "title": "What to know about 'College GameDay' at the SEC Championship",
+      "summary": "\"College GameDay\" heads to Atlanta for the SEC Championship.",
+      "url": "https://www.espn.com/college-football/story/_/id/50685329/2026-college-gameday-sec-championship",
       "source": "ESPN",
-      "published_at": "2026-12-04T04:07:15Z",
-      "sport": "basketball",
+      "published_at": "2026-12-04T17:11:41Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "78882782de8e6dec",
+      "title": "4-star CB Jermaine Cobbins reclassifies to 2027, commits to Vanderbilt",
+      "summary": "Four-star cornerback Jermaine Cobbins, ESPN's No. 27 overall recruit in the 2028 class, has reclassified into the 2027 cycle and committed to Vanderbilt, he announced Friday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50685213/4-star-cb-cobbins-reclassifies-2027-commits-vanderbilt",
+      "source": "ESPN",
+      "published_at": "2026-12-04T16:54:03Z",
+      "sport": "football",
       "teams": [
-        "Kentucky"
+        "Vanderbilt"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "e853ee64a812b6dd",
+      "title": "Should Texas lose its CFP bye if Longhorns don't beat Georgia?",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50684229/should-texas-lose-cfp-bye-longhorns-beat-georgia",
+      "source": "ESPN",
+      "published_at": "2026-12-04T14:02:34Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
       ],
       "breaking": false
     },
@@ -42,46 +67,6 @@
       "sport": "football",
       "teams": [
         "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2d829d6880a214fd",
-      "title": "SEC, LSU reach resolution, ending threat of expelling school",
-      "summary": "LSU and the SEC reached an agreement Thursday to keep the school in the conference after the Tigers had run afoul of rules prohibiting former professional athletes.",
-      "url": "https://www.espn.com/college-football/story/_/id/50678211/sec-lsu-reach-resolution-ending-threat-expelling-school",
-      "source": "ESPN",
-      "published_at": "2026-12-04T03:25:34Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "45c6fa0f1a9525f9",
-      "title": "Missouri State Bears vs. Arkansas St Red Wolves: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50681040/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-04T03:16:26Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas",
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d276fcb841be65ac",
-      "title": "South Dakota Coyotes vs. North Florida Ospreys: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50680523/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-04T02:26:39Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
       ],
       "breaking": false
     },
@@ -182,19 +167,6 @@
       "breaking": false
     },
     {
-      "id": "0a75054459e7bc83",
-      "title": "Final 2026 Bottom 10: Alabama, UTEP both left at a loss",
-      "summary": "The Tide seemingly let a CFP berth slip away, but who was the best of the worst for 2026?",
-      "url": "https://www.espn.com/college-football/story/_/id/50659774/final-2027-bottom-10-alabama-utep",
-      "source": "ESPN",
-      "published_at": "2026-12-03T02:18:16Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
       "id": "9a6b2a0a9ad9f973",
       "title": "How new OC hires Witten and Norvell will boost Oklahoma, Texas A&M",
       "summary": "SEC Network's Gene Chizik and Matt Stinchcomb highlight the excitement from the Sooners when promoting Jason Witten and explain how Mike Norvell can ease stress on Mike Elko.",
@@ -249,72 +221,6 @@
       "breaking": false
     },
     {
-      "id": "3023db851cb8b9a1",
-      "title": "SEC postpones vote on whether to expel LSU until Monday",
-      "summary": "The SEC has postponed its scheduled vote on whether to expel LSU from the conference from Thursday to Monday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50664226/sec-postpones-vote-whether-expel-lsu-monday",
-      "source": "ESPN",
-      "published_at": "2026-12-02T17:39:32Z",
-      "sport": "football",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "364a7842552bbd5d",
-      "title": "Betting lines for conference championships: Utes, Hurricanes slim favorites",
-      "summary": "Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50645400/2026-college-football-conference-championship-betting-lines-odds",
-      "source": "ESPN",
-      "published_at": "2026-12-02T16:32:37Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "cdb6d88824192e95",
-      "title": "Stephen A.: Kalen DeBoer should not have succeeded Nick Saban at Alabama",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50664740/kalen-deboer-not-succeeded-nick-saban-alabama",
-      "source": "ESPN",
-      "published_at": "2026-12-02T15:55:30Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "757630c2cf57a147",
-      "title": "Why Finebaum is looking at delay of LSU expulsion meeting as a positive sign",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50664328/why-finebaum-looking-delay-lsu-expulsion-meeting-positive-sign",
-      "source": "ESPN",
-      "published_at": "2026-12-02T15:18:38Z",
-      "sport": "football",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "cb1ee86e49b86405",
-      "title": "Paul Finebaum: Alabama fans have had enough of Kalen DeBoer",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50663722/alabama-fans-had-enough-kalen-deboer",
-      "source": "ESPN",
-      "published_at": "2026-12-02T13:43:28Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
       "id": "3a9a80b33fa59388",
       "title": "Alabama falls, Iowa rises in penultimate College Football Playoff rankings of 2026",
       "summary": "Here's everything you need to know from the fourth College Football Playoff rankings revealed on December 1, 2026.",
@@ -336,19 +242,6 @@
       "published_at": "2026-11-29T15:45:05Z",
       "sport": "football",
       "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "fca5d0b162e007e8",
-      "title": "Vanderbilt basketball eyeing new heights behind veteran guard Tyler Tanner",
-      "summary": "Coming off a heartbreaking March Madness loss in 2026, junior point guard Tyler Tanner chose to stay in Nashville to lead a young Vanderbilt roster hungry for a deep tournament run.",
-      "url": "https://www.ncaa.com/news/basketball-men/article/2026-11-25/vanderbilt-basketball-eyeing-new-heights-behind-veteran-guard-tyler-tanner",
-      "source": "NCAA",
-      "published_at": "2026-11-25T16:49:13Z",
-      "sport": "basketball",
-      "teams": [
-        "Vanderbilt"
-      ],
       "breaking": false
     }
   ],
