@@ -1,11 +1,64 @@
 {
-  "updated_at": "2026-12-05T09:08:53.846351Z",
-  "checked_at": "2026-12-05T09:08:53.846351Z",
+  "updated_at": "2026-12-05T18:03:49.532613Z",
+  "checked_at": "2026-12-05T18:03:49.532613Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "2c60d1bf0c0cf55e",
+      "title": "McGee Essay: Gunner Stockton's always wanted to be Top Dawg",
+      "summary": "SEC Network's Ryan McGee looks back at Stockton's journey and how he always wanted to lead Georgia to the mountaintop.",
+      "url": "https://www.espn.com/video/clip/_/id/50693371/gunner-stockton-always-wanted-top-dawg",
+      "source": "ESPN",
+      "published_at": "2026-12-05T17:56:47Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "54bdf1b1ca07346c",
+      "title": "Heartbreak! Georgia student doinks $1 million kick attempt off crossbar",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50692564/heartbreak-georgia-student-doinks-1-million-kick-attempt-crossbar",
+      "source": "ESPN",
+      "published_at": "2026-12-05T17:22:15Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ad51aca7f054a1b8",
+      "title": "Texas' Colin Simmons ready for full workload vs. Georgia, sources say",
+      "summary": "Texas star pass rusher Colin Simmons is expected to return for the SEC championship game, while Georgia running back Nate Frazier is considered a game-time decision, sources told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50692353/sources-texas-colin-simmons-set-play-sec-title-game",
+      "source": "ESPN",
+      "published_at": "2026-12-05T15:53:12Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5727fcfba6c5c1fd",
+      "title": "McAfee leads Georgia fans in rendition of 'Go Dawgs' to kick off CGD",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50691873/mcafee-leads-georgia-fans-rendition-go-dawgs-kick-cgd",
+      "source": "ESPN",
+      "published_at": "2026-12-05T15:02:14Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
     {
       "id": "91201d7b2c5d1f04",
       "title": "Gunner Stockton's path to the starting role at Georgia",
@@ -45,7 +98,7 @@
         "Georgia",
         "Texas"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "ac1168feae9047b3",
@@ -174,19 +227,6 @@
       "breaking": false
     },
     {
-      "id": "6cd56df9ff9ef542",
-      "title": "Grambling Tigers vs. Tennessee State Tigers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50688144/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-05T01:12:12Z",
-      "sport": "basketball",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
       "id": "4ef83436d6daacef",
       "title": "Paul Finebaum impressed by actor Rex Linn's champ game analysis",
       "summary": "Texas superfan Linn joins The Paul Finebaum Show and holds nothing back, prompting the surprised host to make him an offer on the spot.",
@@ -214,19 +254,6 @@
       "breaking": false
     },
     {
-      "id": "0bce1cc96528949c",
-      "title": "Brown Bears vs. Bryant Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50688078/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-05T01:04:38Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
       "id": "622072eb6dd125e0",
       "title": "A deep dive into SEC Championship players and matchups to watch",
       "summary": "Roman Harper and Chase Daniel break down key pieces of No. 1 Georgia and No. 3 Texas ahead of the conference title game starting with an in-depth quarterback breakdown.",
@@ -250,19 +277,6 @@
       "sport": "football",
       "teams": [
         "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b0d5e63fe6e6581f",
-      "title": "Georgia DE Gabe Harris Jr. arrested and charged with DUI, speeding",
-      "summary": "Georgia defensive end Gabe Harris Jr. was arrested and charged with driving under the influence and speeding last week.",
-      "url": "https://www.espn.com/college-football/story/_/id/50685486/georgia-de-gabe-harris-jr-arrested-dui-speeding",
-      "source": "ESPN",
-      "published_at": "2026-12-04T21:45:01Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
       ],
       "breaking": false
     },
@@ -317,44 +331,6 @@
       "sport": "football",
       "teams": [
         "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3ad12d704846716f",
-      "title": "What to know about 'College GameDay' at the SEC Championship",
-      "summary": "\"College GameDay\" heads to Atlanta for the SEC Championship.",
-      "url": "https://www.espn.com/college-football/story/_/id/50685329/2026-college-gameday-sec-championship",
-      "source": "ESPN",
-      "published_at": "2026-12-04T17:11:41Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "78882782de8e6dec",
-      "title": "4-star CB Jermaine Cobbins reclassifies to 2027, commits to Vanderbilt",
-      "summary": "Four-star cornerback Jermaine Cobbins, ESPN's No. 27 overall recruit in the 2028 class, has reclassified into the 2027 cycle and committed to Vanderbilt, he announced Friday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50685213/4-star-cb-cobbins-reclassifies-2027-commits-vanderbilt",
-      "source": "ESPN",
-      "published_at": "2026-12-04T16:54:03Z",
-      "sport": "football",
-      "teams": [
-        "Vanderbilt"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e853ee64a812b6dd",
-      "title": "Should Texas lose its CFP bye if Longhorns don't beat Georgia?",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50684229/should-texas-lose-cfp-bye-longhorns-beat-georgia",
-      "source": "ESPN",
-      "published_at": "2026-12-04T14:02:34Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
       ],
       "breaking": false
     },
