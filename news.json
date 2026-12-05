@@ -1,11 +1,231 @@
 {
-  "updated_at": "2026-12-05T01:00:27.089844Z",
-  "checked_at": "2026-12-05T01:00:27.089844Z",
+  "updated_at": "2026-12-05T09:08:53.846351Z",
+  "checked_at": "2026-12-05T09:08:53.846351Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "91201d7b2c5d1f04",
+      "title": "Gunner Stockton's path to the starting role at Georgia",
+      "summary": "SEC Network's Ryan McGee tells Stockton's story of becoming the starting QB for the Bulldogs and the test of patience that led him to his golden opportunity.",
+      "url": "https://www.espn.com/video/clip/_/id/50690179/gunner-stockton-path-starting-role-georgia",
+      "source": "ESPN",
+      "published_at": "2026-12-05T06:19:47Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c0d9cf3f2754df21",
+      "title": "Richt, Cobb reflect on careers after being named SEC Legends",
+      "summary": "Former Kentucky star and SEC Legend Randall Cobb reflects on what made playing in the SEC so special as Mark Richt reminisces on coaching Benjamin Watson at Georgia.",
+      "url": "https://www.espn.com/video/clip/_/id/50690119/richt-cobb-reflect-careers-being-named-sec-legends",
+      "source": "ESPN",
+      "published_at": "2026-12-05T06:09:00Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1d31463d18cd035b",
+      "title": "SEC Nation crew's anticipation for title game fuels fired up preview",
+      "summary": "On SEC Now, Chase Daniel describes the SEC champ players as \"elite\" while Tim Tebow wonders if Texas can flip the tables on Georgia with pressure through physicality.",
+      "url": "https://www.espn.com/video/clip/_/id/50690084/sec-nation-crew-anticipation-title-game-fuels-fired-preview",
+      "source": "ESPN",
+      "published_at": "2026-12-05T05:59:50Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "ac1168feae9047b3",
+      "title": "Chris Doering: Deep SEC connection rooted in his love for competition",
+      "summary": "Florida alum and SEC Network analyst Doering details how much the 2026 SEC Football Legend honor means to him and describes his vision for the conference made up of \"the best of the best.\"",
+      "url": "https://www.espn.com/video/clip/_/id/50690042/deep-sec-connection-rooted-love-competition",
+      "source": "ESPN",
+      "published_at": "2026-12-05T05:44:13Z",
+      "sport": "football",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e7e9838922724381",
+      "title": "Big 12 championship: College football winners, records, stats",
+      "summary": "Oklahoma has won the most Big 12 championships in college football history. Check out more event records, stats and all-time winners now.",
+      "url": "https://www.espn.com/college-football/story/_/id/47201036/big-12-championship-college-football-winners-records-stats",
+      "source": "ESPN",
+      "published_at": "2026-12-05T05:36:31Z",
+      "sport": "football",
+      "teams": [
+        "Oklahoma"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b94db980cd145d8f",
+      "title": "Most college football conference championship titles by team",
+      "summary": "Oklahoma has won more conference championships than any other college football team, with 50 titles. Check out other top performers now.",
+      "url": "https://www.espn.com/college-football/story/_/id/47108939/most-college-football-conference-championship-titles-team",
+      "source": "ESPN",
+      "published_at": "2026-12-05T05:30:17Z",
+      "sport": "football",
+      "teams": [
+        "Oklahoma"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0efe408c355eb194",
+      "title": "Florida A&M Rattlers vs. Norfolk State Spartans: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50689178/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-05T03:44:33Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4d15e03c67072623",
+      "title": "Louisiana Tech Bulldogs vs. Georgia Southern Eagles: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50689160/full-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-05T03:41:37Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9493db4d2a473efb",
+      "title": "Analyzing conference championships' possible impacts on CFP rankings",
+      "summary": "The SEC Now crew places an emphasis on the ACC as they discuss what conference title games they feel could possibly shake up the current College Football Playoff rankings.",
+      "url": "https://www.espn.com/video/clip/_/id/50688912/analyzing-conference-championships-possible-impacts-cfp-rankings",
+      "source": "ESPN",
+      "published_at": "2026-12-05T02:57:47Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "d1864ec95ed7761a",
+      "title": "Pete Thamel discusses what's next after agreement between SEC and LSU",
+      "summary": "As the Tigers are now in good standing with the conference, ESPN's Thamel gives the specifics on what will happen in Baton Rouge moving forward.",
+      "url": "https://www.espn.com/video/clip/_/id/50688862/pete-thamel-discusses-next-agreement-sec-lsu",
+      "source": "ESPN",
+      "published_at": "2026-12-05T02:54:39Z",
+      "sport": "football",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "74f79213d2f38458",
+      "title": "Smart calls No. 1 Georgia QB Stockton the 'ultimate competitor'",
+      "summary": "Kirby Smart says \"nobody really understands how much [Gunner Stockton] hates to lose\" while discussing this season's SEC Championship and memories from years past.",
+      "url": "https://www.espn.com/video/clip/_/id/50688285/smart-calls-no-1-georgia-qb-stockton-ultimate-competitor",
+      "source": "ESPN",
+      "published_at": "2026-12-05T01:27:13Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "969ade989110b0c2",
+      "title": "Sarkisian weighs the significance of SEC Championship, uplifts Manning",
+      "summary": "Steve Sarkisian emphasizes the impact of competing for a conference title as he reviews QB Arch Manning's performance this season and No. 5 Texas' growth.",
+      "url": "https://www.espn.com/video/clip/_/id/50688193/sarkisian-weighs-significance-sec-championship-uplifts-manning",
+      "source": "ESPN",
+      "published_at": "2026-12-05T01:19:02Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "443e09a51e188e71",
+      "title": "Smart, Sarkisian take us into their dynamic outside of football",
+      "summary": "Though they are foes on the field preparing to battle for the SEC title, Kirby Smart and Steve Sarkisian share how connected they are outside of the sport.",
+      "url": "https://www.espn.com/video/clip/_/id/50688053/smart-sarkisian-take-us-their-dynamic-football",
+      "source": "ESPN",
+      "published_at": "2026-12-05T01:16:36Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "6cd56df9ff9ef542",
+      "title": "Grambling Tigers vs. Tennessee State Tigers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50688144/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-05T01:12:12Z",
+      "sport": "basketball",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4ef83436d6daacef",
+      "title": "Paul Finebaum impressed by actor Rex Linn's champ game analysis",
+      "summary": "Texas superfan Linn joins The Paul Finebaum Show and holds nothing back, prompting the surprised host to make him an offer on the spot.",
+      "url": "https://www.espn.com/video/clip/_/id/50688105/paul-finebaum-impressed-actor-rex-linn-champ-game-analysis",
+      "source": "ESPN",
+      "published_at": "2026-12-05T01:06:57Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a846501227c5a7fc",
+      "title": "Sarkisian, Smart answer fan questions on the spot",
+      "summary": "Ahead of Georgia and Texas facing off in the SEC Championship, Steve Sarkisian and Kirby Smart sit with SEC Now's Matt Barrie to answer some fan questions that keep them on their toes.",
+      "url": "https://www.espn.com/video/clip/_/id/50688055/sarkisian-smart-answer-fan-questions-spot",
+      "source": "ESPN",
+      "published_at": "2026-12-05T01:05:48Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0bce1cc96528949c",
+      "title": "Brown Bears vs. Bryant Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50688078/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-05T01:04:38Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
     {
       "id": "622072eb6dd125e0",
       "title": "A deep dive into SEC Championship players and matchups to watch",
@@ -139,69 +359,6 @@
       "breaking": false
     },
     {
-      "id": "2d829d6880a214fd",
-      "title": "SEC, LSU reach resolution, ending threat of expelling school",
-      "summary": "LSU and the SEC reached an agreement Thursday to keep the school in the conference after the Tigers had run afoul of rules prohibiting former professional athletes.",
-      "url": "https://www.espn.com/college-football/story/_/id/50678211/sec-lsu-reach-resolution-ending-threat-expelling-school",
-      "source": "ESPN",
-      "published_at": "2026-12-04T03:25:34Z",
-      "sport": "football",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4570a4a8712abd3b",
-      "title": "Watch all-time best SEC Championship Game moments",
-      "summary": "Ahead of the 2026 SEC Championship Game, look back at the most legendary plays and wins dating back to 1992 as the game's historic 35-year run comes to an end.",
-      "url": "https://www.espn.com/video/clip/_/id/50679617/watch-all-best-sec-championship-game-moments",
-      "source": "ESPN",
-      "published_at": "2026-12-04T00:51:51Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "429087386c800c90",
-      "title": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games",
-      "summary": "Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings.",
-      "url": "https://www.espn.com/college-football/story/_/id/50678798/texas-coach-says-penalize-conference-title-game-losers",
-      "source": "ESPN",
-      "published_at": "2026-12-03T23:15:13Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "bcb70c15dfc615ef",
-      "title": "The reasons the SEC didn't expel LSU from conference",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50678113/the-reasons-sec-expel-lsu-conference",
-      "source": "ESPN",
-      "published_at": "2026-12-03T21:41:46Z",
-      "sport": "football",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "95fa85ffc223e438",
-      "title": "Why one South Carolina commit's signing day included a live rooster",
-      "summary": "Future South Carolina quarterback Jerry Meyer III's signing day had a special attendee reflective of his new school's nickname: a live rooster.",
-      "url": "https://www.espn.com/college-football/story/_/id/50670513/south-carolina-gamecocks-national-signing-day-jerry-meyer-iii",
-      "source": "ESPN",
-      "published_at": "2026-12-03T16:37:34Z",
-      "sport": "football",
-      "teams": [
-        "South Carolina"
-      ],
-      "breaking": false
-    },
-    {
       "id": "9ccc4cd96f6272bf",
       "title": "SEC takes over ACC arenas to dominate the ACC/SEC Challenge 12-4",
       "summary": "The ACC/SEC Challenge tournament left a lot to talk about. Check out the 16 games' final scores, recaps, and big takeaways.",
@@ -209,30 +366,6 @@
       "source": "NCAA",
       "published_at": "2026-12-03T16:19:58Z",
       "sport": "basketball",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "50b78f5738647376",
-      "title": "Alabama AD Byrne on DeBoer returning as coach in 2027: 'Of course he is'",
-      "summary": "Alabama AD Greg Byrne isn't entertaining the possibility of a coaching change in 2027, telling 95.3 The Bear that Kalen DeBoer will be back as coach of the Tide next season.",
-      "url": "https://www.espn.com/college-football/story/_/id/50675385/alabama-ad-course-deboer-return-coach-27",
-      "source": "ESPN",
-      "published_at": "2026-12-03T15:22:38Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e5256253cf628730",
-      "title": "Gene Chizik names some of the SEC's best for his end-of-season awards",
-      "summary": "Chizik dishes out accolades for some of the SEC's top players this season on both sides of the football, starting with his offensive player of the year in UGA's Gunner Stockton.",
-      "url": "https://www.espn.com/video/clip/_/id/50672605/gene-chizik-names-some-sec-best-end-season-awards",
-      "source": "ESPN",
-      "published_at": "2026-12-03T06:06:41Z",
-      "sport": "football",
       "teams": [],
       "breaking": false
     },
