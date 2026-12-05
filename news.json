@@ -1,21 +1,102 @@
 {
-  "updated_at": "2026-12-04T18:03:26.111491Z",
-  "checked_at": "2026-12-04T18:03:26.111491Z",
+  "updated_at": "2026-12-05T01:00:27.089844Z",
+  "checked_at": "2026-12-05T01:00:27.089844Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "622072eb6dd125e0",
+      "title": "A deep dive into SEC Championship players and matchups to watch",
+      "summary": "Roman Harper and Chase Daniel break down key pieces of No. 1 Georgia and No. 3 Texas ahead of the conference title game starting with an in-depth quarterback breakdown.",
+      "url": "https://www.espn.com/video/clip/_/id/50687695/a-deep-dive-sec-championship-players-matchups-watch",
+      "source": "ESPN",
+      "published_at": "2026-12-05T00:15:06Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2fc9598000b6cdec",
+      "title": "Cobb discusses Kentucky's success, embraces Stein's coaching ability",
+      "summary": "SEC Legend Randall Cobb joins The Paul Finebaum Show and explains why he was happy to see the Wildcats win tough games under Will Stein's leadership.",
+      "url": "https://www.espn.com/video/clip/_/id/50687269/cobb-discusses-kentucky-success-embraces-stein-coaching-ability",
+      "source": "ESPN",
+      "published_at": "2026-12-04T22:46:43Z",
+      "sport": "football",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
       "id": "b0d5e63fe6e6581f",
-      "title": "Georgia DE Gabe Harris Jr. arrested for DUI, speeding",
+      "title": "Georgia DE Gabe Harris Jr. arrested and charged with DUI, speeding",
       "summary": "Georgia defensive end Gabe Harris Jr. was arrested and charged with driving under the influence and speeding last week.",
       "url": "https://www.espn.com/college-football/story/_/id/50685486/georgia-de-gabe-harris-jr-arrested-dui-speeding",
       "source": "ESPN",
-      "published_at": "2026-12-04T17:46:54Z",
+      "published_at": "2026-12-04T21:45:01Z",
       "sport": "football",
       "teams": [
         "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c6587e287aa7f95a",
+      "title": "Mark Richt reveals backstory of an unconventional Bulldog moment",
+      "summary": "Reflecting on their time in the throes of the UGA vs. UF rivalry, Richt recounts the game he told the Bulldogs to earn a statement penalty as Tim Tebow recalls the game aftermath.",
+      "url": "https://www.espn.com/video/clip/_/id/50686688/mark-richt-reveals-backstory-unconventional-bulldog-moment",
+      "source": "ESPN",
+      "published_at": "2026-12-04T21:26:16Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ff9b28443aa77278",
+      "title": "Langham, Peterson recall playing days at Alabama, LSU",
+      "summary": "Antonio Langham and Patrick Peterson join The Paul Finebaum Show and take a look back at their moments in college that makes them SEC Legends.",
+      "url": "https://www.espn.com/video/clip/_/id/50686596/langham-peterson-recall-playing-days-alabama-lsu",
+      "source": "ESPN",
+      "published_at": "2026-12-04T21:07:18Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "21a54181c08445b7",
+      "title": "Jones and Rice pick SEC Championship and look back on playing days",
+      "summary": "SEC Legends Felix Jones and Sidney Rice join SEC This Morning to discuss why they chose to go to Arkansas and South Carolina, respectively, and pick the winner of the final SEC title game.",
+      "url": "https://www.espn.com/video/clip/_/id/50686542/jones-rice-pick-sec-championship-look-back-playing-days",
+      "source": "ESPN",
+      "published_at": "2026-12-04T20:55:46Z",
+      "sport": "football",
+      "teams": [
+        "Arkansas",
+        "South Carolina"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "909149fac68eefb9",
+      "title": "Henderson previews SEC Championship game and Vols postseason run",
+      "summary": "SEC Legend John Henderson joins SEC This Morning to discuss who he thinks will win the SEC title, Tennessee and Josh Heupel's success, and his iconic pregame ritual.",
+      "url": "https://www.espn.com/video/clip/_/id/50686515/henderson-previews-sec-championship-game-vols-postseason-run",
+      "source": "ESPN",
+      "published_at": "2026-12-04T20:52:25Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
       ],
       "breaking": false
     },
@@ -41,7 +122,7 @@
       "teams": [
         "Vanderbilt"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "e853ee64a812b6dd",
@@ -153,71 +234,6 @@
       "published_at": "2026-12-03T06:06:41Z",
       "sport": "football",
       "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "b1cec67d6c394bec",
-      "title": "A dive into CFB roster building strategies, recruiting class rankings",
-      "summary": "The SEC Now crew uses National Signing Day to analyze roster building processes through the current dynamic landscape, and to dissect the top-ranked recruiting classes.",
-      "url": "https://www.espn.com/video/clip/_/id/50672350/a-dive-cfb-roster-building-strategies-recruiting-class-rankings",
-      "source": "ESPN",
-      "published_at": "2026-12-03T05:28:26Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "9a6b2a0a9ad9f973",
-      "title": "How new OC hires Witten and Norvell will boost Oklahoma, Texas A&M",
-      "summary": "SEC Network's Gene Chizik and Matt Stinchcomb highlight the excitement from the Sooners when promoting Jason Witten and explain how Mike Norvell can ease stress on Mike Elko.",
-      "url": "https://www.espn.com/video/clip/_/id/50669625/how-new-oc-hires-witten-norvell-boost-oklahoma-texas-am",
-      "source": "ESPN",
-      "published_at": "2026-12-03T01:14:51Z",
-      "sport": "football",
-      "teams": [
-        "Oklahoma",
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "93e7eb9d5a366901",
-      "title": "Signing day takeaways: Strong finishers, overachievers, impact QBs",
-      "summary": "Notre Dame and Miami showed closing strength, and Alabama and LSU could be feeling the heat.",
-      "url": "https://www.espn.com/college-football/recruiting/story/_/id/50658011/2027-signing-day-notre-dame-miami-alabama",
-      "source": "ESPN",
-      "published_at": "2026-12-03T00:59:29Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f32877e459cc4ec6",
-      "title": "Sources: Receiver recruit Osani Gayles flips from Alabama to Washington",
-      "summary": "Four-star wide receiver Osani Gayles flipped his commitment from Alabama to Washington on Wednesday evening, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50668999/sources-recruit-osani-gayles-flips-alabama-washington",
-      "source": "ESPN",
-      "published_at": "2026-12-03T00:10:11Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "54f400765b589ac0",
-      "title": "Laura Rutledge recalls Auburn's energy during the Iron Bowl",
-      "summary": "ESPN's Rutledge describes the aura and takes us inside the atmosphere the Tigers created on their sideline to fuel a memorable Iron Bowl upset in Tuscaloosa.",
-      "url": "https://www.espn.com/video/clip/_/id/50668673/laura-rutledge-recalls-auburn-energy-iron-bowl",
-      "source": "ESPN",
-      "published_at": "2026-12-02T23:32:00Z",
-      "sport": "football",
-      "teams": [
-        "Auburn"
-      ],
       "breaking": false
     },
     {
