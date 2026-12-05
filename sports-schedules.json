@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:08:39.287677Z",
+  "updated_at": "2026-12-05T21:59:26.300942Z",
   "sports": {
     "basketball": {
       "season": 2027,
@@ -2717,10 +2717,10 @@
           "home_code": "201",
           "away_name": "Arizona State Sun Devils",
           "home_name": "Oklahoma Sooners",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 59,
+          "home_score": 54,
+          "winner_code": "9",
+          "game_status": "final",
           "source": "ESPN",
           "espn_event_id": "401906809"
         },
@@ -2734,10 +2734,10 @@
           "home_code": "96",
           "away_name": "App State Mountaineers",
           "home_name": "Kentucky Wildcats",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 65,
+          "home_score": 76,
+          "winner_code": "96",
+          "game_status": "final",
           "source": "ESPN",
           "espn_event_id": "401921805"
         },
@@ -2751,10 +2751,10 @@
           "home_code": "99",
           "away_name": "Hofstra Pride",
           "home_name": "LSU Tigers",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 63,
+          "home_score": 86,
+          "winner_code": "99",
+          "game_status": "final",
           "source": "ESPN",
           "espn_event_id": "401921812"
         },
@@ -6896,22 +6896,22 @@
         "99": 32
       },
       "sec_team_game_counts": {
-        "99": 35,
-        "2579": 35,
-        "333": 36,
+        "142": 36,
         "2": 34,
         "8": 36,
-        "238": 35,
-        "251": 37,
-        "142": 36,
         "145": 34,
+        "2633": 35,
+        "333": 36,
+        "99": 35,
+        "251": 37,
         "245": 34,
+        "201": 34,
+        "238": 35,
         "96": 34,
         "57": 37,
         "344": 34,
         "61": 37,
-        "201": 34,
-        "2633": 35
+        "2579": 35
       },
       "warning": null
     },
@@ -6934,22 +6934,22 @@
         "99": 0
       },
       "sec_team_game_counts": {
-        "99": 0,
-        "2579": 0,
-        "333": 0,
+        "142": 0,
         "2": 0,
         "8": 0,
-        "238": 0,
-        "251": 0,
-        "142": 0,
         "145": 0,
+        "2633": 0,
+        "333": 0,
+        "99": 0,
+        "251": 0,
         "245": 0,
+        "201": 0,
+        "238": 0,
         "96": 0,
         "57": 0,
         "344": 0,
         "61": 0,
-        "201": 0,
-        "2633": 0
+        "2579": 0
       },
       "warning": "No verified individual first-pitch times yet; SEC baseball weekend series previews remain available."
     }
