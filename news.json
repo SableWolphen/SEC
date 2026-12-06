@@ -1,11 +1,51 @@
 {
-  "updated_at": "2026-12-06T07:40:46.034305Z",
-  "checked_at": "2026-12-06T07:40:46.034305Z",
+  "updated_at": "2026-12-06T17:12:48.637257Z",
+  "checked_at": "2026-12-06T17:12:48.637257Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "03dae9219ec61fed",
+      "title": "Wake Forest rises to No. 4 ahead of Texas in AP Top 25 poll",
+      "summary": "Wake Forest's win over Miami pushed the Demon Deacons into the top five of The Associated Press Top 25 for the first time ever, while Georgia remained No. 1.",
+      "url": "https://www.espn.com/college-football/story/_/id/50702840/wake-forest-rises-no-4-ahead-texas-ap-top-25-poll",
+      "source": "ESPN",
+      "published_at": "2026-12-06T16:50:47Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e01dc07c0d4bed42",
+      "title": "Would Kalen DeBoer take the Michigan job? Alabama has seen this before",
+      "summary": "DeBoer wouldn't be the first coach to walk away from the pressure in Tuscaloosa.",
+      "url": "https://www.espn.com/college-football/story/_/id/50678419/kalen-deboer-alabama-crimson-tide-michigan-wolverines",
+      "source": "ESPN",
+      "published_at": "2026-12-06T16:22:52Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "8280ae8e7f0218b1",
+      "title": "QB Gunner Stockton makes Heisman case, leads Georgia to SEC three-peat",
+      "summary": "Georgia coach Kirby Smart made a plea for Gunner Stockton to be invited to the Heisman Trophy ceremony after the quarterback led Georgia to its third straight SEC title.",
+      "url": "https://www.espn.com/college-football/story/_/id/50697469/stockton-makes-heisman-case-leads-georgia-sec-three-peat",
+      "source": "ESPN",
+      "published_at": "2026-12-06T13:14:48Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
     {
       "id": "a468b87ebb924210",
       "title": "Steve Sarkisian urges Texas to 'flush' SEC title loss, shift focus to CFP",
@@ -17,19 +57,6 @@
       "teams": [
         "Georgia",
         "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8280ae8e7f0218b1",
-      "title": "Stockton makes Heisman case, leads Georgia to SEC three-peat",
-      "summary": "Georgia coach Kirby Smart made a plea for Bulldogs' quarterback Gunner Stockton to be invited to the Heisman Trophy ceremony after Stockton led Georgia to its third straight SEC title Saturday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50697469/stockton-makes-heisman-case-leads-georgia-sec-three-peat",
-      "source": "ESPN",
-      "published_at": "2026-12-06T04:51:38Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
       ],
       "breaking": false
     },
@@ -136,19 +163,6 @@
       "breaking": false
     },
     {
-      "id": "b6f3f1407759975f",
-      "title": "Bethune-Cookman Wildcats vs. Marshall Thundering Herd: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50698449/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-06T02:21:11Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
       "id": "b8f3c42639e75127",
       "title": "Justin Williams explains how Georgia slowed down Texas",
       "summary": "After pressuring Arch Manning on 41% of his drop backs, Williams joins SEC Football Final to provide insight on the Bulldogs' defensive approach.",
@@ -159,19 +173,6 @@
       "teams": [
         "Georgia",
         "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d5ffd304266a244e",
-      "title": "South Dakota State Jackrabbits vs. Abilene Christian Wildcats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50698383/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-06T02:12:03Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
       ],
       "breaking": false
     },
@@ -267,28 +268,6 @@
         "Alabama",
         "Georgia"
       ],
-      "breaking": false
-    },
-    {
-      "id": "f463e1ab0a134855",
-      "title": "McGee Essay: A memorable trip down SEC Championship history",
-      "summary": "SEC Network's Ryan McGee takes us all the way back to the birth of the SEC title game and walks through the 34 years of conference championship history.",
-      "url": "https://www.espn.com/video/clip/_/id/50695135/memorable-trip-sec-championship-history",
-      "source": "ESPN",
-      "published_at": "2026-12-05T21:43:29Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "385b8d4e81320f85",
-      "title": "Greg Sankey shares SEC champ memories, details new procedures",
-      "summary": "On SEC Nation, Tim Tebow asks Sankey to dissect the Protect College Sports Act and Roman Harper prompts the SEC Commissioner to share his change in tune about the 24-team CFP.",
-      "url": "https://www.espn.com/video/clip/_/id/50695097/greg-sankey-shares-sec-champ-memories-details-new-procedures",
-      "source": "ESPN",
-      "published_at": "2026-12-05T20:57:08Z",
-      "sport": "football",
-      "teams": [],
       "breaking": false
     },
     {
