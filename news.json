@@ -1,22 +1,163 @@
 {
-  "updated_at": "2026-12-05T18:03:49.532613Z",
-  "checked_at": "2026-12-05T18:03:49.532613Z",
+  "updated_at": "2026-12-06T00:09:53.148355Z",
+  "checked_at": "2026-12-06T00:09:53.148355Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "2c60d1bf0c0cf55e",
-      "title": "McGee Essay: Gunner Stockton's always wanted to be Top Dawg",
-      "summary": "SEC Network's Ryan McGee looks back at Stockton's journey and how he always wanted to lead Georgia to the mountaintop.",
-      "url": "https://www.espn.com/video/clip/_/id/50693371/gunner-stockton-always-wanted-top-dawg",
+      "id": "5812dc54c4fda42f",
+      "title": "Alabama A&M Bulldogs vs. Prairie View A&M Panthers: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50696921/full-highlights",
       "source": "ESPN",
-      "published_at": "2026-12-05T17:56:47Z",
+      "published_at": "2026-12-05T23:47:07Z",
       "sport": "football",
       "teams": [
+        "Alabama",
         "Georgia"
       ],
+      "breaking": false
+    },
+    {
+      "id": "501841bc2e84c86d",
+      "title": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
+      "summary": "Kansas coach Bill Self, 63, said Saturday he will miss the No.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri",
+      "source": "ESPN",
+      "published_at": "2026-12-05T23:42:15Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e35ec9698337ab81",
+      "title": "New Hampshire Wildcats vs. Boston University Terriers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50696855/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-05T23:40:25Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "871b350e39eb23a2",
+      "title": "Texas A&M-CC Islanders vs. Nicholls Colonels: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50696787/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-05T23:30:17Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "588a73af240088d6",
+      "title": "Oral Roberts Golden Eagles vs. Arkansas Razorbacks: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50696643/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-05T23:14:00Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "cd7caed635417e02",
+      "title": "LSU's Will Wade to serve ban vs. UL-Lafayette, South Carolina, Alabama",
+      "summary": "LSU men's basketball coach Will Wade will serve a three-game suspension that includes games against Louisiana-Lafayette, South Carolina and Alabama.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50695777/lsu-wade-serve-3-game-ban-vs-south-carolina-alabama",
+      "source": "ESPN",
+      "published_at": "2026-12-05T22:42:51Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
+        "LSU",
+        "South Carolina"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f463e1ab0a134855",
+      "title": "McGee Essay: A memorable trip down SEC Championship history",
+      "summary": "SEC Network's Ryan McGee takes us all the way back to the birth of the SEC title game and walks through the 34 years of conference championship history.",
+      "url": "https://www.espn.com/video/clip/_/id/50695135/memorable-trip-sec-championship-history",
+      "source": "ESPN",
+      "published_at": "2026-12-05T21:43:29Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "385b8d4e81320f85",
+      "title": "Greg Sankey shares SEC champ memories, details new procedures",
+      "summary": "On SEC Nation, Tim Tebow asks Sankey to dissect the Protect College Sports Act and Roman Harper prompts the SEC Commissioner to share his change in tune about the 24-team CFP.",
+      "url": "https://www.espn.com/video/clip/_/id/50695097/greg-sankey-shares-sec-champ-memories-details-new-procedures",
+      "source": "ESPN",
+      "published_at": "2026-12-05T20:57:08Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "ad51aca7f054a1b8",
+      "title": "Texas' Colin Simmons ready for full workload vs. Georgia, sources say",
+      "summary": "Texas star pass rusher Colin Simmons is expected to return for the SEC championship game, while Georgia running back Nate Frazier is considered a game-time decision, sources told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50692353/sources-texas-colin-simmons-set-play-sec-title-game",
+      "source": "ESPN",
+      "published_at": "2026-12-05T20:54:02Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "183fd6ed10fd9db1",
+      "title": "Tennessee Tech Golden Eagles vs. Youngstown State Penguins: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50694507/full-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-05T20:18:02Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e8edd55db6c1d9c4",
+      "title": "Saturday Spin: Answering bold questions from regular season results",
+      "summary": "The SEC Nation crew spins the wheel and answers questions about the future of some SEC competitors which includes a challenge from SEC Network's Roman Harper to Mizzou.",
+      "url": "https://www.espn.com/video/clip/_/id/50694100/answering-bold-questions-regular-season-results",
+      "source": "ESPN",
+      "published_at": "2026-12-05T19:48:21Z",
+      "sport": "football",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "194132560c1a1e63",
+      "title": "Greg Sankey details college football's direction at final SEC title game",
+      "summary": "Sankey joins Marty & McGee ahead of the SEC Championship Game to discuss the sport's decision to move away from conference championship games and share other news from around the SEC.",
+      "url": "https://www.espn.com/video/clip/_/id/50693445/greg-sankey-details-college-football-direction-final-sec-title-game",
+      "source": "ESPN",
+      "published_at": "2026-12-05T18:04:43Z",
+      "sport": "football",
+      "teams": [],
       "breaking": false
     },
     {
@@ -29,20 +170,6 @@
       "sport": "football",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ad51aca7f054a1b8",
-      "title": "Texas' Colin Simmons ready for full workload vs. Georgia, sources say",
-      "summary": "Texas star pass rusher Colin Simmons is expected to return for the SEC championship game, while Georgia running back Nate Frazier is considered a game-time decision, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50692353/sources-texas-colin-simmons-set-play-sec-title-game",
-      "source": "ESPN",
-      "published_at": "2026-12-05T15:53:12Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
       ],
       "breaking": false
     },
@@ -140,19 +267,6 @@
       "breaking": false
     },
     {
-      "id": "0efe408c355eb194",
-      "title": "Florida A&M Rattlers vs. Norfolk State Spartans: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50689178/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-05T03:44:33Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
       "id": "4d15e03c67072623",
       "title": "Louisiana Tech Bulldogs vs. Georgia Southern Eagles: Full Highlights",
       "summary": "",
@@ -162,175 +276,6 @@
       "sport": "football",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9493db4d2a473efb",
-      "title": "Analyzing conference championships' possible impacts on CFP rankings",
-      "summary": "The SEC Now crew places an emphasis on the ACC as they discuss what conference title games they feel could possibly shake up the current College Football Playoff rankings.",
-      "url": "https://www.espn.com/video/clip/_/id/50688912/analyzing-conference-championships-possible-impacts-cfp-rankings",
-      "source": "ESPN",
-      "published_at": "2026-12-05T02:57:47Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "d1864ec95ed7761a",
-      "title": "Pete Thamel discusses what's next after agreement between SEC and LSU",
-      "summary": "As the Tigers are now in good standing with the conference, ESPN's Thamel gives the specifics on what will happen in Baton Rouge moving forward.",
-      "url": "https://www.espn.com/video/clip/_/id/50688862/pete-thamel-discusses-next-agreement-sec-lsu",
-      "source": "ESPN",
-      "published_at": "2026-12-05T02:54:39Z",
-      "sport": "football",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "74f79213d2f38458",
-      "title": "Smart calls No. 1 Georgia QB Stockton the 'ultimate competitor'",
-      "summary": "Kirby Smart says \"nobody really understands how much [Gunner Stockton] hates to lose\" while discussing this season's SEC Championship and memories from years past.",
-      "url": "https://www.espn.com/video/clip/_/id/50688285/smart-calls-no-1-georgia-qb-stockton-ultimate-competitor",
-      "source": "ESPN",
-      "published_at": "2026-12-05T01:27:13Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "969ade989110b0c2",
-      "title": "Sarkisian weighs the significance of SEC Championship, uplifts Manning",
-      "summary": "Steve Sarkisian emphasizes the impact of competing for a conference title as he reviews QB Arch Manning's performance this season and No. 5 Texas' growth.",
-      "url": "https://www.espn.com/video/clip/_/id/50688193/sarkisian-weighs-significance-sec-championship-uplifts-manning",
-      "source": "ESPN",
-      "published_at": "2026-12-05T01:19:02Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "443e09a51e188e71",
-      "title": "Smart, Sarkisian take us into their dynamic outside of football",
-      "summary": "Though they are foes on the field preparing to battle for the SEC title, Kirby Smart and Steve Sarkisian share how connected they are outside of the sport.",
-      "url": "https://www.espn.com/video/clip/_/id/50688053/smart-sarkisian-take-us-their-dynamic-football",
-      "source": "ESPN",
-      "published_at": "2026-12-05T01:16:36Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "4ef83436d6daacef",
-      "title": "Paul Finebaum impressed by actor Rex Linn's champ game analysis",
-      "summary": "Texas superfan Linn joins The Paul Finebaum Show and holds nothing back, prompting the surprised host to make him an offer on the spot.",
-      "url": "https://www.espn.com/video/clip/_/id/50688105/paul-finebaum-impressed-actor-rex-linn-champ-game-analysis",
-      "source": "ESPN",
-      "published_at": "2026-12-05T01:06:57Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a846501227c5a7fc",
-      "title": "Sarkisian, Smart answer fan questions on the spot",
-      "summary": "Ahead of Georgia and Texas facing off in the SEC Championship, Steve Sarkisian and Kirby Smart sit with SEC Now's Matt Barrie to answer some fan questions that keep them on their toes.",
-      "url": "https://www.espn.com/video/clip/_/id/50688055/sarkisian-smart-answer-fan-questions-spot",
-      "source": "ESPN",
-      "published_at": "2026-12-05T01:05:48Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "622072eb6dd125e0",
-      "title": "A deep dive into SEC Championship players and matchups to watch",
-      "summary": "Roman Harper and Chase Daniel break down key pieces of No. 1 Georgia and No. 3 Texas ahead of the conference title game starting with an in-depth quarterback breakdown.",
-      "url": "https://www.espn.com/video/clip/_/id/50687695/a-deep-dive-sec-championship-players-matchups-watch",
-      "source": "ESPN",
-      "published_at": "2026-12-05T00:15:06Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2fc9598000b6cdec",
-      "title": "Cobb discusses Kentucky's success, embraces Stein's coaching ability",
-      "summary": "SEC Legend Randall Cobb joins The Paul Finebaum Show and explains why he was happy to see the Wildcats win tough games under Will Stein's leadership.",
-      "url": "https://www.espn.com/video/clip/_/id/50687269/cobb-discusses-kentucky-success-embraces-stein-coaching-ability",
-      "source": "ESPN",
-      "published_at": "2026-12-04T22:46:43Z",
-      "sport": "football",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c6587e287aa7f95a",
-      "title": "Mark Richt reveals backstory of an unconventional Bulldog moment",
-      "summary": "Reflecting on their time in the throes of the UGA vs. UF rivalry, Richt recounts the game he told the Bulldogs to earn a statement penalty as Tim Tebow recalls the game aftermath.",
-      "url": "https://www.espn.com/video/clip/_/id/50686688/mark-richt-reveals-backstory-unconventional-bulldog-moment",
-      "source": "ESPN",
-      "published_at": "2026-12-04T21:26:16Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ff9b28443aa77278",
-      "title": "Langham, Peterson recall playing days at Alabama, LSU",
-      "summary": "Antonio Langham and Patrick Peterson join The Paul Finebaum Show and take a look back at their moments in college that makes them SEC Legends.",
-      "url": "https://www.espn.com/video/clip/_/id/50686596/langham-peterson-recall-playing-days-alabama-lsu",
-      "source": "ESPN",
-      "published_at": "2026-12-04T21:07:18Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "21a54181c08445b7",
-      "title": "Jones and Rice pick SEC Championship and look back on playing days",
-      "summary": "SEC Legends Felix Jones and Sidney Rice join SEC This Morning to discuss why they chose to go to Arkansas and South Carolina, respectively, and pick the winner of the final SEC title game.",
-      "url": "https://www.espn.com/video/clip/_/id/50686542/jones-rice-pick-sec-championship-look-back-playing-days",
-      "source": "ESPN",
-      "published_at": "2026-12-04T20:55:46Z",
-      "sport": "football",
-      "teams": [
-        "Arkansas",
-        "South Carolina"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "909149fac68eefb9",
-      "title": "Henderson previews SEC Championship game and Vols postseason run",
-      "summary": "SEC Legend John Henderson joins SEC This Morning to discuss who he thinks will win the SEC title, Tennessee and Josh Heupel's success, and his iconic pregame ritual.",
-      "url": "https://www.espn.com/video/clip/_/id/50686515/henderson-previews-sec-championship-game-vols-postseason-run",
-      "source": "ESPN",
-      "published_at": "2026-12-04T20:52:25Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
       ],
       "breaking": false
     },
