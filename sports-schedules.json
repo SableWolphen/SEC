@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:50:38.364309Z",
+  "updated_at": "2026-12-06T22:03:12.298190Z",
   "sports": {
     "basketball": {
       "season": 2027,
@@ -2785,10 +2785,10 @@
           "home_code": "57",
           "away_name": "Vermont Catamounts",
           "home_name": "Florida Gators",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 47,
+          "home_score": 87,
+          "winner_code": "57",
+          "game_status": "final",
           "source": "ESPN",
           "espn_event_id": "401906776"
         },
@@ -2802,10 +2802,10 @@
           "home_code": "2579",
           "away_name": "UT Martin Skyhawks",
           "home_name": "South Carolina Gamecocks",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 57,
+          "home_score": 64,
+          "winner_code": "2579",
+          "game_status": "final",
           "source": "ESPN",
           "espn_event_id": "401921822"
         },
@@ -6896,22 +6896,22 @@
         "99": 32
       },
       "sec_team_game_counts": {
-        "251": 37,
-        "96": 34,
-        "201": 34,
-        "245": 34,
-        "8": 36,
-        "2": 34,
-        "61": 37,
-        "145": 34,
-        "99": 35,
         "2633": 35,
         "57": 37,
-        "333": 36,
-        "238": 35,
+        "145": 34,
+        "201": 34,
+        "2": 34,
         "344": 34,
+        "61": 37,
+        "96": 34,
+        "142": 36,
+        "99": 35,
+        "238": 35,
+        "245": 34,
+        "333": 36,
         "2579": 35,
-        "142": 36
+        "8": 36,
+        "251": 37
       },
       "warning": null
     },
@@ -6934,22 +6934,22 @@
         "99": 0
       },
       "sec_team_game_counts": {
-        "251": 0,
-        "96": 0,
-        "201": 0,
-        "245": 0,
-        "8": 0,
-        "2": 0,
-        "61": 0,
-        "145": 0,
-        "99": 0,
         "2633": 0,
         "57": 0,
-        "333": 0,
-        "238": 0,
+        "145": 0,
+        "201": 0,
+        "2": 0,
         "344": 0,
+        "61": 0,
+        "96": 0,
+        "142": 0,
+        "99": 0,
+        "238": 0,
+        "245": 0,
+        "333": 0,
         "2579": 0,
-        "142": 0
+        "8": 0,
+        "251": 0
       },
       "warning": "No verified individual first-pitch times yet; SEC baseball weekend series previews remain available."
     }
