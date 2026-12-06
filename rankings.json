@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T07:37:43Z",
+  "checked_at": "2026-12-06T17:54:17Z",
   "source": "ESPN",
   "sports": {
     "baseball": {
@@ -93,34 +93,34 @@
     "football": {
       "poll": "AP Top 25",
       "poll_size": 25,
-      "published_at": "2026-11-29",
+      "published_at": "2026-12-06",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://www.espn.com/college-football/rankings",
       "teams": {
         "ALA": {
-          "previous": 6,
+          "previous": 13,
           "rank": 13
         },
         "AUB": {
-          "previous": null,
-          "rank": 25
+          "previous": 25,
+          "rank": 23
         },
         "FLA": {
-          "previous": 20,
+          "previous": 18,
           "rank": 18
         },
         "MISS": {
-          "previous": 23,
+          "previous": 24,
           "rank": 24
         },
         "OU": {
-          "previous": 19,
+          "previous": 17,
           "rank": 17
         },
         "TENN": {
-          "previous": 7,
-          "rank": 6
+          "previous": 6,
+          "rank": 7
         },
         "TEX": {
           "previous": 5,
