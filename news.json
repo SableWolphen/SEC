@@ -1,11 +1,169 @@
 {
-  "updated_at": "2026-12-06T17:12:48.637257Z",
-  "checked_at": "2026-12-06T17:12:48.637257Z",
+  "updated_at": "2026-12-06T23:24:39.073661Z",
+  "checked_at": "2026-12-06T23:24:39.073661Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "88a13f1414e5c8ae",
+      "title": "Louisiana Tech Bulldogs vs. Jacksonville State Gamecocks: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50708173/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T23:05:30Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia",
+        "South Carolina"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b7f9b0e40e822210",
+      "title": "Butler Bulldogs vs. North Carolina Tar Heels: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50707591/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T22:23:36Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5ae3eeb912cd2ae9",
+      "title": "Little Rock vs. Arkansas St Red Wolves: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50707571/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T22:21:20Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c195b56ac7d36231",
+      "title": "North Alabama Lions vs. Charlotte 49ers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50706932/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T21:27:01Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2b7dea9546c7b1a1",
+      "title": "USC, Alabama, UCLA finish just outside CFP 12-team field",
+      "summary": "No. 12 USC and No. 13 Alabama were the first two teams left out of the 12-team College Football Playoff field, but there was no debate to be had by either team.",
+      "url": "https://www.espn.com/college-football/story/_/id/50704411/usc-alabama-ucla-finish-just-cfp-12-team-field",
+      "source": "ESPN",
+      "published_at": "2026-12-06T21:14:12Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e29e2268afb8b34d",
+      "title": "Alice Lloyd College Eagles vs. UNC Asheville Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50706459/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T20:59:44Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0fcc29bbf8553c23",
+      "title": "Wake Forest gets No. 4 seed over Texas in College Football Playoff",
+      "summary": "Georgia is the No. 1 seed in the College Football Playoff and will receive a first-round bye, along with Utah, Notre Dame and Wake Forest.",
+      "url": "https://www.espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff",
+      "source": "ESPN",
+      "published_at": "2026-12-06T20:40:43Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4618097b0f45a594",
+      "title": "Alabama asked for, received early bowl placement from SEC",
+      "summary": "Rather than the Citrus Bowl as the SEC's top non-playoff team, Alabama got its wish to play earlier and has been placed in the Gasparilla Bowl against Cincinnati.",
+      "url": "https://www.espn.com/college-football/story/_/id/50705546/alabama-asked-received-early-bowl-placement-sec",
+      "source": "ESPN",
+      "published_at": "2026-12-06T20:34:26Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ece73a4e82743e7c",
+      "title": "College Football Playoff bracket, schedule, rankings, seeds",
+      "summary": "Here's the official College Football Playoff, as announced on Sunday, Dec. 6 during the selection show. The 12-team bracket includes Georgia as No. 1.",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds",
+      "source": "NCAA",
+      "published_at": "2026-12-06T19:20:00Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "acbadacdff78253e",
+      "title": "UT Martin Skyhawks vs. South Carolina Gamecocks: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50704955/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T19:14:56Z",
+      "sport": "basketball",
+      "teams": [
+        "South Carolina"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f0e8fe6631884a52",
+      "title": "Vermont Catamounts vs. Florida Gators: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50704756/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T18:58:21Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6156cfa20dda0c8f",
+      "title": "Georgia, Utah, Notre Dame and Wake Forest lead final College Football Playoff rankings of 2026",
+      "summary": "Here's everything you need to know from the final College Football Playoff rankings revealed on December 6, 2026.",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-06/georgia-utah-notre-dame-and-wake-forest-lead-final-college-football-playoff-rankings",
+      "source": "NCAA",
+      "published_at": "2026-12-06T18:26:22Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
     {
       "id": "03dae9219ec61fed",
       "title": "Wake Forest rises to No. 4 ahead of Texas in AP Top 25 poll",
@@ -30,19 +188,6 @@
       "sport": "football",
       "teams": [
         "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8280ae8e7f0218b1",
-      "title": "QB Gunner Stockton makes Heisman case, leads Georgia to SEC three-peat",
-      "summary": "Georgia coach Kirby Smart made a plea for Gunner Stockton to be invited to the Heisman Trophy ceremony after the quarterback led Georgia to its third straight SEC title.",
-      "url": "https://www.espn.com/college-football/story/_/id/50697469/stockton-makes-heisman-case-leads-georgia-sec-three-peat",
-      "source": "ESPN",
-      "published_at": "2026-12-06T13:14:48Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
       ],
       "breaking": false
     },
@@ -82,58 +227,6 @@
       "published_at": "2026-12-06T04:28:05Z",
       "sport": "football",
       "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "6bcda1b5867dc0a8",
-      "title": "Weber State Wildcats vs. Southern Utah Thunderbirds: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50699339/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-06T03:43:13Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "dd5ec6d7fe8ab28c",
-      "title": "Florida Gulf Coast Eagles vs. Pepperdine Waves: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50699274/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-06T03:29:34Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e9e910d2467061a3",
-      "title": "East Texas A&M Lions vs. Stephen F. Austin Lumberjacks: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50699026/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-06T03:11:46Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "652c3b072a29defd",
-      "title": "Middle Tennessee Blue Raiders vs. Belmont Bruins: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50699012/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-06T03:09:32Z",
-      "sport": "basketball",
-      "teams": [
-        "Tennessee"
-      ],
       "breaking": false
     },
     {
@@ -198,74 +291,6 @@
       "published_at": "2026-12-06T01:47:38Z",
       "sport": "football",
       "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1f2ee27034129f6e",
-      "title": "Highlight: Gunner Stockton carries No. 1 Georgia to SEC title over No. 3 Texas",
-      "summary": "Stockton accounts for 298 total yards with a passing and rushing touchdown as the Bulldogs open a 24-3 lead in the first half and hold on down the stretch to win the SEC Championship, 27-17.",
-      "url": "https://www.espn.com/video/clip/_/id/50698053/gunner-stockton-carries-no-1-georgia-sec-title-no-3-texas",
-      "source": "ESPN",
-      "published_at": "2026-12-06T01:47:03Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "bca2f9f444f74a12",
-      "title": "Ethan Barbour says No. 1 Georgia's bond and trust is special",
-      "summary": "Barbour credits his teammates for supporting him and each other throughout the season while looking forward to playing more postseason football with the Bulldogs.",
-      "url": "https://www.espn.com/video/clip/_/id/50697887/ethan-barbour-says-no-1-georgia-bond-trust-special",
-      "source": "ESPN",
-      "published_at": "2026-12-06T01:32:31Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1d10b739f47622d0",
-      "title": "Georgia wins its third straight SEC title after downing Texas",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50697472/georgia-wins-third-straight-sec-title-downing-texas",
-      "source": "ESPN",
-      "published_at": "2026-12-06T00:56:46Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "42cf34880357e68d",
-      "title": "SEC championship: College football winners, records, stats",
-      "summary": "Alabama has won the most SEC championships in college football history. Check out more event records, stats and all-time winners now.",
-      "url": "https://www.espn.com/college-football/story/_/id/47191413/sec-championship-college-football-winners-records-stats",
-      "source": "ESPN",
-      "published_at": "2026-12-06T00:48:32Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "5812dc54c4fda42f",
-      "title": "Alabama A&M Bulldogs vs. Prairie View A&M Panthers: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50696921/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-05T23:47:07Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
         "Georgia"
       ],
       "breaking": false
