@@ -1,11 +1,260 @@
 {
-  "updated_at": "2026-12-06T00:09:53.148355Z",
-  "checked_at": "2026-12-06T00:09:53.148355Z",
+  "updated_at": "2026-12-06T07:40:46.034305Z",
+  "checked_at": "2026-12-06T07:40:46.034305Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "a468b87ebb924210",
+      "title": "Steve Sarkisian urges Texas to 'flush' SEC title loss, shift focus to CFP",
+      "summary": "Texas coach Steve Sarkisian said the negative feelings from Saturday's loss to Georgia can't linger, emphasizing that the Longhorns must shift their focus to the College Football Playoff.",
+      "url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
+      "source": "ESPN",
+      "published_at": "2026-12-06T05:53:01Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "8280ae8e7f0218b1",
+      "title": "Stockton makes Heisman case, leads Georgia to SEC three-peat",
+      "summary": "Georgia coach Kirby Smart made a plea for Bulldogs' quarterback Gunner Stockton to be invited to the Heisman Trophy ceremony after Stockton led Georgia to its third straight SEC title Saturday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50697469/stockton-makes-heisman-case-leads-georgia-sec-three-peat",
+      "source": "ESPN",
+      "published_at": "2026-12-06T04:51:38Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2c01efa437c37bc1",
+      "title": "Weber State Wildcats vs. South Dakota State Jackrabbits: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50699713/full-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T04:33:25Z",
+      "sport": "football",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a5e02e4ece09a2b0",
+      "title": "2026 SEC Championship Game: Date, time, TV channel, history",
+      "summary": "Here's the quick guide to the 2026 SEC Football Championship Game.",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-05/2026-sec-championship-game-date-time-tv-channel-history",
+      "source": "NCAA",
+      "published_at": "2026-12-06T04:28:05Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "6bcda1b5867dc0a8",
+      "title": "Weber State Wildcats vs. Southern Utah Thunderbirds: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50699339/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T03:43:13Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "dd5ec6d7fe8ab28c",
+      "title": "Florida Gulf Coast Eagles vs. Pepperdine Waves: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50699274/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T03:29:34Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e9e910d2467061a3",
+      "title": "East Texas A&M Lions vs. Stephen F. Austin Lumberjacks: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50699026/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T03:11:46Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "652c3b072a29defd",
+      "title": "Middle Tennessee Blue Raiders vs. Belmont Bruins: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50699012/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T03:09:32Z",
+      "sport": "basketball",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ba8514db3310ed19",
+      "title": "Where will Texas land in the College Football Playoff rankings?",
+      "summary": "After Texas' loss in the SEC Championship, the SEC Football Final crew analyzes where the Longhorns could land and if they could gain or lose a first-round bye.",
+      "url": "https://www.espn.com/video/clip/_/id/50698785/where-texas-land-college-football-playoff-rankings",
+      "source": "ESPN",
+      "published_at": "2026-12-06T02:47:41Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4e1c849aba9451e0",
+      "title": "Smart says it would be a 'travesty' if Stockton is not Heisman finalist",
+      "summary": "Kirby Smart makes the case for Gunner Stockton to be a finalist to win the Heisman Trophy by highlighting his elite leadership of the SEC Champion Bulldogs.",
+      "url": "https://www.espn.com/video/clip/_/id/50698446/smart-says-a-travesty-stockton-not-heisman-finalist",
+      "source": "ESPN",
+      "published_at": "2026-12-06T02:21:25Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b6f3f1407759975f",
+      "title": "Bethune-Cookman Wildcats vs. Marshall Thundering Herd: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50698449/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T02:21:11Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b8f3c42639e75127",
+      "title": "Justin Williams explains how Georgia slowed down Texas",
+      "summary": "After pressuring Arch Manning on 41% of his drop backs, Williams joins SEC Football Final to provide insight on the Bulldogs' defensive approach.",
+      "url": "https://www.espn.com/video/clip/_/id/50698426/justin-williams-explains-how-georgia-slowed-texas",
+      "source": "ESPN",
+      "published_at": "2026-12-06T02:16:51Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d5ffd304266a244e",
+      "title": "South Dakota State Jackrabbits vs. Abilene Christian Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50698383/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-06T02:12:03Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e726793429d8f2b0",
+      "title": "Chris Cole reveals what he learned about Georgia in SEC Championship",
+      "summary": "Cole discusses how the Bulldogs' resilience and physicality on defense portrayed a side of the team that he hasn't seen yet and how they're going to steadily improve because of it.",
+      "url": "https://www.espn.com/video/clip/_/id/50698274/chris-cole-reveals-learned-georgia-sec-championship",
+      "source": "ESPN",
+      "published_at": "2026-12-06T02:02:41Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3dd04abda1a06d9d",
+      "title": "Dwight Phillips Jr. details what it means to make SEC champ history",
+      "summary": "After helping the Bulldogs win the last SEC Championship, Phillips Jr. explains what it means to write his name in that history while also highlighting the support the locker room carries.",
+      "url": "https://www.espn.com/video/clip/_/id/50698084/dwight-phillips-jr-details-means-make-sec-champ-history",
+      "source": "ESPN",
+      "published_at": "2026-12-06T01:47:38Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1f2ee27034129f6e",
+      "title": "Highlight: Gunner Stockton carries No. 1 Georgia to SEC title over No. 3 Texas",
+      "summary": "Stockton accounts for 298 total yards with a passing and rushing touchdown as the Bulldogs open a 24-3 lead in the first half and hold on down the stretch to win the SEC Championship, 27-17.",
+      "url": "https://www.espn.com/video/clip/_/id/50698053/gunner-stockton-carries-no-1-georgia-sec-title-no-3-texas",
+      "source": "ESPN",
+      "published_at": "2026-12-06T01:47:03Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "bca2f9f444f74a12",
+      "title": "Ethan Barbour says No. 1 Georgia's bond and trust is special",
+      "summary": "Barbour credits his teammates for supporting him and each other throughout the season while looking forward to playing more postseason football with the Bulldogs.",
+      "url": "https://www.espn.com/video/clip/_/id/50697887/ethan-barbour-says-no-1-georgia-bond-trust-special",
+      "source": "ESPN",
+      "published_at": "2026-12-06T01:32:31Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1d10b739f47622d0",
+      "title": "Georgia wins its third straight SEC title after downing Texas",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50697472/georgia-wins-third-straight-sec-title-downing-texas",
+      "source": "ESPN",
+      "published_at": "2026-12-06T00:56:46Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "42cf34880357e68d",
+      "title": "SEC championship: College football winners, records, stats",
+      "summary": "Alabama has won the most SEC championships in college football history. Check out more event records, stats and all-time winners now.",
+      "url": "https://www.espn.com/college-football/story/_/id/47191413/sec-championship-college-football-winners-records-stats",
+      "source": "ESPN",
+      "published_at": "2026-12-06T00:48:32Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
     {
       "id": "5812dc54c4fda42f",
       "title": "Alabama A&M Bulldogs vs. Prairie View A&M Panthers: Full Highlights",
@@ -17,73 +266,6 @@
       "teams": [
         "Alabama",
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "501841bc2e84c86d",
-      "title": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
-      "summary": "Kansas coach Bill Self, 63, said Saturday he will miss the No.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri",
-      "source": "ESPN",
-      "published_at": "2026-12-05T23:42:15Z",
-      "sport": "basketball",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e35ec9698337ab81",
-      "title": "New Hampshire Wildcats vs. Boston University Terriers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50696855/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-05T23:40:25Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "871b350e39eb23a2",
-      "title": "Texas A&M-CC Islanders vs. Nicholls Colonels: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50696787/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-05T23:30:17Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "588a73af240088d6",
-      "title": "Oral Roberts Golden Eagles vs. Arkansas Razorbacks: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50696643/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-05T23:14:00Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "cd7caed635417e02",
-      "title": "LSU's Will Wade to serve ban vs. UL-Lafayette, South Carolina, Alabama",
-      "summary": "LSU men's basketball coach Will Wade will serve a three-game suspension that includes games against Louisiana-Lafayette, South Carolina and Alabama.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50695777/lsu-wade-serve-3-game-ban-vs-south-carolina-alabama",
-      "source": "ESPN",
-      "published_at": "2026-12-05T22:42:51Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
-        "LSU",
-        "South Carolina"
       ],
       "breaking": false
     },
@@ -110,176 +292,6 @@
       "breaking": false
     },
     {
-      "id": "ad51aca7f054a1b8",
-      "title": "Texas' Colin Simmons ready for full workload vs. Georgia, sources say",
-      "summary": "Texas star pass rusher Colin Simmons is expected to return for the SEC championship game, while Georgia running back Nate Frazier is considered a game-time decision, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50692353/sources-texas-colin-simmons-set-play-sec-title-game",
-      "source": "ESPN",
-      "published_at": "2026-12-05T20:54:02Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "183fd6ed10fd9db1",
-      "title": "Tennessee Tech Golden Eagles vs. Youngstown State Penguins: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50694507/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-05T20:18:02Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e8edd55db6c1d9c4",
-      "title": "Saturday Spin: Answering bold questions from regular season results",
-      "summary": "The SEC Nation crew spins the wheel and answers questions about the future of some SEC competitors which includes a challenge from SEC Network's Roman Harper to Mizzou.",
-      "url": "https://www.espn.com/video/clip/_/id/50694100/answering-bold-questions-regular-season-results",
-      "source": "ESPN",
-      "published_at": "2026-12-05T19:48:21Z",
-      "sport": "football",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "194132560c1a1e63",
-      "title": "Greg Sankey details college football's direction at final SEC title game",
-      "summary": "Sankey joins Marty & McGee ahead of the SEC Championship Game to discuss the sport's decision to move away from conference championship games and share other news from around the SEC.",
-      "url": "https://www.espn.com/video/clip/_/id/50693445/greg-sankey-details-college-football-direction-final-sec-title-game",
-      "source": "ESPN",
-      "published_at": "2026-12-05T18:04:43Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "54bdf1b1ca07346c",
-      "title": "Heartbreak! Georgia student doinks $1 million kick attempt off crossbar",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50692564/heartbreak-georgia-student-doinks-1-million-kick-attempt-crossbar",
-      "source": "ESPN",
-      "published_at": "2026-12-05T17:22:15Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "5727fcfba6c5c1fd",
-      "title": "McAfee leads Georgia fans in rendition of 'Go Dawgs' to kick off CGD",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50691873/mcafee-leads-georgia-fans-rendition-go-dawgs-kick-cgd",
-      "source": "ESPN",
-      "published_at": "2026-12-05T15:02:14Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "91201d7b2c5d1f04",
-      "title": "Gunner Stockton's path to the starting role at Georgia",
-      "summary": "SEC Network's Ryan McGee tells Stockton's story of becoming the starting QB for the Bulldogs and the test of patience that led him to his golden opportunity.",
-      "url": "https://www.espn.com/video/clip/_/id/50690179/gunner-stockton-path-starting-role-georgia",
-      "source": "ESPN",
-      "published_at": "2026-12-05T06:19:47Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c0d9cf3f2754df21",
-      "title": "Richt, Cobb reflect on careers after being named SEC Legends",
-      "summary": "Former Kentucky star and SEC Legend Randall Cobb reflects on what made playing in the SEC so special as Mark Richt reminisces on coaching Benjamin Watson at Georgia.",
-      "url": "https://www.espn.com/video/clip/_/id/50690119/richt-cobb-reflect-careers-being-named-sec-legends",
-      "source": "ESPN",
-      "published_at": "2026-12-05T06:09:00Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1d31463d18cd035b",
-      "title": "SEC Nation crew's anticipation for title game fuels fired up preview",
-      "summary": "On SEC Now, Chase Daniel describes the SEC champ players as \"elite\" while Tim Tebow wonders if Texas can flip the tables on Georgia with pressure through physicality.",
-      "url": "https://www.espn.com/video/clip/_/id/50690084/sec-nation-crew-anticipation-title-game-fuels-fired-preview",
-      "source": "ESPN",
-      "published_at": "2026-12-05T05:59:50Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ac1168feae9047b3",
-      "title": "Chris Doering: Deep SEC connection rooted in his love for competition",
-      "summary": "Florida alum and SEC Network analyst Doering details how much the 2026 SEC Football Legend honor means to him and describes his vision for the conference made up of \"the best of the best.\"",
-      "url": "https://www.espn.com/video/clip/_/id/50690042/deep-sec-connection-rooted-love-competition",
-      "source": "ESPN",
-      "published_at": "2026-12-05T05:44:13Z",
-      "sport": "football",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e7e9838922724381",
-      "title": "Big 12 championship: College football winners, records, stats",
-      "summary": "Oklahoma has won the most Big 12 championships in college football history. Check out more event records, stats and all-time winners now.",
-      "url": "https://www.espn.com/college-football/story/_/id/47201036/big-12-championship-college-football-winners-records-stats",
-      "source": "ESPN",
-      "published_at": "2026-12-05T05:36:31Z",
-      "sport": "football",
-      "teams": [
-        "Oklahoma"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b94db980cd145d8f",
-      "title": "Most college football conference championship titles by team",
-      "summary": "Oklahoma has won more conference championships than any other college football team, with 50 titles. Check out other top performers now.",
-      "url": "https://www.espn.com/college-football/story/_/id/47108939/most-college-football-conference-championship-titles-team",
-      "source": "ESPN",
-      "published_at": "2026-12-05T05:30:17Z",
-      "sport": "football",
-      "teams": [
-        "Oklahoma"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4d15e03c67072623",
-      "title": "Louisiana Tech Bulldogs vs. Georgia Southern Eagles: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50689160/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-05T03:41:37Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
       "id": "9ccc4cd96f6272bf",
       "title": "SEC takes over ACC arenas to dominate the ACC/SEC Challenge 12-4",
       "summary": "The ACC/SEC Challenge tournament left a lot to talk about. Check out the 16 games' final scores, recaps, and big takeaways.",
@@ -301,17 +313,6 @@
       "teams": [
         "Alabama"
       ],
-      "breaking": false
-    },
-    {
-      "id": "7d2b9c07c2110235",
-      "title": "2026 SEC Championship Game: Date, time, TV channel, history",
-      "summary": "Here's the quick guide to the 2026 SEC Football Championship Game.",
-      "url": "https://www.ncaa.com/news/football/article/2026-11-29/2026-sec-championship-game-date-time-tv-channel-history",
-      "source": "NCAA",
-      "published_at": "2026-11-29T15:45:05Z",
-      "sport": "football",
-      "teams": [],
       "breaking": false
     }
   ],
