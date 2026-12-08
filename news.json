@@ -1,18 +1,232 @@
 {
-  "updated_at": "2026-12-07T22:56:32.095800Z",
-  "checked_at": "2026-12-07T22:56:32.095800Z",
+  "updated_at": "2026-12-08T08:15:22.065898Z",
+  "checked_at": "2026-12-08T08:15:22.065898Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "6f20fe6150781eb4",
+      "title": "Florida quarterback Aaron Philo to return to Gators for 2027",
+      "summary": "Aaron Philo announced his decision Monday night, saying on Instagram that he will \"Run it back!\"",
+      "url": "https://www.espn.com/college-football/story/_/id/50719687/florida-quarterback-aaron-philo-return-gators-2027",
+      "source": "ESPN",
+      "published_at": "2026-12-08T04:57:17Z",
+      "sport": "football",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3ec60119afa8f7be",
+      "title": "Alabama State Hornets vs. Oklahoma Sooners: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50719499/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-08T04:22:42Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
+        "Oklahoma"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "42845f4632b36460",
+      "title": "Cole Cubelic reviews SEC champ game film to diagnose Texas' struggles",
+      "summary": "Read & React's Cubelic breaks down footage from the SEC Championship, pinpointing areas of improvement for the Longhorns to hone in ahead of their CFP first-round matchup.",
+      "url": "https://www.espn.com/video/clip/_/id/50717442/cole-cubelic-reviews-sec-champ-game-film-diagnose-texas-struggles",
+      "source": "ESPN",
+      "published_at": "2026-12-08T04:08:30Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ee1368f265934792",
+      "title": "Kentucky's Lance Heard reacts to season's final Block Party",
+      "summary": "On Read & React, offensive tackle Heard reflects on the Wildcats' season and provides some extra commentary during Cole Cubelic's favorite segment.",
+      "url": "https://www.espn.com/video/clip/_/id/50717389/kentucky-lance-heard-reacts-season-final-block-party",
+      "source": "ESPN",
+      "published_at": "2026-12-08T04:07:25Z",
+      "sport": "football",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6c9ee7d1e6ca179e",
+      "title": "Corey Stephenson details Ole Miss' resilience vs. William & Mary",
+      "summary": "Stephenson recaps his double-double performance of 17 points and 12 rebounds as he discusses how the Rebels were able to hold off the Tribe to secure the win.",
+      "url": "https://www.espn.com/video/clip/_/id/50719205/corey-stephenson-details-ole-miss-resilience-vs-william-mary",
+      "source": "ESPN",
+      "published_at": "2026-12-08T03:54:36Z",
+      "sport": "basketball",
+      "teams": [
+        "Ole Miss"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "27e23500c001fc96",
+      "title": "William & Mary Tribe vs. Ole Miss Rebels: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50719065/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-08T03:27:20Z",
+      "sport": "basketball",
+      "teams": [
+        "Ole Miss"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "32e5d8c428be6ac7",
+      "title": "MS State's Josh Hubbard on being an offensive weapon vs. Alabama A&M",
+      "summary": "Hubbard recaps his 23-point performance as he describes how he was able to stay hot offensively through both halves to secure the win over the opposing Bulldogs.",
+      "url": "https://www.espn.com/video/clip/_/id/50718808/ms-state-josh-hubbard-being-offensive-weapon-vs-alabama-am",
+      "source": "ESPN",
+      "published_at": "2026-12-08T02:50:51Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "fcb8a46497e653be",
+      "title": "Texas A&M-CC Islanders vs. LSU New Orleans Privateers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50718787/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-08T02:45:16Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU",
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1c2c5470d4af1163",
+      "title": "Alabama fires offensive coordinator Ryan Grubb",
+      "summary": "Ryan Grubb's ouster came only two hours after Alabama announced that head coach Kalen DeBoer is staying with the team.",
+      "url": "https://www.espn.com/college-football/story/_/id/50718667/alabama-fires-offensive-coordinator-ryan-grubb",
+      "source": "ESPN",
+      "published_at": "2026-12-08T02:45:11Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "cf300caa2b7401cd",
+      "title": "Kalen DeBoer says he's staying at Alabama, has not had talks with other schools",
+      "summary": "Football coach Kalen DeBoer, who had been viewed as a top contender for the Michigan job, said in a statement Monday that he is staying at Alabama.",
+      "url": "https://www.espn.com/college-football/story/_/id/50717546/kalen-deboer-confirms-staying-alabama",
+      "source": "ESPN",
+      "published_at": "2026-12-08T02:38:00Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3ff40565905e644c",
+      "title": "Florida Gulf Coast Eagles vs. Loyola Marymount Lions: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50718693/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-08T02:35:45Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a75e09c2f81ad351",
+      "title": "Welch Flames vs. Tennessee Tech Golden Eagles: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50718664/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-08T02:30:18Z",
+      "sport": "basketball",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "98a0dc5dcdefe9db",
+      "title": "Alabama A&M Bulldogs vs. Mississippi State Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50718515/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-08T02:10:54Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
+        "Georgia",
+        "Mississippi State"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a3b8f0f108219d5c",
+      "title": "East Texas A&M Lions vs. Lamar Cardinals: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50718467/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-08T02:02:05Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "892934b5fae50ce1",
+      "title": "Finebaum questions if DeBoer's commitment to Alabama is 'credible'",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50717916/finebaum-questions-deboer-commitment-alabama-credible",
+      "source": "ESPN",
+      "published_at": "2026-12-08T00:59:39Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2629de3207d5b414",
+      "title": "Where does the SEC have the most to prove this bowl season?",
+      "summary": "SEC Network's Cole Cubelic and Roman Harper choose the bowl games that they are most excited for as they discuss the areas where Oklahoma and Auburn have the upper hand.",
+      "url": "https://www.espn.com/video/clip/_/id/50717498/where-does-sec-most-prove-bowl-season",
+      "source": "ESPN",
+      "published_at": "2026-12-07T23:55:33Z",
+      "sport": "football",
+      "teams": [
+        "Auburn",
+        "Oklahoma"
+      ],
+      "breaking": false
+    },
+    {
       "id": "caffaf930f226f50",
-      "title": "Sources: Missouri quarterback Austin Simmons, 21, declares for NFL Draft",
-      "summary": "Missouri quarterback Austin Simmons, 21, who ranked third in the SEC with 3,078 passing yards, 28 touchdowns and six interceptions this season, is declaring for the NFL Draft, sources told ESPN's Adam Schefter on Monday.",
+      "title": "Sources: Missouri quarterback Austin Simmons, 21, declares for NFL draft",
+      "summary": "Missouri quarterback Austin Simmons, 21, who ranked third in the SEC with 3,078 passing yards, 28 touchdowns and six interceptions this season, is declaring for the NFL draft, sources told ESPN's Adam Schefter on Monday.",
       "url": "https://www.espn.com/college-football/story/_/id/50717033/missouri-qb-austin-simmons-declares-nfl-draft",
       "source": "ESPN",
-      "published_at": "2026-12-07T22:50:31Z",
+      "published_at": "2026-12-07T22:57:35Z",
       "sport": "football",
       "teams": [
         "Missouri"
@@ -44,7 +258,7 @@
       "teams": [
         "Arkansas"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "b5221a7281710664",
@@ -57,7 +271,7 @@
       "teams": [
         "Arkansas"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "9c5fa730ecb72ea0",
@@ -70,7 +284,7 @@
       "teams": [
         "Alabama"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "e735156ca852f72b",
@@ -83,7 +297,7 @@
       "teams": [
         "Texas"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "9ecc75c97189054f",
@@ -144,19 +358,6 @@
       "published_at": "2026-12-07T04:18:04Z",
       "sport": "football",
       "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "91d160196f997a38",
-      "title": "Vanderbilt's Tyler Tanner discusses what his parents mean to him",
-      "summary": "Tanner explains how his mom and dad, who were both college point guards, have helped shape him into the man he is today following the Commodores' win over Cal.",
-      "url": "https://www.espn.com/video/clip/_/id/50710988/vanderbilt-tyler-tanner-discusses-parents-mean-him",
-      "source": "ESPN",
-      "published_at": "2026-12-07T03:47:14Z",
-      "sport": "basketball",
-      "teams": [
-        "Vanderbilt"
-      ],
       "breaking": false
     },
     {
@@ -239,33 +440,6 @@
       "breaking": false
     },
     {
-      "id": "0fcc29bbf8553c23",
-      "title": "Wake Forest gets No. 4 seed over Texas in College Football Playoff",
-      "summary": "Georgia is the No. 1 seed in the College Football Playoff and will receive a first-round bye, along with Utah, Notre Dame and Wake Forest.",
-      "url": "https://www.espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff",
-      "source": "ESPN",
-      "published_at": "2026-12-06T23:38:09Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2b7dea9546c7b1a1",
-      "title": "USC, Alabama, UCLA finish just outside CFP 12-team field",
-      "summary": "No. 12 USC and No. 13 Alabama were the first two teams left out of the 12-team College Football Playoff field, but there was no debate to be had by either team.",
-      "url": "https://www.espn.com/college-football/story/_/id/50704411/usc-alabama-ucla-finish-just-cfp-12-team-field",
-      "source": "ESPN",
-      "published_at": "2026-12-06T21:14:12Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
       "id": "ece73a4e82743e7c",
       "title": "College Football Playoff bracket, schedule, rankings, seeds",
       "summary": "Here's the official College Football Playoff, as announced on Sunday, Dec. 6 during the selection show. The 12-team bracket includes Georgia as No. 1.",
@@ -288,20 +462,6 @@
       "sport": "football",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "03dae9219ec61fed",
-      "title": "Wake Forest rises to No. 4 ahead of Texas in AP Top 25 poll",
-      "summary": "Wake Forest's win over Miami pushed the Demon Deacons into the top five of The Associated Press Top 25 for the first time ever, while Georgia remained No. 1.",
-      "url": "https://www.espn.com/college-football/story/_/id/50702840/wake-forest-rises-no-4-ahead-texas-ap-top-25-poll",
-      "source": "ESPN",
-      "published_at": "2026-12-06T16:50:47Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
       ],
       "breaking": false
     },
