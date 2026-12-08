@@ -1,54 +1,22 @@
 {
-  "checked_at": "2026-12-08T10:57:21Z",
+  "checked_at": "2026-12-08T23:34:59Z",
   "source": "ESPN",
   "sports": {
     "baseball": {
       "poll": "D1Baseball.com Top 25",
       "poll_size": 25,
-      "published_at": "2026-06-23",
+      "published_at": "2026-05-26",
       "season": 2026,
-      "source": "NCAA",
-      "source_url": "https://www.ncaa.com/rankings/baseball/d1/d1baseballcom-top-25",
+      "source": "ESPN",
+      "source_url": "https://www.espn.com/college-baseball/rankings",
       "teams": {
-        "ALA": {
-          "previous": 16,
-          "rank": 6
+        "LSU": {
+          "previous": 20,
+          "rank": 20
         },
-        "ARK": {
-          "previous": 14,
-          "rank": 23
-        },
-        "AUB": {
-          "previous": 5,
-          "rank": 9
-        },
-        "FLA": {
-          "previous": 10,
-          "rank": 16
-        },
-        "MISS": {
-          "previous": 18,
-          "rank": 7
-        },
-        "MSST": {
-          "previous": 17,
-          "rank": 14
-        },
-        "OU": {
-          "previous": null,
-          "rank": 1
-        },
-        "TAMU": {
-          "previous": 11,
-          "rank": 17
-        },
-        "TEX": {
-          "previous": 6,
-          "rank": 5
-        },
-        "UGA": {
-          "previous": 3,
-          "rank": 3
+        "UK": {
+          "previous": 2,
+          "rank": 4
         }
       }
     },
