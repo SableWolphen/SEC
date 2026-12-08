@@ -1,21 +1,101 @@
 {
-  "updated_at": "2026-12-08T08:15:22.065898Z",
-  "checked_at": "2026-12-08T08:15:22.065898Z",
+  "updated_at": "2026-12-08T20:30:13.444314Z",
+  "checked_at": "2026-12-08T20:30:13.444314Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "557a1918f0ec0ce1",
+      "title": "A.J. Williams, No. 5 recruit in '27 class, commits to Georgia",
+      "summary": "Top-five senior A.J. Williams has committed to Georgia, he told ESPN on Tuesday, giving the Bulldogs their second top-five recruit in the past 20 years.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50724051/top-five-senior-aj-williams-commits-mike-white-georgia",
+      "source": "ESPN",
+      "published_at": "2026-12-08T20:28:25Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": true
+    },
+    {
       "id": "6f20fe6150781eb4",
       "title": "Florida quarterback Aaron Philo to return to Gators for 2027",
       "summary": "Aaron Philo announced his decision Monday night, saying on Instagram that he will \"Run it back!\"",
       "url": "https://www.espn.com/college-football/story/_/id/50719687/florida-quarterback-aaron-philo-return-gators-2027",
       "source": "ESPN",
-      "published_at": "2026-12-08T04:57:17Z",
+      "published_at": "2026-12-08T16:46:22Z",
       "sport": "football",
       "teams": [
         "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d39441f35b810444",
+      "title": "Bobo, Dawson, McGiven, Ezell, Knowles all Broyles finalists for top assistant",
+      "summary": "Georgia's Mike Bobo, Miami's Shannon Dawson, Utah's Kevin McGiven, Wake Forest's Rob Ezell and of Wake Tennessee's Jim Knowles are all finalists for the Broyles Award.",
+      "url": "https://www.espn.com/college-football/story/_/id/50722712/bobo-dawson-mcgiven-ezell-knowles-broyles-finalists",
+      "source": "ESPN",
+      "published_at": "2026-12-08T16:45:14Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1c2c5470d4af1163",
+      "title": "Alabama fires offensive coordinator Ryan Grubb",
+      "summary": "Ryan Grubb's ouster came only two hours after Alabama announced that head coach Kalen DeBoer is staying with the team.",
+      "url": "https://www.espn.com/college-football/story/_/id/50718667/alabama-fires-offensive-coordinator-ryan-grubb",
+      "source": "ESPN",
+      "published_at": "2026-12-08T16:45:06Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "c4d0c4b520acd462",
+      "title": "Stephen A. not happy Kalen DeBoer is staying at Alabama",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50722503/stephen-not-happy-kalen-deboer-staying-alabama",
+      "source": "ESPN",
+      "published_at": "2026-12-08T15:54:28Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "690c1220ae135c0d",
+      "title": "How Josh Pate feels Kalen DeBoer mishandled Michigan-Alabama situation",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50722285/how-josh-pate-feels-kalen-deboer-mishandled-michigan-alabama-situation",
+      "source": "ESPN",
+      "published_at": "2026-12-08T15:25:53Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a375b9e5d67d4c82",
+      "title": "Jimmy V Classic: Analyzing Houston-Alabama, Georgia-Duke",
+      "summary": "A blockbuster doubleheader goes down Tuesday for the Jimmy V Classic at Madison Square Garden.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
+      "source": "ESPN",
+      "published_at": "2026-12-08T13:19:23Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
+        "Georgia"
       ],
       "breaking": false
     },
@@ -86,47 +166,6 @@
       "breaking": false
     },
     {
-      "id": "32e5d8c428be6ac7",
-      "title": "MS State's Josh Hubbard on being an offensive weapon vs. Alabama A&M",
-      "summary": "Hubbard recaps his 23-point performance as he describes how he was able to stay hot offensively through both halves to secure the win over the opposing Bulldogs.",
-      "url": "https://www.espn.com/video/clip/_/id/50718808/ms-state-josh-hubbard-being-offensive-weapon-vs-alabama-am",
-      "source": "ESPN",
-      "published_at": "2026-12-08T02:50:51Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "fcb8a46497e653be",
-      "title": "Texas A&M-CC Islanders vs. LSU New Orleans Privateers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50718787/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-08T02:45:16Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU",
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1c2c5470d4af1163",
-      "title": "Alabama fires offensive coordinator Ryan Grubb",
-      "summary": "Ryan Grubb's ouster came only two hours after Alabama announced that head coach Kalen DeBoer is staying with the team.",
-      "url": "https://www.espn.com/college-football/story/_/id/50718667/alabama-fires-offensive-coordinator-ryan-grubb",
-      "source": "ESPN",
-      "published_at": "2026-12-08T02:45:11Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": true
-    },
-    {
       "id": "cf300caa2b7401cd",
       "title": "Kalen DeBoer says he's staying at Alabama, has not had talks with other schools",
       "summary": "Football coach Kalen DeBoer, who had been viewed as a top contender for the Michigan job, said in a statement Monday that he is staying at Alabama.",
@@ -136,60 +175,6 @@
       "sport": "football",
       "teams": [
         "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3ff40565905e644c",
-      "title": "Florida Gulf Coast Eagles vs. Loyola Marymount Lions: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50718693/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-08T02:35:45Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a75e09c2f81ad351",
-      "title": "Welch Flames vs. Tennessee Tech Golden Eagles: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50718664/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-08T02:30:18Z",
-      "sport": "basketball",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "98a0dc5dcdefe9db",
-      "title": "Alabama A&M Bulldogs vs. Mississippi State Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50718515/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-08T02:10:54Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
-        "Georgia",
-        "Mississippi State"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a3b8f0f108219d5c",
-      "title": "East Texas A&M Lions vs. Lamar Cardinals: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50718467/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-08T02:02:05Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
       ],
       "breaking": false
     },
@@ -234,20 +219,6 @@
       "breaking": false
     },
     {
-      "id": "8ac8f4677c65b720",
-      "title": "How to watch men's Jimmy V Classic: ESPN schedule",
-      "summary": "Alabama faces Houston and Georgia takes on Duke in a doubleheader at Madison Square Garden. Here are the tipoff times and streaming details.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50716329/2026-jimmy-v-classic-how-watch-schedule",
-      "source": "ESPN",
-      "published_at": "2026-12-07T22:00:57Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
       "id": "cd16bf7743dc4273",
       "title": "QB AJ Hill to transfer from Arkansas after limited snaps in only season",
       "summary": "Arkansas quarterback AJ Hill plans to enter the transfer portal, he told ESPN on Monday.",
@@ -283,32 +254,6 @@
       "sport": "football",
       "teams": [
         "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e735156ca852f72b",
-      "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 5",
-      "summary": "Houston, Illinois, Texas, Michigan State and Kansas lead the latest AP Top 25 men's basketball poll.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50706341/ap-mens-top-25-poll-reaction-week-5",
-      "source": "ESPN",
-      "published_at": "2026-12-07T19:54:54Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9ecc75c97189054f",
-      "title": "Illinois, Houston, Vanderbilt sit atop NCAA's initial NET rankings",
-      "summary": "The NCAA's initial NET rankings for the 2026-27 season were released on Monday, with Illinois at No. 1, followed by Houston and Vanderbilt.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714146/illinois-houston-vanderbilt-atop-ncaa-initial-net-rankings",
-      "source": "ESPN",
-      "published_at": "2026-12-07T18:20:55Z",
-      "sport": "basketball",
-      "teams": [
-        "Vanderbilt"
       ],
       "breaking": false
     },
@@ -375,32 +320,6 @@
       "breaking": false
     },
     {
-      "id": "b176608817927462",
-      "title": "Brent Venables on No. 14 OU in Citrus Bowl: 'We're built for battle'",
-      "summary": "Venables describes how the Sooners are continuing to prepare for the Citrus Bowl against No. 25 Wisconsin as he commends their ability to flip the script in order to see success.",
-      "url": "https://www.espn.com/video/clip/_/id/50710582/built-battle",
-      "source": "ESPN",
-      "published_at": "2026-12-07T02:46:25Z",
-      "sport": "football",
-      "teams": [
-        "Oklahoma"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "36afa51975c81a61",
-      "title": "How will Tennessee's disruptive defense match up against Iowa?",
-      "summary": "SEC Network's Gene Chizik and Chris Doering analyze the Vols' dominant defensive performances as they discuss the ways in which they can disrupt the Hawkeyes' gameplan.",
-      "url": "https://www.espn.com/video/clip/_/id/50710454/how-tennessee-disruptive-defense-match-iowa",
-      "source": "ESPN",
-      "published_at": "2026-12-07T02:45:34Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
       "id": "742c1641e6ee0a87",
       "title": "Heather Dinich describes talk around Texas' CFP rankings drop",
       "summary": "Dinich joins SEC Now and discusses how the Longhorns got the No. 5 spot of the CFP rankings and answers if they were penalized for their SEC Championship loss.",
@@ -410,32 +329,6 @@
       "sport": "football",
       "teams": [
         "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e9f18db12cb7f52f",
-      "title": "What does Texas need to improve before CFP?",
-      "summary": "As the Longhorns fall to No. 5 in the CFP rankings, SEC Now's Chris Doering and Gene Chizik explain why Texas needs to focus on protecting Arch Manning and the run game within the next two weeks.",
-      "url": "https://www.espn.com/video/clip/_/id/50710378/what-does-texas-need-improve-cfp",
-      "source": "ESPN",
-      "published_at": "2026-12-07T02:24:42Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4618097b0f45a594",
-      "title": "Alabama asked for, received early bowl placement from SEC",
-      "summary": "Rather than the Citrus Bowl as the SEC's top non-playoff team, Alabama got its wish to play earlier and has been placed in the Gasparilla Bowl against Cincinnati.",
-      "url": "https://www.espn.com/college-football/story/_/id/50705546/alabama-asked-received-early-bowl-placement-sec",
-      "source": "ESPN",
-      "published_at": "2026-12-07T01:44:33Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
       ],
       "breaking": false
     },
