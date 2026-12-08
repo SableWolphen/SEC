@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:03:20.307465Z",
+  "updated_at": "2026-12-08T03:46:21.019547Z",
   "sports": {
     "basketball": {
       "season": 2027,
@@ -2904,10 +2904,10 @@
           "home_code": "344",
           "away_name": "Alabama A&M Bulldogs",
           "home_name": "Mississippi State Bulldogs",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 57,
+          "home_score": 89,
+          "winner_code": "344",
+          "game_status": "final",
           "source": "ESPN",
           "espn_event_id": "401906796"
         },
@@ -2921,10 +2921,10 @@
           "home_code": "145",
           "away_name": "William & Mary Tribe",
           "home_name": "Ole Miss Rebels",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 72,
+          "home_score": 93,
+          "winner_code": "145",
+          "game_status": "final",
           "source": "ESPN",
           "espn_event_id": "401918458"
         },
@@ -6896,22 +6896,22 @@
         "99": 32
       },
       "sec_team_game_counts": {
-        "2579": 35,
+        "245": 34,
         "251": 37,
         "2633": 35,
-        "8": 36,
-        "344": 34,
-        "245": 34,
         "96": 34,
-        "333": 36,
+        "57": 37,
+        "2579": 35,
         "145": 34,
         "61": 37,
-        "2": 34,
-        "99": 35,
-        "201": 34,
         "238": 35,
+        "8": 36,
+        "333": 36,
+        "99": 35,
+        "344": 34,
+        "201": 34,
         "142": 36,
-        "57": 37
+        "2": 34
       },
       "warning": null
     },
@@ -6934,22 +6934,22 @@
         "99": 0
       },
       "sec_team_game_counts": {
-        "2579": 0,
+        "245": 0,
         "251": 0,
         "2633": 0,
-        "8": 0,
-        "344": 0,
-        "245": 0,
         "96": 0,
-        "333": 0,
+        "57": 0,
+        "2579": 0,
         "145": 0,
         "61": 0,
-        "2": 0,
-        "99": 0,
-        "201": 0,
         "238": 0,
+        "8": 0,
+        "333": 0,
+        "99": 0,
+        "344": 0,
+        "201": 0,
         "142": 0,
-        "57": 0
+        "2": 0
       },
       "warning": "No verified individual first-pitch times yet; SEC baseball weekend series previews remain available."
     }
