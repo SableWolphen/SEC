@@ -1,20 +1,60 @@
 {
-  "updated_at": "2026-12-09T05:50:49.604279Z",
-  "checked_at": "2026-12-09T05:50:49.604279Z",
+  "updated_at": "2026-12-09T21:10:50.972549Z",
+  "checked_at": "2026-12-09T21:10:50.972549Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "ac6f064582a57cba",
+      "title": "Georgia lands No. 1 RB in 2028 class as Hartsfield commits",
+      "summary": "Kevin Hartsfield, the nation's top-ranked running back in the 2028 cycle, announced his commitment to Georgia on Wednesday giving the Bulldogs the top running back in back-to-back recruiting cycles.",
+      "url": "https://www.espn.com/college-football/story/_/id/50734554/georgia-lands-no-1-rb-2028-class-hartsfield-commits",
+      "source": "ESPN",
+      "published_at": "2026-12-09T21:04:25Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": true
+    },
+    {
       "id": "b68170ea75f042d5",
-      "title": "Boumtje Boumtje lifts No. 6 Duke past Georgia in nightcap of Jimmy V Classic",
-      "summary": "Freshman center Joaquim Boumtje Boumtje set season highs with 21 points and 11 rebounds for his first career double-double as No. 6 Duke beat Georgia 74-63 on Tuesday night at Madison Square Garden in New York.",
+      "title": "Scheyer lauds Boumtje Boumtje, Blue Devils after win at Jimmy V Classic",
+      "summary": "Freshman center Joaquim Boumtje Boumtje, 17, set season highs with 21 points and 11 rebounds for his first career double-double as No.",
       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50729002/boumtje-boumtje-leads-duke-georgia-jimmy-v-classic",
       "source": "ESPN",
-      "published_at": "2026-12-09T05:35:20Z",
+      "published_at": "2026-12-09T15:28:20Z",
       "sport": "basketball",
       "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "cd19e1171c6c7a94",
+      "title": "Betting lines for the first round of the CFP: Hoosiers, Vols slim favorites",
+      "summary": "Odds and FPI predictions for the first round of the CFP.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50731846/2026-cfp-first-round-betting-lines-odds",
+      "source": "ESPN",
+      "published_at": "2026-12-09T15:23:52Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a375b9e5d67d4c82",
+      "title": "Jimmy V Classic: Analyzing Houston-Alabama, Georgia-Duke",
+      "summary": "A blockbuster doubleheader produced quality wins for Houston and Duke on Tuesday at the Jimmy V Classic.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
+      "source": "ESPN",
+      "published_at": "2026-12-09T05:55:02Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
         "Georgia"
       ],
       "breaking": false
@@ -29,20 +69,6 @@
       "sport": "basketball",
       "teams": [
         "Arkansas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a375b9e5d67d4c82",
-      "title": "Jimmy V Classic: Analyzing Houston-Alabama, Georgia-Duke",
-      "summary": "A blockbuster doubleheader produced quality wins for Houston and Duke on Tuesday at the Jimmy V Classic.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
-      "source": "ESPN",
-      "published_at": "2026-12-09T04:49:34Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
-        "Georgia"
       ],
       "breaking": false
     },
@@ -86,59 +112,6 @@
       "breaking": false
     },
     {
-      "id": "fd4552b619119829",
-      "title": "Oakland Golden Grizzlies vs. Arkansas Razorbacks: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50728457/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-09T04:03:09Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "5516ac9403a5e7cb",
-      "title": "Kentucky's Malachi Moreno on being a dynamic force vs. Bryant",
-      "summary": "Moreno recaps his performance after putting up 19 points and 11 rebounds as he discusses how he was able to protect the ball in order to help the Wildcats defeat the Bulldogs.",
-      "url": "https://www.espn.com/video/clip/_/id/50727785/kentucky-malachi-moreno-being-dynamic-force-vs-bryant",
-      "source": "ESPN",
-      "published_at": "2026-12-09T03:49:51Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia",
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "7c3f05b4aba7b1b4",
-      "title": "Jackson State Tigers vs. Texas Longhorns: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50728058/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-09T03:20:52Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d635a99aebf5384b",
-      "title": "Alabama State Hornets vs. TCU Horned Frogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50728032/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-09T03:14:48Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
       "id": "adfd86f4b0954e94",
       "title": "Eastern Michigan hires Georgia assistant Donté Williams as football coach",
       "summary": "Eastern Michigan has hired Georgia assistant Donté Williams as its football coach, the school announced Tuesday.",
@@ -149,7 +122,7 @@
       "teams": [
         "Georgia"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "5f8a395ac54f2a52",
@@ -345,32 +318,6 @@
       "sport": "football",
       "teams": [
         "Arkansas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b5221a7281710664",
-      "title": "Sources: Arkansas to hire Cory Sanders as DC, fires OC Tim Cramsey",
-      "summary": "The Arkansas Razorbacks have fired OC Tim Cramsey and are set to hire Cory Sanders as their next DC, sources confirmed to ESPN on Monday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50715641/sources-arkansas-hire-sanders-dc-fires-oc-cramsey",
-      "source": "ESPN",
-      "published_at": "2026-12-07T21:30:19Z",
-      "sport": "football",
-      "teams": [
-        "Arkansas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9c5fa730ecb72ea0",
-      "title": "Sources: Alabama backup QB Austin Mack to enter transfer portal",
-      "summary": "Austin Mack, a redshirt junior who appeared in six games this season, will have one year of eligibility remaining.",
-      "url": "https://www.espn.com/college-football/story/_/id/50716588/alabama-backup-qb-austin-mack-enter-transfer-portal",
-      "source": "ESPN",
-      "published_at": "2026-12-07T21:18:44Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
       ],
       "breaking": false
     },
