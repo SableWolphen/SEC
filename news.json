@@ -1,23 +1,194 @@
 {
-  "updated_at": "2026-12-08T20:30:13.444314Z",
-  "checked_at": "2026-12-08T20:30:13.444314Z",
+  "updated_at": "2026-12-09T05:50:49.604279Z",
+  "checked_at": "2026-12-09T05:50:49.604279Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "557a1918f0ec0ce1",
-      "title": "A.J. Williams, No. 5 recruit in '27 class, commits to Georgia",
-      "summary": "Top-five senior A.J. Williams has committed to Georgia, he told ESPN on Tuesday, giving the Bulldogs their second top-five recruit in the past 20 years.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50724051/top-five-senior-aj-williams-commits-mike-white-georgia",
+      "id": "b68170ea75f042d5",
+      "title": "Boumtje Boumtje lifts No. 6 Duke past Georgia in nightcap of Jimmy V Classic",
+      "summary": "Freshman center Joaquim Boumtje Boumtje set season highs with 21 points and 11 rebounds for his first career double-double as No. 6 Duke beat Georgia 74-63 on Tuesday night at Madison Square Garden in New York.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50729002/boumtje-boumtje-leads-duke-georgia-jimmy-v-classic",
       "source": "ESPN",
-      "published_at": "2026-12-08T20:28:25Z",
+      "published_at": "2026-12-09T05:35:20Z",
       "sport": "basketball",
       "teams": [
         "Georgia"
       ],
+      "breaking": false
+    },
+    {
+      "id": "d679a918e59d7f08",
+      "title": "Detailing how Arkansas can grow into an elite SEC team",
+      "summary": "SEC Network's Daymeon Fishback highlights the holes the Razorbacks are looking to fill as a young team finding their footing.",
+      "url": "https://www.espn.com/video/clip/_/id/50728784/detailing-how-arkansas-grow-elite-sec-team",
+      "source": "ESPN",
+      "published_at": "2026-12-09T05:02:50Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a375b9e5d67d4c82",
+      "title": "Jimmy V Classic: Analyzing Houston-Alabama, Georgia-Duke",
+      "summary": "A blockbuster doubleheader produced quality wins for Houston and Duke on Tuesday at the Jimmy V Classic.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
+      "source": "ESPN",
+      "published_at": "2026-12-09T04:49:34Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2d185b5b843ef6cc",
+      "title": "Georgia Bulldogs vs. Duke Blue Devils: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50728683/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-09T04:34:17Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f3acd9ae99e7364a",
+      "title": "Jordan Smith Jr. highlights Hogs' growth and camaraderie",
+      "summary": "Smith Jr. discusses how the young Razorbacks are growing into their roles while being distracted by his teammates.",
+      "url": "https://www.espn.com/video/clip/_/id/50728559/jordan-smith-jr-highlights-hogs-growth-camaraderie",
+      "source": "ESPN",
+      "published_at": "2026-12-09T04:26:50Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1d3a4fe92121369a",
+      "title": "IU Indy Jaguars vs. Kansas State Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50728504/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-09T04:14:14Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "fd4552b619119829",
+      "title": "Oakland Golden Grizzlies vs. Arkansas Razorbacks: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50728457/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-09T04:03:09Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5516ac9403a5e7cb",
+      "title": "Kentucky's Malachi Moreno on being a dynamic force vs. Bryant",
+      "summary": "Moreno recaps his performance after putting up 19 points and 11 rebounds as he discusses how he was able to protect the ball in order to help the Wildcats defeat the Bulldogs.",
+      "url": "https://www.espn.com/video/clip/_/id/50727785/kentucky-malachi-moreno-being-dynamic-force-vs-bryant",
+      "source": "ESPN",
+      "published_at": "2026-12-09T03:49:51Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia",
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "7c3f05b4aba7b1b4",
+      "title": "Jackson State Tigers vs. Texas Longhorns: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50728058/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-09T03:20:52Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d635a99aebf5384b",
+      "title": "Alabama State Hornets vs. TCU Horned Frogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50728032/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-09T03:14:48Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "adfd86f4b0954e94",
+      "title": "Eastern Michigan hires Georgia assistant Donté Williams as football coach",
+      "summary": "Eastern Michigan has hired Georgia assistant Donté Williams as its football coach, the school announced Tuesday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50726514/eastern-michigan-hires-georgia-assistant-donte-williams-football-coach",
+      "source": "ESPN",
+      "published_at": "2026-12-09T00:48:59Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
       "breaking": true
+    },
+    {
+      "id": "5f8a395ac54f2a52",
+      "title": "Marcus Ratcliffe gives Aggies takeaways a greater purpose",
+      "summary": "From carrying Texas A&M's flag to raising $312 per takeover, Allstate AFCA Good Works Team honoree Ratcliffe helps fund World War II veterans' return to Normandy.",
+      "url": "https://www.espn.com/video/clip/_/id/50724804/marcus-ratcliffe-gives-aggies-takeaways-greater-purpose",
+      "source": "ESPN",
+      "published_at": "2026-12-08T21:15:41Z",
+      "sport": "football",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ef3c54cd03510cd0",
+      "title": "Edwin Spillman's inspiring journey from Sierra Leone to Tennessee football",
+      "summary": "Named to the 2026 Allstate AFCA Good Works Team, Vols linebacker Spillman reflects on childhood hardships and the emotional journey that brought him to Tennessee.",
+      "url": "https://www.espn.com/video/clip/_/id/50724779/edwin-spillman-inspiring-journey-sierra-leone-tennessee-football",
+      "source": "ESPN",
+      "published_at": "2026-12-08T21:07:03Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9305428d41f19c87",
+      "title": "Colin Simmons' love for his family has grown into support for others",
+      "summary": "2026 Allstate AFCA Good Works Team member Simmons is an amazing leader on and off the field and his support for his little brother has created a foundation helping kids around Texas.",
+      "url": "https://www.espn.com/video/clip/_/id/50724543/colin-simmons-love-family-grown-support-others",
+      "source": "ESPN",
+      "published_at": "2026-12-08T20:38:02Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
     },
     {
       "id": "6f20fe6150781eb4",
@@ -57,7 +228,7 @@
       "teams": [
         "Alabama"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "c4d0c4b520acd462",
@@ -86,34 +257,6 @@
       "breaking": false
     },
     {
-      "id": "a375b9e5d67d4c82",
-      "title": "Jimmy V Classic: Analyzing Houston-Alabama, Georgia-Duke",
-      "summary": "A blockbuster doubleheader goes down Tuesday for the Jimmy V Classic at Madison Square Garden.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
-      "source": "ESPN",
-      "published_at": "2026-12-08T13:19:23Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3ec60119afa8f7be",
-      "title": "Alabama State Hornets vs. Oklahoma Sooners: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50719499/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-08T04:22:42Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
-        "Oklahoma"
-      ],
-      "breaking": false
-    },
-    {
       "id": "42845f4632b36460",
       "title": "Cole Cubelic reviews SEC champ game film to diagnose Texas' struggles",
       "summary": "Read & React's Cubelic breaks down footage from the SEC Championship, pinpointing areas of improvement for the Longhorns to hone in ahead of their CFP first-round matchup.",
@@ -136,32 +279,6 @@
       "sport": "football",
       "teams": [
         "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6c9ee7d1e6ca179e",
-      "title": "Corey Stephenson details Ole Miss' resilience vs. William & Mary",
-      "summary": "Stephenson recaps his double-double performance of 17 points and 12 rebounds as he discusses how the Rebels were able to hold off the Tribe to secure the win.",
-      "url": "https://www.espn.com/video/clip/_/id/50719205/corey-stephenson-details-ole-miss-resilience-vs-william-mary",
-      "source": "ESPN",
-      "published_at": "2026-12-08T03:54:36Z",
-      "sport": "basketball",
-      "teams": [
-        "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "27e23500c001fc96",
-      "title": "William & Mary Tribe vs. Ole Miss Rebels: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50719065/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-08T03:27:20Z",
-      "sport": "basketball",
-      "teams": [
-        "Ole Miss"
       ],
       "breaking": false
     },
@@ -254,81 +371,6 @@
       "sport": "football",
       "teams": [
         "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9cbcb31916273abc",
-      "title": "Kirby Smart discusses how he plans to get 1-seed Georgia ready for CFP",
-      "summary": "Smart reminisces on how special the SEC Championship win was as he looks ahead to the CFP and discusses the steps he is already making to prepare the Bulldogs.",
-      "url": "https://www.espn.com/video/clip/_/id/50711133/kirby-smart-discusses-how-plans-get-1-seed-georgia-ready-cfp",
-      "source": "ESPN",
-      "published_at": "2026-12-07T13:42:04Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6b6c5b7ef9faff9a",
-      "title": "Doering, Chizik made their SEC postseason predictions",
-      "summary": "SEC Now's Chris Doering and Gene Chizik make their predictions about how the conference will fare in the CFP and bowl season.",
-      "url": "https://www.espn.com/video/clip/_/id/50711210/doering-chizik-made-their-sec-postseason-predictions",
-      "source": "ESPN",
-      "published_at": "2026-12-07T13:40:30Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "9d88f48f2f7387b9",
-      "title": "Josh Heupel emphasizes need for explosive run-game tactics vs. Iowa",
-      "summary": "Heupel describes the excitement of hosting the first round of the CFP at Rocky Top as he discusses why the Vols' run game must be elite if they want to beat the Hawkeyes.",
-      "url": "https://www.espn.com/video/clip/_/id/50711238/josh-heupel-emphasizes-need-explosive-run-game-tactics-vs-iowa",
-      "source": "ESPN",
-      "published_at": "2026-12-07T13:40:06Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f1d45bf7d2aae4f7",
-      "title": "SEC Now predicts how top CFP storylines will unfold",
-      "summary": "SEC Network's Gene Chizik and Chris Doering break down which teams are facing tough paths and who could be on upset alert with the CFP bracket set.",
-      "url": "https://www.espn.com/video/clip/_/id/50711155/sec-now-predicts-how-top-cfp-storylines-unfold",
-      "source": "ESPN",
-      "published_at": "2026-12-07T04:18:04Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "82847e6448d3bd39",
-      "title": "Elijah Melendez on Auburn's confidence growth throughout season",
-      "summary": "Melendez reflects on the Tigers' 8-4 regular-season record as he describes their growth and how they plan to prepare for the TaxSlayer Gator Bowl against Louisville.",
-      "url": "https://www.espn.com/video/clip/_/id/50710835/elijah-melendez-auburn-confidence-growth-season",
-      "source": "ESPN",
-      "published_at": "2026-12-07T03:26:42Z",
-      "sport": "football",
-      "teams": [
-        "Auburn",
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "742c1641e6ee0a87",
-      "title": "Heather Dinich describes talk around Texas' CFP rankings drop",
-      "summary": "Dinich joins SEC Now and discusses how the Longhorns got the No. 5 spot of the CFP rankings and answers if they were penalized for their SEC Championship loss.",
-      "url": "https://www.espn.com/video/clip/_/id/50710605/heather-dinich-describes-talk-texas-cfp-rankings-drop",
-      "source": "ESPN",
-      "published_at": "2026-12-07T02:44:11Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     },
