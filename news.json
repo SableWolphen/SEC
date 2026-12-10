@@ -1,32 +1,110 @@
 {
-  "updated_at": "2026-12-09T21:10:50.972549Z",
-  "checked_at": "2026-12-09T21:10:50.972549Z",
+  "updated_at": "2026-12-10T09:43:09.216340Z",
+  "checked_at": "2026-12-10T09:43:09.216340Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "ac6f064582a57cba",
-      "title": "Georgia lands No. 1 RB in 2028 class as Hartsfield commits",
-      "summary": "Kevin Hartsfield, the nation's top-ranked running back in the 2028 cycle, announced his commitment to Georgia on Wednesday giving the Bulldogs the top running back in back-to-back recruiting cycles.",
-      "url": "https://www.espn.com/college-football/story/_/id/50734554/georgia-lands-no-1-rb-2028-class-hartsfield-commits",
+      "id": "2e6a9e09eb4aa6c9",
+      "title": "New Mexico State Aggies vs. Saint Mary's Gaels: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50738452/game-highlights",
       "source": "ESPN",
-      "published_at": "2026-12-09T21:04:25Z",
-      "sport": "football",
+      "published_at": "2026-12-10T05:09:11Z",
+      "sport": "basketball",
       "teams": [
-        "Georgia"
+        "Texas A&M"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
-      "id": "b68170ea75f042d5",
-      "title": "Scheyer lauds Boumtje Boumtje, Blue Devils after win at Jimmy V Classic",
-      "summary": "Freshman center Joaquim Boumtje Boumtje, 17, set season highs with 21 points and 11 rebounds for his first career double-double as No.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50729002/boumtje-boumtje-leads-duke-georgia-jimmy-v-classic",
+      "id": "e1c2a883b5539748",
+      "title": "Arkansas-Pine Bluff Golden Lions vs. Murray State Racers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50737774/game-highlights",
       "source": "ESPN",
-      "published_at": "2026-12-09T15:28:20Z",
+      "published_at": "2026-12-10T03:16:34Z",
       "sport": "basketball",
+      "teams": [
+        "Arkansas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3093d3b64fbe2a1e",
+      "title": "Southeast Missouri State Redhawks vs. Southern Illinois Salukis: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50737669/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-10T03:05:09Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "bea9c845298d6408",
+      "title": "Oakwood Ambassadors vs. Tennessee State Tigers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50737647/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-10T03:03:59Z",
+      "sport": "basketball",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b09b001e0b2efd16",
+      "title": "UT Martin Skyhawks vs. North Alabama Lions: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50737635/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-10T03:02:40Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "7aa3e34e7df76696",
+      "title": "Hardin-Simmons Cowboys vs. Abilene Christian Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50737587/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-10T02:56:04Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0f5c88ef48c6c852",
+      "title": "Campbell Fighting Camels vs. Davidson Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50737521/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-10T02:40:11Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ac6f064582a57cba",
+      "title": "Georgia lands No. 1 RB in 2028 class as Hartsfield commits",
+      "summary": "Kevin Hartsfield, the nation's top-ranked running back in the 2028 cycle, announced his commitment to Georgia on Wednesday, giving the Bulldogs the top running back in back-to-back recruiting cycles.",
+      "url": "https://www.espn.com/college-football/story/_/id/50734554/georgia-lands-no-1-rb-2028-class-hartsfield-commits",
+      "source": "ESPN",
+      "published_at": "2026-12-09T21:22:10Z",
+      "sport": "football",
       "teams": [
         "Georgia"
       ],
@@ -42,72 +120,6 @@
       "sport": "football",
       "teams": [
         "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a375b9e5d67d4c82",
-      "title": "Jimmy V Classic: Analyzing Houston-Alabama, Georgia-Duke",
-      "summary": "A blockbuster doubleheader produced quality wins for Houston and Duke on Tuesday at the Jimmy V Classic.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
-      "source": "ESPN",
-      "published_at": "2026-12-09T05:55:02Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d679a918e59d7f08",
-      "title": "Detailing how Arkansas can grow into an elite SEC team",
-      "summary": "SEC Network's Daymeon Fishback highlights the holes the Razorbacks are looking to fill as a young team finding their footing.",
-      "url": "https://www.espn.com/video/clip/_/id/50728784/detailing-how-arkansas-grow-elite-sec-team",
-      "source": "ESPN",
-      "published_at": "2026-12-09T05:02:50Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2d185b5b843ef6cc",
-      "title": "Georgia Bulldogs vs. Duke Blue Devils: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50728683/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-09T04:34:17Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f3acd9ae99e7364a",
-      "title": "Jordan Smith Jr. highlights Hogs' growth and camaraderie",
-      "summary": "Smith Jr. discusses how the young Razorbacks are growing into their roles while being distracted by his teammates.",
-      "url": "https://www.espn.com/video/clip/_/id/50728559/jordan-smith-jr-highlights-hogs-growth-camaraderie",
-      "source": "ESPN",
-      "published_at": "2026-12-09T04:26:50Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1d3a4fe92121369a",
-      "title": "IU Indy Jaguars vs. Kansas State Wildcats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50728504/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-09T04:14:14Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
       ],
       "breaking": false
     },
@@ -292,32 +304,6 @@
       "teams": [
         "Auburn",
         "Oklahoma"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "caffaf930f226f50",
-      "title": "Sources: Missouri quarterback Austin Simmons, 21, declares for NFL draft",
-      "summary": "Missouri quarterback Austin Simmons, 21, who ranked third in the SEC with 3,078 passing yards, 28 touchdowns and six interceptions this season, is declaring for the NFL draft, sources told ESPN's Adam Schefter on Monday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50717033/missouri-qb-austin-simmons-declares-nfl-draft",
-      "source": "ESPN",
-      "published_at": "2026-12-07T22:57:35Z",
-      "sport": "football",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "cd16bf7743dc4273",
-      "title": "QB AJ Hill to transfer from Arkansas after limited snaps in only season",
-      "summary": "Arkansas quarterback AJ Hill plans to enter the transfer portal, he told ESPN on Monday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50716765/qb-aj-hill-transfer-arkansas",
-      "source": "ESPN",
-      "published_at": "2026-12-07T21:48:34Z",
-      "sport": "football",
-      "teams": [
-        "Arkansas"
       ],
       "breaking": false
     },
