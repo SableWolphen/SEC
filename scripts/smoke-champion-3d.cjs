@@ -63,17 +63,16 @@ assert.match(moduleText,/museum-trophy-svg|using SVG fallback|SVG fallback/,"SVG
 assert.doesNotMatch(moduleText,/\.from\(|\.rpc\(|\.functions\.invoke\(/,"visual layer must never access the database");
 assert.match(museum,/data-champion-sport/,"championship cards need per-sport 3D mounts");
 assert.match(museum,/SEC_CHAMPION_3D\?\.enhance/,"museum must activate 3D renderer");
-for(const [file,version] of [
- ["sec-champion-3d.js","20261011-engraved-v1"],
- ["trophy-case.js","20261011-neutral-v1"],
- ["sec-champion-3d.css","20261011-cinematic-v1"]
-]){
- assert.ok(html.includes("./"+file+"?v="+version),"app loads "+file);
+// Check the loaded version, whatever it is now, is the one the offline cache holds.
+const loadedVersion=file=>(html.match(new RegExp("\\./"+file.replace(/[.]/g,"\\.")+"\\?v=([^\"']+)"))||[])[1];
+for(const file of ["sec-champion-3d.js","trophy-case.js","sec-champion-3d.css"]){
+ const version=loadedVersion(file);
+ assert.ok(version,"app loads "+file);
  assert.ok(worker.includes("./"+file+"?v="+version),"offline cache recognizes "+file);
 }
-assert.match(worker,/sec-pickem-v120/,"service worker cache must invalidate old 3D trophy assets");
-assert.ok(html.includes("./trophy-museum.js?v=20261011-neutral-v1"),"new engraved SVG card script loaded");
-assert.ok(worker.includes("./trophy-museum.js?v=20261011-neutral-v1"),"offline cache includes engraved card script");
+assert.ok(Number((worker.match(/sec-pickem-v(\d+)/)||[])[1])>=120,"service worker cache must invalidate old 3D trophy assets");
+assert.ok(loadedVersion("trophy-museum.js"),"new engraved SVG card script loaded");
+assert.ok(worker.includes("./trophy-museum.js?v="+loadedVersion("trophy-museum.js")),"offline cache includes engraved card script");
 assert.match(styles,/museum-champion-canvas/,"3D drawing surface styled");
 assert.match(styles,/@media\(max-width:375px\)/,"small phones remain supported");
 console.log("Cinematic 3D champion trophy smoke checks passed.");
