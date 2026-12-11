@@ -76,7 +76,7 @@ function scoreLine(g){
 }
 const ranking=(code,sport)=>window.SEC_RANKINGS?.rank?.(code,sport)||null;
 const records=(code,sport)=>window.SEC_TEAM_RECORDS?.entry?.(code,sport)||null;
-let pickedGame=null,pickedTeam=null,selectedWeek=null,gameTab="game",teamTab="overview";
+let pickedGame=null,pickedAt=0,pickedTeam=null,selectedWeek=null,gameTab="game",teamTab="overview";
 let accountScope=null;
 function selectTeam(code){
  const owner=window.secOnline?.configured===true?(user()?.id||"guest"):"offline";
@@ -90,13 +90,13 @@ function openTeam(code){
 }
 function openGame(id){
  if(typeof id==="string"&&gameList().some(g=>g.id===id)){
-  pickedGame=id;window.SEC_SCORE_HUB?.trackGame?.(id);
+  pickedGame=id;pickedAt=Date.now();window.SEC_SCORE_HUB?.trackGame?.(id);
  }
  app()?.setView?.("game-center");
 }
 function selectScoreGame(id){
  if(typeof id!=="string"||!gameList().some(g=>g.id===id))return;
- pickedGame=id;window.SEC_SCORE_HUB?.trackGame?.(id);
+ pickedGame=id;pickedAt=Date.now();window.SEC_SCORE_HUB?.trackGame?.(id);
  if(app()?.view?.()==="game-center")gameCenter();
 }
 function openResults(weekNo){
@@ -185,7 +185,10 @@ function teamHub(){
 }
 function chooseGame(){
  const games=recent(),all=gameList();
- return all.find(g=>g.id===pickedGame)||
+ // A game the player opened stays chosen for this sitting; after that, Scores
+ // goes back to the live (or next) game instead of an old matchup.
+ const chosen=Date.now()-pickedAt<6*3600000?all.find(g=>g.id===pickedGame):null;
+ return chosen||
   games.find(g=>status(g)==="live")||
   games.filter(g=>status(g)==="scheduled"&&time(g)>now()).sort((a,b)=>time(a)-time(b))[0]||
   games.find(g=>status(g)==="final")||games[0]||null;
@@ -195,7 +198,6 @@ function gameCenter(){
  const g=chooseGame();
  if(!g){host.innerHTML=meta("GAME CENTER","Follow every play","Provider-confirmed scores and game data.")+
  empty("No matchup available","Choose a game from the football slate.");return;}
- pickedGame=g.id;
  const st=status(g),live=st==="live",final=st==="final",scored=scores(g);
  const updated=Number.isFinite(Date.parse(g.scoreUpdatedAt||""))?Date.parse(g.scoreUpdatedAt):null;
  const stale=live&&(!updated||now()-updated>180000);

@@ -7,7 +7,7 @@ const app=()=>window.SEC_BRIDGE;
 const client=()=>window.secOnline?.getClient?.();
 const host=()=>document.getElementById("sec-live-score-strip");
 const esc=x=>String(x==null?"":x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let busy=false,lastRequest=0,lastError="",activeRequest=0;
+let busy=false,queued=false,lastRequest=0,lastError="",activeRequest=0;
 let realtimeConnected=false,realtimeChannel=null;
 const fingerprints=new Map();
 const now=()=>Date.now();
@@ -59,7 +59,9 @@ function matchValue(g){
 async function refresh(force=false){
  const a=app(),c=client();
  const viewing=a?.view?.();
- if(!a||!["home","picks","league","game-center"].includes(viewing)||!visible()||!c||busy)return;
+ if(!a||!["home","picks","league","game-center"].includes(viewing)||!visible()||!c)return;
+ // A forced refresh (week change, realtime nudge) during a poll runs right after it.
+ if(busy){if(force)queued=true;return;}
  // Unchanged pregame schedules need just an occasional recheck, never 30s.
  if(!force&&now()-lastRequest<(shouldFetchFast()?30000:180000))return;
  const selected=a.week?.();
@@ -138,7 +140,10 @@ async function refresh(force=false){
   lastError="Scores temporarily unavailable";
   if(a.view?.()==="picks")renderStatus();
   console.info("SEC live score refresh:",e?.message||"Unavailable");
- }finally{busy=false;}
+ }finally{
+  busy=false;
+  if(queued){queued=false;void refresh(true);}
+ }
 }
 // A game-score change is safe to use only as a notification; re-read the
 // RLS-controlled score rows rather than blindly trusting a WebSocket payload.

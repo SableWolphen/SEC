@@ -84,7 +84,7 @@ function saveReminder(){
  const start=Math.max(now()+60000,kick-45*60000);
  const stamp=ms=>new Date(ms).toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
  const uid="sec-picks-"+String(week()?.num||"week")+"-"+String(g.id).replace(/[^A-Za-z0-9_-]/g,"")+"@sds.app";
- const lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Saturdays Down South//SEC Picks//EN",
+ const lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Gamedays Down South//SEC Picks//EN",
   "CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT","UID:"+uid,
   "DTSTAMP:"+stamp(now()),"DTSTART:"+stamp(start),"DTEND:"+stamp(start+600000),
   "SUMMARY:Submit SEC Pick'em picks before kickoff",
