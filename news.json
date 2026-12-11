@@ -1,11 +1,129 @@
 {
-  "updated_at": "2026-12-10T09:43:09.216340Z",
-  "checked_at": "2026-12-10T09:43:09.216340Z",
+  "updated_at": "2026-12-11T03:33:27.028776Z",
+  "checked_at": "2026-12-11T03:33:27.028776Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "c2c2a4e1ddac1385",
+      "title": "Bryant Bulldogs vs. Fordham Rams: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50747258/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-11T02:01:00Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3c137455d0b12038",
+      "title": "West Virginia hires Mississippi State assistant Matt Brock as new DC",
+      "summary": "Mississippi State co-defensive coordinator and linebackers coach Matt Brock was named defensive coordinator at West Virginia on Thursday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50746116/west-virginia-hires-mississippi-st-assistant-brock-new-dc",
+      "source": "ESPN",
+      "published_at": "2026-12-10T23:20:19Z",
+      "sport": "football",
+      "teams": [
+        "Mississippi State"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "136ff2a89ed7b0fe",
+      "title": "Alabama AD 'highly convinced' Kalen DeBoer wouldn't leave",
+      "summary": "Alabama AD Greg Byrne told ESPN he was \"highly convinced\" that football coach Kalen DeBoer would stay despite being a candidate for the same job at Michigan.",
+      "url": "https://www.espn.com/college-football/story/_/id/50745367/alabama-ad-highly-convinced-kalen-deboer-leave",
+      "source": "ESPN",
+      "published_at": "2026-12-10T22:57:19Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "519ff8effaa14485",
+      "title": "Vanderbilt promotes Nick Lezynski to DC; Steve Gregory to NC State",
+      "summary": "Vanderbilt on Thursday has promoted Nick Lezynski to defensive coordinator, replacing Steve Gregory, who is heading to NC State in the same role.",
+      "url": "https://www.espn.com/college-football/story/_/id/50743155/vanderbilt-nick-lezynski-dc-steve-gregory-nc-state",
+      "source": "ESPN",
+      "published_at": "2026-12-10T22:34:46Z",
+      "sport": "football",
+      "teams": [
+        "Vanderbilt"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9067d25838e07986",
+      "title": "Kansas' Bill Self returns after absence for heart procedure",
+      "summary": "Kansas coach Bill Self has rejoined the team after missing Saturday's game against Missouri following a heart procedure resulting from him feeling \"off.\"",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50744930/kansas-bill-self-returns-absence-heart-procedure",
+      "source": "ESPN",
+      "published_at": "2026-12-10T21:37:01Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "160f6fe15ddcbf7b",
+      "title": "South Carolina star edge rusher Dylan Stewart declaring for NFL draft",
+      "summary": "South Carolina star edge rusher Dylan Stewart is declaring for the NFL draft, he told ESPN, a move that brings one of the best defensive players in college football to the next level.",
+      "url": "https://www.espn.com/nfl/story/_/id/50743012/south-carolina-star-dylan-stewart-declaring-nfl-draft",
+      "source": "ESPN",
+      "published_at": "2026-12-10T18:47:40Z",
+      "sport": "football",
+      "teams": [
+        "South Carolina"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "32a71ceef6a716f1",
+      "title": "Dylan Stewart's standout plays at South Carolina",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50743382/dylan-stewart-standout-plays-south-carolina",
+      "source": "ESPN",
+      "published_at": "2026-12-10T18:36:35Z",
+      "sport": "football",
+      "teams": [
+        "South Carolina"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6d24be30aaa55171",
+      "title": "Baylor's DJ Lagway to transfer portal; OC Jake Spavital to Arkansas, sources say",
+      "summary": "Baylor QB DJ Lagway said he plans to enter the transfer portal and will not play in the Texas Bowl after talks with the new coaching staff, sources told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50742166/baylor-dj-lagway-enter-transfer-portal-miss-bowl-game",
+      "source": "ESPN",
+      "published_at": "2026-12-10T16:47:21Z",
+      "sport": "football",
+      "teams": [
+        "Arkansas",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c8e034bf6425573c",
+      "title": "Ranking all 76 teams in College Football Playoff history",
+      "summary": "How do Georgia, unbeaten Utah and the rest of this season's CFP participants measure up?",
+      "url": "https://www.espn.com/college-football/story/_/id/42874905/ranking-every-team-college-football-playoff-history",
+      "source": "ESPN",
+      "published_at": "2026-12-10T11:42:46Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
     {
       "id": "2e6a9e09eb4aa6c9",
       "title": "New Mexico State Aggies vs. Saint Mary's Gaels: Game Highlights",
@@ -16,84 +134,6 @@
       "sport": "basketball",
       "teams": [
         "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e1c2a883b5539748",
-      "title": "Arkansas-Pine Bluff Golden Lions vs. Murray State Racers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50737774/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-10T03:16:34Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3093d3b64fbe2a1e",
-      "title": "Southeast Missouri State Redhawks vs. Southern Illinois Salukis: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50737669/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-10T03:05:09Z",
-      "sport": "basketball",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "bea9c845298d6408",
-      "title": "Oakwood Ambassadors vs. Tennessee State Tigers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50737647/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-10T03:03:59Z",
-      "sport": "basketball",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b09b001e0b2efd16",
-      "title": "UT Martin Skyhawks vs. North Alabama Lions: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50737635/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-10T03:02:40Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "7aa3e34e7df76696",
-      "title": "Hardin-Simmons Cowboys vs. Abilene Christian Wildcats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50737587/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-10T02:56:04Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0f5c88ef48c6c852",
-      "title": "Campbell Fighting Camels vs. Davidson Wildcats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50737521/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-10T02:40:11Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
       ],
       "breaking": false
     },
@@ -150,164 +190,6 @@
       "breaking": false
     },
     {
-      "id": "ef3c54cd03510cd0",
-      "title": "Edwin Spillman's inspiring journey from Sierra Leone to Tennessee football",
-      "summary": "Named to the 2026 Allstate AFCA Good Works Team, Vols linebacker Spillman reflects on childhood hardships and the emotional journey that brought him to Tennessee.",
-      "url": "https://www.espn.com/video/clip/_/id/50724779/edwin-spillman-inspiring-journey-sierra-leone-tennessee-football",
-      "source": "ESPN",
-      "published_at": "2026-12-08T21:07:03Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9305428d41f19c87",
-      "title": "Colin Simmons' love for his family has grown into support for others",
-      "summary": "2026 Allstate AFCA Good Works Team member Simmons is an amazing leader on and off the field and his support for his little brother has created a foundation helping kids around Texas.",
-      "url": "https://www.espn.com/video/clip/_/id/50724543/colin-simmons-love-family-grown-support-others",
-      "source": "ESPN",
-      "published_at": "2026-12-08T20:38:02Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6f20fe6150781eb4",
-      "title": "Florida quarterback Aaron Philo to return to Gators for 2027",
-      "summary": "Aaron Philo announced his decision Monday night, saying on Instagram that he will \"Run it back!\"",
-      "url": "https://www.espn.com/college-football/story/_/id/50719687/florida-quarterback-aaron-philo-return-gators-2027",
-      "source": "ESPN",
-      "published_at": "2026-12-08T16:46:22Z",
-      "sport": "football",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d39441f35b810444",
-      "title": "Bobo, Dawson, McGiven, Ezell, Knowles all Broyles finalists for top assistant",
-      "summary": "Georgia's Mike Bobo, Miami's Shannon Dawson, Utah's Kevin McGiven, Wake Forest's Rob Ezell and of Wake Tennessee's Jim Knowles are all finalists for the Broyles Award.",
-      "url": "https://www.espn.com/college-football/story/_/id/50722712/bobo-dawson-mcgiven-ezell-knowles-broyles-finalists",
-      "source": "ESPN",
-      "published_at": "2026-12-08T16:45:14Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1c2c5470d4af1163",
-      "title": "Alabama fires offensive coordinator Ryan Grubb",
-      "summary": "Ryan Grubb's ouster came only two hours after Alabama announced that head coach Kalen DeBoer is staying with the team.",
-      "url": "https://www.espn.com/college-football/story/_/id/50718667/alabama-fires-offensive-coordinator-ryan-grubb",
-      "source": "ESPN",
-      "published_at": "2026-12-08T16:45:06Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c4d0c4b520acd462",
-      "title": "Stephen A. not happy Kalen DeBoer is staying at Alabama",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50722503/stephen-not-happy-kalen-deboer-staying-alabama",
-      "source": "ESPN",
-      "published_at": "2026-12-08T15:54:28Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "690c1220ae135c0d",
-      "title": "How Josh Pate feels Kalen DeBoer mishandled Michigan-Alabama situation",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50722285/how-josh-pate-feels-kalen-deboer-mishandled-michigan-alabama-situation",
-      "source": "ESPN",
-      "published_at": "2026-12-08T15:25:53Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "42845f4632b36460",
-      "title": "Cole Cubelic reviews SEC champ game film to diagnose Texas' struggles",
-      "summary": "Read & React's Cubelic breaks down footage from the SEC Championship, pinpointing areas of improvement for the Longhorns to hone in ahead of their CFP first-round matchup.",
-      "url": "https://www.espn.com/video/clip/_/id/50717442/cole-cubelic-reviews-sec-champ-game-film-diagnose-texas-struggles",
-      "source": "ESPN",
-      "published_at": "2026-12-08T04:08:30Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ee1368f265934792",
-      "title": "Kentucky's Lance Heard reacts to season's final Block Party",
-      "summary": "On Read & React, offensive tackle Heard reflects on the Wildcats' season and provides some extra commentary during Cole Cubelic's favorite segment.",
-      "url": "https://www.espn.com/video/clip/_/id/50717389/kentucky-lance-heard-reacts-season-final-block-party",
-      "source": "ESPN",
-      "published_at": "2026-12-08T04:07:25Z",
-      "sport": "football",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "cf300caa2b7401cd",
-      "title": "Kalen DeBoer says he's staying at Alabama, has not had talks with other schools",
-      "summary": "Football coach Kalen DeBoer, who had been viewed as a top contender for the Michigan job, said in a statement Monday that he is staying at Alabama.",
-      "url": "https://www.espn.com/college-football/story/_/id/50717546/kalen-deboer-confirms-staying-alabama",
-      "source": "ESPN",
-      "published_at": "2026-12-08T02:38:00Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "892934b5fae50ce1",
-      "title": "Finebaum questions if DeBoer's commitment to Alabama is 'credible'",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50717916/finebaum-questions-deboer-commitment-alabama-credible",
-      "source": "ESPN",
-      "published_at": "2026-12-08T00:59:39Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2629de3207d5b414",
-      "title": "Where does the SEC have the most to prove this bowl season?",
-      "summary": "SEC Network's Cole Cubelic and Roman Harper choose the bowl games that they are most excited for as they discuss the areas where Oklahoma and Auburn have the upper hand.",
-      "url": "https://www.espn.com/video/clip/_/id/50717498/where-does-sec-most-prove-bowl-season",
-      "source": "ESPN",
-      "published_at": "2026-12-07T23:55:33Z",
-      "sport": "football",
-      "teams": [
-        "Auburn",
-        "Oklahoma"
-      ],
-      "breaking": false
-    },
-    {
       "id": "ece73a4e82743e7c",
       "title": "College Football Playoff bracket, schedule, rankings, seeds",
       "summary": "Here's the official College Football Playoff, as announced on Sunday, Dec. 6 during the selection show. The 12-team bracket includes Georgia as No. 1.",
@@ -353,19 +235,6 @@
       "published_at": "2026-12-03T16:19:58Z",
       "sport": "basketball",
       "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "3a9a80b33fa59388",
-      "title": "Alabama falls, Iowa rises in penultimate College Football Playoff rankings of 2026",
-      "summary": "Here's everything you need to know from the fourth College Football Playoff rankings revealed on December 1, 2026.",
-      "url": "https://www.ncaa.com/news/football/article/2026-12-01/alabama-falls-iowa-rises-penultimate-college-football-playoff-rankings-2026",
-      "source": "NCAA",
-      "published_at": "2026-12-02T01:01:01Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
       "breaking": false
     }
   ],
