@@ -16,6 +16,10 @@ def report(payload, now=None):
         counts = {team: sum(team in (str(g.get('away_code')),str(g.get('home_code'))) for g in games)
                   for team in SEC}
         school_feeds = data.get('team_coverage') or {}
+        # A school feed that answered with zero games is not usable coverage,
+        # and a non-SEC entry must never count toward the 16 SEC schools.
+        usable_feeds = sum(isinstance(school_feeds.get(team), (int, float)) and school_feeds[team] > 0
+                           for team in SEC)
         season = int(data.get('season', now.year))
         basketball_active = now >= dt.datetime(season-1,10,1,tzinfo=dt.timezone.utc)
         baseball_active = now >= dt.datetime(season,2,1,tzinfo=dt.timezone.utc)
@@ -26,14 +30,14 @@ def report(payload, now=None):
             issues.append(f'Low published fixture coverage for {len(low)} SEC schools')
         if is_active and not games:
             issues.append('No confirmed individual fixtures')
-        if is_active and len(school_feeds) < len(SEC):
-            issues.append(f'Only {len(school_feeds)}/16 school feeds returned usable data')
+        if is_active and usable_feeds < len(SEC):
+            issues.append(f'Only {usable_feeds}/16 school feeds returned usable data')
         # Off-season notes (e.g. baseball first pitches not yet published)
         # are expected and must not hold the alert open until the season.
         if is_active and data.get('warning'):
             issues.append(str(data['warning']))
         details[sport] = {'season':season,'games':len(games),'per_school':counts,
-                          'school_feeds':len(school_feeds),'issues':issues,
+                          'school_feeds':usable_feeds,'issues':issues,
                           'coverage_verified':not issues and is_active}
     return {'generated_at':now.isoformat(),'sports':details,
             'needs_review':any(v['issues'] for v in details.values())}

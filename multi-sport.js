@@ -32,10 +32,12 @@ const user=()=>window.secOnline?.getUser?.()||null;
 const authPending=()=>Boolean(window.secOnline?.configured)&&window.secOnline?.isAuthReady?.()===false;
 const whenAuthReady=()=>window.secOnline?.whenAuthReady?.()||Promise.resolve();
 const unwrap=result=>{if(result.error)throw result.error;return result.data;};
-const currentSeason=(sport,now=new Date())=>{
+// A hoisted declaration: the saved-week restore above runs before this line,
+// and a const arrow threw there (silently caught), so the week was lost.
+function currentSeason(sport,now=new Date()){
  const yr=now.getUTCFullYear();
  return now.getUTCMonth()>=7?yr+1:yr;
-};
+}
 const seasons=(now=new Date())=>{
  const year=now.getUTCFullYear();
  return [
@@ -143,9 +145,9 @@ function renderSeries(s){
    '" target="_blank" rel="noopener noreferrer">SEC 2027 conference schedule ↗</a>. '+
   'Games may be rescheduled for TV, weather, travel or doubleheaders.</p></section>';
 }
-const allGames=(s)=>{
+const allGames=(s,dbGames=cache[s].games)=>{
  const publicList=Array.isArray(feed.sports?.[s]?.games)?feed.sports[s].games:[];
- const dbList=(Array.isArray(cache[s].games)?cache[s].games:[]).filter(g=>g.sport===s&&g.season===year(s));
+ const dbList=(Array.isArray(dbGames)?dbGames:[]).filter(g=>g.sport===s&&g.season===year(s));
  // Server rows are the canonical pick identity. The published fixture feed can
  // use a different ID for the same matchup; reconcile before rendering cards.
  const merged=new Map(publicList.filter(g=>g.season===year(s)).map(g=>[g.id,{...g,imported:false}]));
@@ -159,16 +161,16 @@ const allGames=(s)=>{
  }
  return [...merged.values()].sort((a,b)=>new Date(a.kickoff_at)-new Date(b.kickoff_at));
 };
-const groups=s=>{
+const groups=(s,dbGames)=>{
  const map=new Map();
- for(const game of allGames(s)){
+ for(const game of allGames(s,dbGames)){
   if(!map.has(game.week))map.set(game.week,[]);
   map.get(game.week).push(game);
  }
  return [...map.entries()].sort((a,b)=>a[0]-b[0]).map(([num,games])=>({num,games}));
 };
-const curWeek=s=>{
- const sets=groups(s);
+const curWeek=(s,dbGames)=>{
+ const sets=groups(s,dbGames);
  if(!sets.length)return null;
  const chosen=selectedWeeks[s];
  if(sets.some(w=>w.num===chosen))return sets.find(w=>w.num===chosen);
@@ -192,18 +194,10 @@ function renderSport(s){
  const isSpread=active?.mode==="spread";
  const weekFinal=w?w.games.filter(g=>g.game_status==="final"):[];
  const chosen=w?w.games.filter(g=>Boolean(picks[g.id]?.pick_code)).length:0;
- const graded=weekFinal.filter(g=>{
-   if(!picks[g.id]?.pick_code)return false;
-   if(!isSpread)return Boolean(g.winner_code);
-   const margin=Number(g.home_score)-Number(g.away_score)+Number(g.spread_home);
-   return g.spread_home!==null&&g.spread_home!==undefined&&g.spread_home!==""&&
-     validSportScore(g.home_score)&&validSportScore(g.away_score)&&margin!==0;
- });
- const right=graded.filter(g=>{
-   if(!isSpread)return g.winner_code===picks[g.id].pick_code;
-   const margin=Number(g.home_score)-Number(g.away_score)+Number(g.spread_home);
-   return (margin>0&&picks[g.id].pick_code===g.home_code)||(margin<0&&picks[g.id].pick_code===g.away_code);
- }).length;
+ // Cards and the weekly strip share one grader so a spread pick is never
+ // labelled by the straight-up winner.
+ const graded=weekFinal.filter(g=>["correct","incorrect"].includes(pickOutcome(g,picks[g.id],active?.mode)));
+ const right=graded.filter(g=>pickOutcome(g,picks[g.id],active?.mode)==="correct").length;
  const scoreLabel=isSpread?"COVERS RIGHT":"RIGHT PICKS";
  const sportStrip=w?'<section class="weekly-score-strip sport-week-score" aria-label="Your Week '+w.num+' results">'+
    '<div class="week-score-primary"><small>WEEK '+w.num+' · '+scoreLabel+'</small><strong>'+right+'<span> / '+graded.length+'</span></strong>'+
@@ -358,6 +352,16 @@ function sportTeamContext(s,g,code){
 function validSportScore(value){
  return value!==null&&value!==undefined&&value!==""&&Number.isInteger(Number(value))&&Number(value)>=0&&Number(value)<=999;
 }
+function pickOutcome(g,pick,mode){
+ if(!pick?.pick_code||g.game_status!=="final")return null;
+ const code=String(pick.pick_code);
+ if(mode!=="spread")return g.winner_code?(String(g.winner_code)===code?"correct":"incorrect"):null;
+ if(g.spread_home===null||g.spread_home===undefined||g.spread_home===""||!Number.isFinite(Number(g.spread_home))||
+    !validSportScore(g.home_score)||!validSportScore(g.away_score))return null;
+ const margin=Number(g.home_score)-Number(g.away_score)+Number(g.spread_home);
+ if(margin===0)return "push";
+ return code===String(margin>0?g.home_code:g.away_code)?"correct":"incorrect";
+}
 function gameCard(s,g,league,picks,week){
  const mode=league?.mode||"straight",old=picks[g.id];
  const start=new Date(g.kickoff_at).getTime();
@@ -367,7 +371,11 @@ function gameCard(s,g,league,picks,week){
  const phase=String(g.status_detail||"").slice(0,42);
  const result=g.game_status==="final"?(g.winner_code?"FINAL · "+(g.winner_code===g.home_code?g.home_name:g.away_name)+" wins":"FINAL") :
   g.game_status==="live"?"LIVE"+(phase?" · "+phase:""):g.game_status==="canceled"?"CANCELED":timeLabel(g.kickoff_at);
- const verdict=old&&g.game_status==="final"?(g.winner_code===old.pick_code?'✓ Correct pick':'✕ Incorrect pick'):"";
+ const outcome=pickOutcome(g,old,mode);
+ const verdict=outcome==="push"?"Push · no points":outcome==="correct"?
+  (mode==="spread"?"✓ Correct cover":"✓ Correct pick"):outcome==="incorrect"?
+  (mode==="spread"?"✕ Incorrect cover":"✕ Incorrect pick"):
+  old&&g.game_status==="final"?"Result pending verification":"";
  const availability=!user()?"Sign in to pick":!g.imported?"Syncing game to secure pick server":locked?"Picks locked":
   mode==="spread"&&(g.spread_home===null||g.spread_home===undefined)?"Waiting for a published spread":"Choose a winner";
  const opt=code=>'<button type="button" class="sport-team-option '+(String(old?.pick_code)===String(code)?'selected':'')+
@@ -472,10 +480,11 @@ async function load(s,force=false){
 
   }
 
+  const standingsWeek=curWeek(s,games)?.num||1;
   if(active){
    const [p,st,t]=await Promise.all([
     c.from("sec_sport_picks").select("game_id,pick_code,confidence_points").eq("league_id",active).eq("user_id",u.id),
-    c.rpc("sec_sport_standings",{p_league:active,p_week:curWeek(s)?.num||1}),
+    c.rpc("sec_sport_standings",{p_league:active,p_week:standingsWeek}),
     c.from("sec_sport_tiebreakers").select("week,predicted_total,game_id").eq("league_id",active).eq("user_id",u.id)
    ]);
    picks=Object.fromEntries((unwrap(p)||[]).map(x=>[x.game_id,x]));
@@ -483,13 +492,15 @@ async function load(s,force=false){
    tiebreakers=Object.fromEntries((unwrap(t)||[]).map(x=>[x.week,x]));
    const target=leagues.find(x=>x.id===active);
    if(target?.mode==="h2h"){
-    const h=await c.rpc("sec_sport_h2h_week",{p_league:active,p_week:curWeek(s)?.num||1});
+    const h=await c.rpc("sec_sport_h2h_week",{p_league:active,p_week:standingsWeek});
     pairings=unwrap(h)||[];
    }
   }
   if(seq!==updating[s]||user()?.id!==u.id)return;
   const oldSync=cache[s].lastServerSync;
   cache[s]={games,leagues,picks,standings,tiebreakers,pairings,active,lastServerSync:shouldSync?Date.now():oldSync,error:""};
+  // The player may have opened another week while this request was running.
+  if(active&&curWeek(s)?.num!==standingsWeek)void refreshWeek(s);
   localStorage.setItem("ss-sec-sport-league-"+s+"-"+yr,active||"solo");
   if(shouldSync&&typeof c.functions?.invoke==="function"){
    // Never await sync here; it can return 503 without affecting existing picks.
@@ -583,7 +594,8 @@ document.addEventListener("click",ev=>{
   const week=ev.target.closest?.("[data-sport-week]");
  if(week){selectedWeeks[week.dataset.sport]=Number(week.dataset.sportWeek);
   try{sessionStorage.setItem("sec-week-"+week.dataset.sport+"-"+year(week.dataset.sport),String(selectedWeeks[week.dataset.sport]));}catch(_error){}
-  renderSport(week.dataset.sport); /* Avoid a full fetch on week navigation. */ }
+  renderSport(week.dataset.sport); /* Avoid a full fetch on week navigation. */
+  if(!loading[week.dataset.sport])void refreshWeek(week.dataset.sport); }
 });
 document.addEventListener("scroll",ev=>{const grid=ev.target?.closest?.('[data-swipe-grid]');if(!grid)return;const cards=grid.querySelectorAll('.sport-game-card');if(!cards.length)return;const current=Math.min(cards.length,Math.max(1,Math.round(grid.scrollLeft/Math.max(grid.clientWidth,1))+1));const count=grid.previousElementSibling?.querySelector('.sport-swipe-count');if(count)count.textContent=current+' / '+cards.length;},true);
 document.addEventListener("change",ev=>{
@@ -599,6 +611,24 @@ function authChanged(){
  for(const sport of Object.keys(SPORT)){cache[sport]={};notices[sport]="";updating[sport]++;}
  const active=window.SEC_BRIDGE?.view?.();
  if(SPORT[active]){renderSport(active);void load(active,true);}
+}
+// Week navigation stays instant; only the week-specific standings and
+// head-to-head pairings are re-read, and only if nothing newer replaced them.
+async function refreshWeek(s){
+ const c=client(),u=user(),active=cache[s]?.active,week=curWeek(s)?.num;
+ if(!c||!u||!active||!week)return;
+ const seq=updating[s];
+ try{
+  const mode=(cache[s].leagues||[]).find(x=>x.id===active)?.mode;
+  const [st,h]=await Promise.all([
+   c.rpc("sec_sport_standings",{p_league:active,p_week:week}),
+   mode==="h2h"?c.rpc("sec_sport_h2h_week",{p_league:active,p_week:week}):Promise.resolve(null)
+  ]);
+  if(seq!==updating[s]||cache[s].active!==active||curWeek(s)?.num!==week||user()?.id!==u.id)return;
+  cache[s].standings=unwrap(st)||[];
+  if(h)cache[s].pairings=unwrap(h)||[];
+  renderSport(s);
+ }catch(e){console.warn("SEC sports week:",e?.message||e);}
 }
 function selectLeague(s,id){
  if(!SPORT[s]||typeof id!=="string"||!id)return;

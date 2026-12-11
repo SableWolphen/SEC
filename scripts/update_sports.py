@@ -18,6 +18,11 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "sports-schedules.json"
 CONFIG = ROOT / "config.js"
 UTC = dt.timezone.utc
+try:
+    from zoneinfo import ZoneInfo
+    CENTRAL = ZoneInfo('America/Chicago')
+except Exception:  # pragma: no cover - tzdata missing; SEC games are all CST/CDT.
+    CENTRAL = dt.timezone(dt.timedelta(hours=-6))
 SEC_IDS = {'333', '8', '2', '57', '61', '96', '99', '344', '142',
            '201', '145', '2579', '2633', '251', '245', '238'}
 SPORTS = {
@@ -212,11 +217,28 @@ def validated_public_games(rows, sport, year):
     return good
 
 
+def game_day(kickoff_at):
+    """Calendar day of a tip in Central time, where the league schedules games.
+
+    A provisional 10 AM Central lock (16:00Z) and ESPN's actual 7:30 PM tip
+    (01:30Z the NEXT UTC day) are the same game. Comparing UTC dates showed
+    both as separate games, so always compare the Central day.
+    """
+    text = str(kickoff_at or '')
+    try:
+        tip = dt.datetime.fromisoformat(text.replace('Z', '+00:00'))
+    except ValueError:
+        return text[:10]
+    if tip.tzinfo is None:
+        return text[:10]
+    return tip.astimezone(CENTRAL).date().isoformat()
+
+
 def fixture_signature(game):
     """Match same-day opponents across ESPN and original server IDs."""
     def normalize(name):
         return re.sub(r'[^a-z0-9]', '', str(name or '').lower())
-    return (str(game.get('kickoff_at', ''))[:10],
+    return (game_day(game.get('kickoff_at')),
             normalize(game.get('away_name')), normalize(game.get('home_name')))
 
 
@@ -309,7 +331,7 @@ def build(now=None, get=download, existing=None, fallback=None):
         official_espn_ids = {str(g.get('espn_event_id'))
                              for g in official if g.get('espn_event_id')}
         official_signatures = {
-            (g['away_code'], g['home_code'], g['kickoff_at'][:10])
+            (g['away_code'], g['home_code'], game_day(g['kickoff_at']))
             for g in official
         }
         named_signatures = {fixture_signature(g) for g in official}
@@ -320,7 +342,7 @@ def build(now=None, get=download, existing=None, fallback=None):
                 continue
             espn_id = game_id.split('-')[-1]
             same_match = (
-                (game['away_code'], game['home_code'], game['kickoff_at'][:10])
+                (game['away_code'], game['home_code'], game_day(game['kickoff_at']))
                 in official_signatures or fixture_signature(game) in named_signatures
             )
             if espn_id in official_espn_ids or same_match:
