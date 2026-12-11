@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-12-10T18:16:26Z",
+  "checked_at": "2026-12-11T09:17:38Z",
   "source": "ESPN",
   "sports": {
     "baseball": {
       "poll": "D1Baseball.com Top 25",
       "poll_size": 25,
-      "published_at": "2026-05-26",
+      "published_at": "2026-06-23",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://www.espn.com/college-baseball/rankings",
       "teams": {
-        "LSU": {
-          "previous": 20,
-          "rank": 20
+        "UGA": {
+          "previous": null,
+          "rank": 19
         },
         "UK": {
-          "previous": 2,
-          "rank": 4
+          "previous": 4,
+          "rank": 2
         }
       }
     },
