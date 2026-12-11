@@ -119,4 +119,18 @@ assert.match(html,/const views=\['home'/,"router recognizes the home screen");
 assert.match(css,/repeat\(5,minmax\(0,1fr\)\)/,"mobile nav is five columns");
 assert.match(worker,/sec-home\.js\?v=/);
 assert.match(worker,/sec-home\.css\?v=/);
+// Winter: football's week has nothing open, so Home follows basketball.
+authed={id:"my-user"};
+const doneFootball={week:()=>({num:15,games:[games[2]]}),state:()=>state,isLocked:()=>true,view:()=>current,setView:v=>{current=v},weekNum:15};
+window.SEC_SPORTS={recommended:()=>"basketball",homeSummary:s=>s==="basketball"?
+ {sport:"basketball",week:6,total:4,chosen:1,unpickedOpen:3,lockedMissing:0,open:3,percent:25,live:0}:null};
+const winter=home.snapshot(doneFootball,now);
+assert.equal(winter.focus,"basketball","Home follows the sport that is in season");
+assert.equal(winter.progress.unpickedOpen,3);
+window.SEC_BRIDGE=doneFootball;current="home";home.refresh();
+assert.match(root.innerHTML,/YOUR BASKETBALL PICKS/,"picks panel names the sport");
+assert.match(root.innerHTML,/3 basketball picks still open/,"hero counts basketball picks");
+assert.match(root.innerHTML,/data-hq-route="basketball"[^>]*class="hq-primary"|class="hq-primary"[^>]*data-hq-route="basketball"|data-hq-route="basketball" data-hq-focus="next"/,"picks button opens basketball");
+window.SEC_SPORTS={recommended:()=>"basketball",homeSummary:()=>null};
+assert.equal(home.snapshot(doneFootball,now).focus,"football","no basketball data falls back to football");
 console.log("Game Day HQ smoke: real scores, progress, ranking isolation, no fake scores, five-tab navigation PASS");

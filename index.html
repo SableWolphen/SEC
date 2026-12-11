@@ -195,7 +195,7 @@ main{padding:37px 0 64px}.eyebrow{font-size:10px;letter-spacing:2.35px;font-weig
 @media(max-width:720px){.sec-trophy-shortcut{font-size:19px;min-width:40px;padding:7px;justify-content:center}.sec-trophy-shortcut span{display:none}}
 </style>
   <title>Gamedays Down South · SEC Pick'em</title>
-<link rel="stylesheet" href="./multi-sport.css?v=20261116-clean-picks-v1">
+<link rel="stylesheet" href="./multi-sport.css?v=20261211-game-night-v1">
 <link rel="stylesheet" href="./sec-final-cards.css?v=20261011-broadcast-v1">
 <link rel="stylesheet" href="./trophy-museum.css?v=20261010-museum-v1">
 <link rel="stylesheet" href="./sec-trophy-legacy.css?v=20261011-trophy-room-v2">
@@ -412,7 +412,7 @@ main{padding:37px 0 64px}.eyebrow{font-size:10px;letter-spacing:2.35px;font-weig
     </section>
   </main>
 
-  <footer class="footer"><span>© 2026 SATURDAYS DOWN SOUTH</span><span>Made for Saturdays. Unofficial fan app. Not affiliated with the SEC, its schools, or the similarly named sports publication.</span><a href="https://www.secsports.com/fbtv" target="_blank" rel="noopener noreferrer">Official schedule ↗</a></footer>
+  <footer class="footer"><span>© 2026 GAMEDAYS DOWN SOUTH</span><span>Made for game days. Unofficial fan app. Not affiliated with the SEC, its schools, or the similarly named sports publication.</span><a href="https://www.secsports.com/fbtv" target="_blank" rel="noopener noreferrer">Official schedule ↗</a></footer>
 </div>
 
 <nav class="bottom-nav" aria-label="Mobile navigation">
@@ -573,7 +573,8 @@ main{padding:37px 0 64px}.eyebrow{font-size:10px;letter-spacing:2.35px;font-weig
   let manualWeekOverride = false;
    let slateFilter = "all",slateFilterTouched = false;
   let currentView = 'home';
-  let lastSportView = 'picks';
+  // The Picks tab opens the sport in season (basketball in December), not always football.
+  let lastSportView = seasonLanding();
   let installPrompt = null;
   let toastTimeout = null;
 
@@ -669,7 +670,7 @@ main{padding:37px 0 64px}.eyebrow{font-size:10px;letter-spacing:2.35px;font-weig
       pageIntro.insertAdjacentElement('afterend',sportSwitcher);
     }
     document.querySelectorAll('[data-nav]').forEach(el=>{
-      const on=el.dataset.nav===v||(el.dataset.nav==='home'&&v==='team-hub')||(el.dataset.nav==='current-sport'&&[...sportViews,'results'].includes(v))||(el.dataset.nav==='settings'&&['settings','more'].includes(v));
+      const on=el.dataset.nav===v||(el.dataset.nav==='home'&&v==='team-hub')||(el.dataset.nav==='current-sport'&&[...sportViews,'results'].includes(v))||(['settings','more'].includes(el.dataset.nav)&&['settings','more'].includes(v));
       el.classList.toggle('active',on);
       if(el.classList.contains('nav-link'))el.setAttribute('aria-current',on?'page':'false');
     });
@@ -920,7 +921,7 @@ main{padding:37px 0 64px}.eyebrow{font-size:10px;letter-spacing:2.35px;font-weig
     window.SEC_FAN?.enhanceTeam?.();
   }
 
-  function renderSettings(){if(window.secOnline?.configured){window.secOnline.renderSettings();return;}const w=week();document.getElementById('settings-content').innerHTML=`<div class="secondary-grid"><div class="setting-stack"><div class="content-card"><div class="card-kicker">PROFILE</div><h2>What should we call you?</h2><p>Your name shows up on your pick slip and local leaderboard.</p><label class="input-label" for="display-name">Display name</label><input id="display-name" class="field" maxlength="32" value="${esc(getName())}" autocomplete="nickname"/><button class="primary-btn" type="button" data-action="save-profile" style="margin-top:12px">Save my name</button><div class="divider"></div><label class="input-label" for="league-name">League name</label><input id="league-name" class="field" maxlength="50" value="${esc(state.league)}"/><button class="ghost-btn" type="button" data-action="save-league" style="margin-top:12px">Update league name</button></div><div class="content-card"><div class="card-kicker">WEEKLY RESULTS</div><h2>Set the winners.</h2><p>After a game ends, tap the winning team to score everyone’s picks. Results are manually managed on this device, not fetched live.</p><div class="chip-line" style="margin:12px 0 5px"><span class="subtitle-pill">WEEK ${w.num}</span><span class="helper">${resultsCount(w)} / ${w.games.length} results set</span></div><div class="result-list">${w.games.map(g=>`<div class="result-row"><span class="matchup-label">${esc(team(g.away).name)} <span class="muted">vs</span> ${esc(team(g.home).name)}</span><div class="result-controls"><button type="button" class="result-choice ${state.results[g.id]===g.away?'active':''}" data-result="${g.id}" data-team="${g.away}">${esc(team(g.away).abbr)}</button><button type="button" class="result-choice ${state.results[g.id]===g.home?'active':''}" data-result="${g.id}" data-team="${g.home}">${esc(team(g.home).abbr)}</button><button type="button" class="result-choice clear" data-result="${g.id}" data-team="clear">×</button></div></div>`).join('')}</div><button type="button" class="ghost-btn" data-action="share-results" style="margin-top:15px">Copy Week ${w.num} results code</button><div class="helper" style="margin-top:8px">Share the result code with friends so they can score their local leagues too.</div></div></div><div class="setting-stack"><div class="content-card"><div class="card-kicker">SHARED RESULTS</div><h2>Sync by code.</h2><p>Paste a trusted friend's results code here to import official-looking results manually. Verify winners independently before importing.</p><label class="input-label" for="import-results-code">Results code</label><textarea id="import-results-code" class="field" placeholder="SS26R:..." spellcheck="false"></textarea><button type="button" class="primary-btn" data-action="import-results" style="margin-top:10px">Import results</button></div><div class="content-card"><div class="card-kicker">PLAY ON YOUR PHONE</div><h2>Keep Saturdays close.</h2><p>Install this as a web app from your browser on a secure hosted URL. Picks are saved to this browser on this device.</p><div class="install-row"><button type="button" class="ghost-btn" data-action="install">Install app ↗</button><p class="helper">On Android Chrome, use the browser menu → Add to Home screen if an install prompt doesn't appear.</p></div></div><div class="content-card"><div class="card-kicker">THE FINE PRINT</div><h2>A fun fan game. Not a sportsbook.</h2><p>There are no wagers, odds, payments, or cash prizes here. This app is unofficial and unaffiliated with the SEC. Team initials and original badges replace licensed logos.</p><div class="help-note">Kickoff times for announced games lock picks at kickoff. If a game's time is TBD, picks lock conservatively at 10 AM Central on game day. Always confirm the official kickoff schedule.</div><p class="helper">All data stays in this browser. Deleting site data, switching devices, or private browsing can erase your entries. Manual codes are not tamper-proof.</p><button type="button" class="link-like" data-action="reset-all">Reset all my local data</button></div></div></div>`;}
+  function renderSettings(){if(window.secOnline?.configured){window.secOnline.renderSettings();return;}const w=week();document.getElementById('settings-content').innerHTML=`<div class="secondary-grid"><div class="setting-stack"><div class="content-card"><div class="card-kicker">PROFILE</div><h2>What should we call you?</h2><p>Your name shows up on your pick slip and local leaderboard.</p><label class="input-label" for="display-name">Display name</label><input id="display-name" class="field" maxlength="32" value="${esc(getName())}" autocomplete="nickname"/><button class="primary-btn" type="button" data-action="save-profile" style="margin-top:12px">Save my name</button><div class="divider"></div><label class="input-label" for="league-name">League name</label><input id="league-name" class="field" maxlength="50" value="${esc(state.league)}"/><button class="ghost-btn" type="button" data-action="save-league" style="margin-top:12px">Update league name</button></div><div class="content-card"><div class="card-kicker">WEEKLY RESULTS</div><h2>Set the winners.</h2><p>After a game ends, tap the winning team to score everyone’s picks. Results are manually managed on this device, not fetched live.</p><div class="chip-line" style="margin:12px 0 5px"><span class="subtitle-pill">WEEK ${w.num}</span><span class="helper">${resultsCount(w)} / ${w.games.length} results set</span></div><div class="result-list">${w.games.map(g=>`<div class="result-row"><span class="matchup-label">${esc(team(g.away).name)} <span class="muted">vs</span> ${esc(team(g.home).name)}</span><div class="result-controls"><button type="button" class="result-choice ${state.results[g.id]===g.away?'active':''}" data-result="${g.id}" data-team="${g.away}">${esc(team(g.away).abbr)}</button><button type="button" class="result-choice ${state.results[g.id]===g.home?'active':''}" data-result="${g.id}" data-team="${g.home}">${esc(team(g.home).abbr)}</button><button type="button" class="result-choice clear" data-result="${g.id}" data-team="clear">×</button></div></div>`).join('')}</div><button type="button" class="ghost-btn" data-action="share-results" style="margin-top:15px">Copy Week ${w.num} results code</button><div class="helper" style="margin-top:8px">Share the result code with friends so they can score their local leagues too.</div></div></div><div class="setting-stack"><div class="content-card"><div class="card-kicker">SHARED RESULTS</div><h2>Sync by code.</h2><p>Paste a trusted friend's results code here to import official-looking results manually. Verify winners independently before importing.</p><label class="input-label" for="import-results-code">Results code</label><textarea id="import-results-code" class="field" placeholder="SS26R:..." spellcheck="false"></textarea><button type="button" class="primary-btn" data-action="import-results" style="margin-top:10px">Import results</button></div><div class="content-card"><div class="card-kicker">PLAY ON YOUR PHONE</div><h2>Keep game day close.</h2><p>Install this as a web app from your browser on a secure hosted URL. Picks are saved to this browser on this device.</p><div class="install-row"><button type="button" class="ghost-btn" data-action="install">Install app ↗</button><p class="helper">On Android Chrome, use the browser menu → Add to Home screen if an install prompt doesn't appear.</p></div></div><div class="content-card"><div class="card-kicker">THE FINE PRINT</div><h2>A fun fan game. Not a sportsbook.</h2><p>There are no wagers, odds, payments, or cash prizes here. This app is unofficial and unaffiliated with the SEC. Team initials and original badges replace licensed logos.</p><div class="help-note">Kickoff times for announced games lock picks at kickoff. If a game's time is TBD, picks lock conservatively at 10 AM Central on game day. Always confirm the official kickoff schedule.</div><p class="helper">All data stays in this browser. Deleting site data, switching devices, or private browsing can erase your entries. Manual codes are not tamper-proof.</p><button type="button" class="link-like" data-action="reset-all">Reset all my local data</button></div></div></div>`;}
 
   function encodeCode(prefix,payload){const bytes=new TextEncoder().encode(JSON.stringify(payload));let binary='';for(let i=0;i<bytes.length;i++)binary+=String.fromCharCode(bytes[i]);return prefix+btoa(binary).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
   function decodeCode(text,prefix){const value=(text||'').trim();if(!value.startsWith(prefix)||value.length>16000)throw new Error('This is not a supported '+(prefix==='SS26P:'?'pick':'results')+' code.');const b64=value.slice(prefix.length).replace(/-/g,'+').replace(/_/g,'/');const binary=atob(b64);const bytes=Uint8Array.from(binary,c=>c.charCodeAt(0));const data=JSON.parse(new TextDecoder().decode(bytes));if(data.v!==1||data.sport!=='SEC' || !WEEKS.some(w=>w.num===data.week))throw new Error('This code uses an unsupported format or week.');return data;}
@@ -992,21 +993,21 @@ main{padding:37px 0 64px}.eyebrow{font-size:10px;letter-spacing:2.35px;font-weig
 <script src="./trophy-museum.js?v=20261202-simple-v3"></script>
 <script src="./sec-trophy-legacy.js?v=20261202-simple-v3"></script>
 <script src="./trophy-case.js?v=20261201-mobile-layout-v3"></script>
-<script src="./league-features.js?v=20261010-final-v1"></script>
+<script src="./league-features.js?v=20261211-game-night-v1"></script>
 <script src="./league-social.js?v=20261202-champion-alert"></script>
 <script src="./sec-pride.js?v=20261011-team-colors-v2"></script>
-<script src="./multiplayer.js?v=20261201-trophy-history-v1"></script>
+<script src="./multiplayer.js?v=20261211-game-night-v1"></script>
 <script src="./sec-rankings.js?v=20261011-premium-v2"></script>
 <script src="./matchup-stats.js?v=20261011-national-polls-v1"></script>
 <script src="./team-records.js?v=20261011-premium-v2"></script>
-<script src="./multi-sport.js?v=20261211-basketball-fixes-v1"></script>
+<script src="./multi-sport.js?v=20261211-game-night-v1"></script>
 <script src="./sec-recaps.js?v=20261010-recaps-v1"></script>
 <script src="./sec-news.js?v=20261011-premium-v3"></script>
 <script src="./sec-league-insights.js?v=20261010-showcase-v1"></script>
 <script src="./sec-game-community.js?v=20261010-calm-v2"></script>
 <script src="./sec-live-drive.js?v=20261010-field-visible-v2"></script>
-<script src="./fan-experience.js?v=20261010-field-visible-v2"></script>
-<script src="./sec-live-scores.js?v=20261018-scores-carousel-v1"></script>
+<script src="./fan-experience.js?v=20261211-game-night-v1"></script>
+<script src="./sec-live-scores.js?v=20261211-game-night-v1"></script>
 <script src="./league-settings.js?v=20261010-competition-v1"></script>
 <script src="./sec-power-rankings.js?v=20261010-standings-only-v1"></script>
 <script src="./sec-brackets.js?v=20261009-perleague-bracket-v3"></script>
@@ -1016,15 +1017,15 @@ main{padding:37px 0 64px}.eyebrow{font-size:10px;letter-spacing:2.35px;font-weig
 <script src="./league-tabs.js?v=20261010-standings-only-v1"></script>
 <script src="./sec-competitive-tools.js?v=20261010-path-fixed-v4"></script>
 <script src="./sec-final-cards.js?v=20261018-scores-carousel-v1"></script>
-<script src="./sec-home.js?v=20261201-preview-v2"></script>
+<script src="./sec-home.js?v=20261211-game-night-v1"></script>
 <script src="./sds-showcase-preferences.js?v=20261011-ten-screens-v1"></script>
-<script src="./sec-premium.js?v=20261018-scores-carousel-v1"></script>
+<script src="./sec-premium.js?v=20261211-game-night-v1"></script>
 <script src="./sec-score-hub.js?v=20261018-scores-carousel-v1"></script>
 <script src="./sec-next.js?v=20261014-recent-v1"></script>
 <script src="./sec-access.js?v=20261202-social-v2"></script>
 <script src="./sec-play-by-play.js?v=20261012-plays-v1"></script>
-<script src="./sec-game-impact.js?v=20261013-impact-v1"></script>
+<script src="./sec-game-impact.js?v=20261211-game-night-v1"></script>
 <script src="./sec-fan-moments.js?v=20261015-savage-v2"></script>
-<script src="./sec-redesign.js?v=20261202-clubhouse-v1"></script>
+<script src="./sec-redesign.js?v=20261211-game-night-v1"></script>
 </body>
 </html>
