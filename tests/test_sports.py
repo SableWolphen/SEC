@@ -217,6 +217,31 @@ class SportFeedTests(unittest.TestCase):
      fallback=lambda s,y:[imported] if s=='basketball' else [])
   ids=[g['id'] for g in result['sports']['basketball']['games']]
   self.assertEqual(ids,[imported['id']],"No duplicate visible games or changed pick IDs")
+ def test_provisional_lock_and_evening_espn_tip_are_one_game(self):
+  # 10 AM Central provisional lock vs. 7:30 PM Central actual tip, which is
+  # already the next day in UTC. Live feed showed both as separate games.
+  imported={'id':'basketball-2027-sec-20270109-2633-99',
+   'sport':'basketball','season':2027,'week':10,
+   'kickoff_at':'2027-01-09T16:00:00Z','away_code':'2633',
+   'home_code':'99','away_name':'Tennessee','home_name':'LSU',
+   'away_score':None,'home_score':None,'winner_code':None,
+   'game_status':'scheduled','source':'SEC official conference schedule · provisional tipoff',
+   'espn_event_id':'sec-20270109-2633-99'}
+  def espn(url):
+   if 'basketball/' not in url:return {'events':[]}
+   return {'events':[event('401902321',2633,99,'2027-01-10T01:30:00Z')]}
+  result=sport.build(now=NOW,get=espn,
+     fallback=lambda s,y:[imported] if s=='basketball' else [])
+  ids=[g['id'] for g in result['sports']['basketball']['games']]
+  self.assertEqual(ids,[imported['id']],"Same game must keep one card and its pick ID")
+ def test_game_day_uses_central_calendar(self):
+  self.assertEqual(sport.game_day('2027-01-10T01:30:00Z'),'2027-01-09')
+  self.assertEqual(sport.game_day('2027-01-09T16:00:00Z'),'2027-01-09')
+  self.assertEqual(sport.game_day('2027-03-20T04:30:00Z'),'2027-03-19')
+ def test_back_to_back_days_stay_separate(self):
+  a={'kickoff_at':'2027-01-09T16:00:00Z','away_name':'A','home_name':'B'}
+  b={'kickoff_at':'2027-01-10T16:00:00Z','away_name':'A','home_name':'B'}
+  self.assertNotEqual(sport.fixture_signature(a),sport.fixture_signature(b))
  def test_offline_sources_preserve_prior_verified_finals(self):
   old={'sports':{'basketball':{'games':[{
     'id':'basketball-2027-sec-20261103-2747-2633','sport':'basketball',

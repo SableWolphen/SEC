@@ -125,8 +125,14 @@ Deno.serve(async(req:Request)=>{
    .select("id,sport,season,kickoff_at,away_code,home_code,source")
    .eq("sport",sport).eq("season",season).neq("source","ESPN").limit(1000);
   if(official.error)throw official.error;
+  // Compare the Central calendar day. A provisional 10 AM Central lock
+  // (16:00Z) and ESPN's 7:30 PM Central tip (01:30Z the next UTC day) are the
+  // same game; a UTC date key created a second, separately pickable row.
+  const centralDay=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Chicago",
+   year:"numeric",month:"2-digit",day:"2-digit"});
   const key=(g:any)=>{
-   const day=String(g.kickoff_at).slice(0,10);
+   const tip=new Date(g.kickoff_at);
+   const day=Number.isFinite(tip.getTime())?centralDay.format(tip):String(g.kickoff_at).slice(0,10);
    return day+"|"+g.away_code+"|"+g.home_code;
   };
   const fixtures=new Map((official.data||[]).map((g:any)=>[key(g),g]));
