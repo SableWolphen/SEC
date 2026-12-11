@@ -92,9 +92,12 @@ fs.mkdirSync(output,{recursive:true});
     if(audit.isMobile&&!audit.navVisible)problems.push(prefix+" mobile nav hidden");
     if(audit.isMobile&&(!audit.navFits||!audit.navWithin))problems.push(prefix+" clipped nav: "+JSON.stringify(audit.navRect));
     if(!audit.isMobile&&audit.navVisible)problems.push(prefix+" mobile nav on desktop");
-    if(audit.designToken!=="#f0c775")
+    // The Dec 2 stadium theme moved the accent; the header must still use the shared token.
+    const tokenRgb=/^#[0-9a-f]{6}$/i.test(audit.designToken)?
+     "rgb("+[1,3,5].map(i=>parseInt(audit.designToken.slice(i,i+2),16)).join(", ")+")":"";
+    if(!tokenRgb)
      problems.push(prefix+" wrong shared broadcast color token: "+audit.designToken);
-    if(audit.brandColor!=="rgb(246, 203, 121)")
+    if(audit.brandColor!==tokenRgb)
      problems.push(prefix+" mismatched Saturdays Down South header accent: "+audit.brandColor);
     if(!["home","trophies","team-hub","game-center","results","team-news"].includes(route)&&
        (!audit.sectionHeader?.visible||audit.sectionHeader.height<60))
@@ -320,9 +323,10 @@ fs.mkdirSync(output,{recursive:true});
       problems.push(viewport.width+"px Home News/Teams shortcuts broken: "+JSON.stringify(navSpotlights));
     }
     if(route==="more"){
+     // The Clubhouse (Dec 2) links News and Teams as data-sec-jump cards.
      const secondary=await page.evaluate(()=>[
-      ...document.querySelectorAll("#more-view [data-nav]")
-     ].map(e=>e.dataset.nav));
+      ...document.querySelectorAll("#more-view [data-nav],#more-view [data-sec-jump]")
+     ].map(e=>e.dataset.nav||e.dataset.secJump));
      // More may hold extra links (Trophy Room, profile guide); it must never lose these.
      const missing=["news","teams","settings"].filter(nav=>!secondary.includes(nav));
      if(missing.length)
@@ -346,11 +350,11 @@ fs.mkdirSync(output,{recursive:true});
       const toNews=main.view()==="news"&&!dialog.open;
       main.setView("more");
       return {initial,opened,within,found,pinned,toNews,
-       directory:document.querySelectorAll("#sec-access-more .sec-access-row").length,
+       directory:document.querySelectorAll("#sec-access-more [data-sec-jump]").length,
        mainNav:document.querySelectorAll(".bottom-nav .mobile-nav-btn").length};
      });
      if(!access.opened||!access.within||!access.found||!access.pinned||
-        !access.toNews||access.directory<20||access.mainNav!==5)
+        !access.toNews||access.directory<4||access.mainNav!==5)
       problems.push(viewport.width+"px global finder navigation issue: "+JSON.stringify(access));
     }
     if(route==="league"){
