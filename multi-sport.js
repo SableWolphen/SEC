@@ -26,6 +26,15 @@ const statusFilters={basketball:"all",baseball:"all"};
 const notices={basketball:"",baseball:""};
 const updating={basketball:0,baseball:0};
 let refreshTimer=0;
+// Live game night: score-only reads every 30s around tip-off, plus realtime
+// nudges when the database publishes sport score changes.
+const LIVE_COLUMNS="id,game_status,status_detail,away_score,home_score,winner_code,kickoff_at,updated_at";
+const liveBusy={basketball:false,baseball:false},liveQueued={basketball:false,baseball:false};
+const liveChecked={basketball:0,baseball:0},liveError={basketball:"",baseball:""};
+const quietLoad={basketball:false,baseball:false};
+const scheduleTeam={basketball:null,baseball:null};
+const openSchedule=new Set(),openMonths=new Set();
+let sportChannel=null,sportRealtime=false;
 const esc=v=>String(v==null?"":v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const client=()=>window.secOnline?.getClient?.()||null;
 const user=()=>window.secOnline?.getUser?.()||null;
@@ -50,6 +59,10 @@ function recommended(now=new Date()){
  return seasons(now).sort((a,b)=>b.since-a.since)[0].sport;
 }
 function year(sport){return currentSeason(sport);}
+function seasonLabel(sport){
+ const y=year(sport);
+ return sport==="basketball"?(y-1)+"–"+String(y).slice(-2):String(y);
+}
 function nameOf(sport){return sport==="football"?"Football":SPORT[sport].name;}
 function target(sport){return sport==="football"?"picks":sport;}
 function prettyTime(input){
@@ -185,6 +198,183 @@ function modeDesc(mode){
  spread:"Pick the team to cover the published spread. No line means the matchup cannot be selected.",
  h2h:"Compete against another member's weekly picks; pairings and scores update with finalized results."}[mode]||"";
 }
+function inLiveWindow(g,t=Date.now()){
+ if(g?.game_status==="live")return true;
+ const tip=Date.parse(g?.kickoff_at||"");
+ return g?.game_status==="scheduled"&&Number.isFinite(tip)&&t>=tip-30*60000&&t<tip+5*3600000;
+}
+// How a live score looks for the player's pick: straight-up lead, or the
+// cover margin in a spread league. Live leads never count as results.
+function liveStanding(g,pick,mode){
+ if(!pick?.pick_code||g.game_status!=="live"||!validSportScore(g.away_score)||!validSportScore(g.home_score))return "";
+ const code=String(pick.pick_code);
+ let margin=Number(g.home_score)-Number(g.away_score);
+ if(mode==="spread"){
+  if(g.spread_home===null||g.spread_home===undefined||!Number.isFinite(Number(g.spread_home)))return "";
+  margin+=Number(g.spread_home);
+ }
+ if(margin===0)return "even";
+ return code===String(margin>0?g.home_code:g.away_code)?"ahead":"behind";
+}
+function liveStrip(s,picks,mode){
+ const t=Date.now(),games=allGames(s);
+ const live=games.filter(g=>g.game_status==="live");
+ const soon=games.filter(g=>g.game_status==="scheduled"&&Date.parse(g.kickoff_at)>t&&Date.parse(g.kickoff_at)-t<=3*3600000);
+ if(!live.length&&!soon.length)return "";
+ const label={ahead:mode==="spread"?"Covering":"Your pick leads",behind:mode==="spread"?"Not covering":"Your pick trails",even:"Even"};
+ const rows=live.map(g=>{
+  const standing=liveStanding(g,picks[g.id],mode);
+  return '<button type="button" class="sport-live-row" data-sport-week="'+esc(g.week)+'" data-sport="'+s+'">'+
+   '<span class="sport-live-teams"><b>'+esc(g.away_name)+'</b> '+(validSportScore(g.away_score)?Number(g.away_score):"–")+
+   ' <span aria-hidden="true">·</span> '+(validSportScore(g.home_score)?Number(g.home_score):"–")+' <b>'+esc(g.home_name)+'</b></span>'+
+   '<small>'+esc(g.status_detail||"Live")+(standing?' · <span class="is-'+standing+'">'+label[standing]+'</span>':
+    picks[g.id]?.pick_code?'':' · No pick')+'</small></button>';
+ }).join("");
+ const next=soon[0];
+ const nextLine=next?'<button type="button" class="sport-live-row is-next" data-sport-week="'+esc(next.week)+'" data-sport="'+s+'">'+
+  '<span class="sport-live-teams">Next tip: <b>'+esc(next.away_name)+'</b> at <b>'+esc(next.home_name)+'</b></span>'+
+  '<small>'+esc(timeLabel(next.kickoff_at))+(picks[next.id]?.pick_code?' · Picked':' · Needs your pick')+'</small></button>':"";
+ const feedNote=liveError[s]?"Retrying the score feed":live.length?(sportRealtime?"Live updates on":"Scores refresh every 30 seconds"):"Live scores start at tip-off";
+ return '<section class="sport-live-strip" aria-label="Live '+esc(SPORT[s].short)+' scores" aria-live="polite">'+
+  '<div class="sport-live-title"><strong>'+(live.length?'🔴 '+live.length+' game'+(live.length===1?'':'s')+' live':SPORT[s].emoji+' Game night')+
+  '</strong><span>'+esc(feedNote)+'</span></div>'+rows+nextLine+'</section>';
+}
+// The whole published season, grouped by month, filterable by school.
+function renderSeasonSchedule(s){
+ const all=allGames(s);
+ if(!all.length)return "";
+ const teams=new Map();
+ for(const g of all)for(const [code,name] of [[g.away_code,g.away_name],[g.home_code,g.home_name]])
+  if(SEC_IDS[String(code)]&&!teams.has(String(code)))teams.set(String(code),String(name||SEC_IDS[String(code)]));
+ const favorite=window.SEC_BRIDGE?.state?.()?.favorite;
+ const favoriteId=Object.keys(SEC_IDS).find(id=>SEC_IDS[id]===favorite);
+ if(scheduleTeam[s]===null)scheduleTeam[s]=favoriteId&&teams.has(favoriteId)?favoriteId:"all";
+ const chosen=teams.has(scheduleTeam[s])?scheduleTeam[s]:"all";
+ const shown=chosen==="all"?all:all.filter(g=>String(g.away_code)===chosen||String(g.home_code)===chosen);
+ const monthOf=d=>new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",year:"numeric",month:"long"}).format(d);
+ const byMonth=new Map();
+ for(const g of shown){
+  const d=new Date(g.kickoff_at);if(!Number.isFinite(d.getTime()))continue;
+  const m=monthOf(d);if(!byMonth.has(m))byMonth.set(m,[]);byMonth.get(m).push(g);
+ }
+ const upcoming=shown.find(g=>Date.parse(g.kickoff_at)>=Date.now())||shown.at(-1);
+ const currentMonth=upcoming?monthOf(new Date(upcoming.kickoff_at)):"";
+ const picks=cache[s].picks||{};
+ const options='<option value="all"'+(chosen==="all"?' selected':'')+'>All SEC teams</option>'+
+  [...teams].sort((a,b)=>a[1].localeCompare(b[1])).map(([id,name])=>'<option value="'+esc(id)+'"'+(id===chosen?' selected':'')+'>'+
+   (id===favoriteId?'★ ':'')+esc(name)+'</option>').join("");
+ const record=chosen==="all"?"":(()=>{
+  const done=shown.filter(g=>g.game_status==="final"&&g.winner_code);
+  const won=done.filter(g=>String(g.winner_code)===chosen).length;
+  return done.length?' · '+won+'–'+(done.length-won):'';
+ })();
+ return '<details class="sport-season-schedule" data-schedule-sport="'+s+'"'+(openSchedule.has(s)?' open':'')+'>'+
+  '<summary><strong>'+SPORT[s].emoji+' Full '+esc(seasonLabel(s))+' schedule</strong>'+
+  '<span>'+shown.length+' games'+esc(record)+'</span></summary>'+
+  '<div class="sport-season-filter"><label for="sport-schedule-team-'+s+'">Team</label>'+
+  '<select class="field" id="sport-schedule-team-'+s+'" data-schedule-team="'+s+'">'+options+'</select></div>'+
+  [...byMonth].map(([month,games])=>{
+   const key=s+"|"+month,open=openMonths.has(key)||(!openMonths.has(key+"|closed")&&month===currentMonth);
+   return '<details class="sport-season-month" data-schedule-month="'+esc(key)+'"'+(open?' open':'')+'>'+
+   '<summary><strong>'+esc(month)+'</strong><span>'+games.length+' games</span></summary>'+
+   '<div class="sport-season-rows">'+games.map(g=>{
+    const provisional=g.provisional===true||/provisional|pending/i.test(g.source||"");
+    const when=provisional?new Date(g.kickoff_at).toLocaleDateString("en-US",{timeZone:"America/Chicago",
+      weekday:"short",month:"short",day:"numeric"})+' · time TBA':prettyTime(g.kickoff_at);
+    const scored=["live","final"].includes(g.game_status)&&validSportScore(g.away_score)&&validSportScore(g.home_score);
+    const state=g.game_status==="final"?"Final"+(scored?" "+Number(g.away_score)+"–"+Number(g.home_score):""):
+     g.game_status==="live"?"Live"+(scored?" "+Number(g.away_score)+"–"+Number(g.home_score):""):
+     g.game_status==="canceled"?"Canceled":g.game_status==="postponed"?"Postponed":picks[g.id]?.pick_code?"Picked":"Open";
+    return '<button type="button" class="sport-season-game" data-sport-week="'+esc(g.week)+'" data-sport="'+s+'"'+
+     ' aria-label="Open Week '+esc(g.week)+': '+esc(g.away_name)+' at '+esc(g.home_name)+'">'+
+     '<time>'+esc(when)+'</time><strong>'+esc(g.away_name)+' <span>at</span> '+esc(g.home_name)+'</strong>'+
+     '<small>'+esc(state)+' · Week '+esc(g.week)+'</small></button>';
+   }).join("")+'</div></details>';
+  }).join("")+
+  '<p class="sport-season-source">Games appear as official sources publish them. Unknown tournament opponents are never invented.</p></details>';
+}
+function alertsOn(){
+ const id=user()?.id;if(!id)return false;
+ try{return localStorage.getItem("sec-fan-alerts-"+id)==="on";}catch(_error){return false;}
+}
+// In-app pick reminder, the basketball/baseball twin of football's
+// "picks lock in the next two hours" alert. Uses the same opt-in switch.
+function remindSport(s){
+ if(!SPORT[s]||!alertsOn())return;
+ const t=Date.now(),picks=cache[s]?.picks||{};
+ const due=(cache[s]?.games||[]).filter(g=>g.game_status==="scheduled"&&!picks[g.id]?.pick_code&&
+  Date.parse(g.kickoff_at)>t&&Date.parse(g.kickoff_at)-t<=2*3600000)
+  .sort((a,b)=>Date.parse(a.kickoff_at)-Date.parse(b.kickoff_at));
+ if(!due.length)return;
+ const key="sec-sport-remind-"+user().id+"-"+s+"-"+due[0].id;
+ try{if(sessionStorage.getItem(key))return;sessionStorage.setItem(key,"1");}catch(_error){return;}
+ const msg=SPORT[s].emoji+" "+due.length+" "+SPORT[s].short.toLowerCase()+" pick"+(due.length===1?"":"s")+
+  " lock"+(due.length===1?"s":"")+" "+timeLabel(due[0].kickoff_at).replace(/^Locks /,"").toLowerCase()+": "+due[0].away_name+" at "+due[0].home_name+".";
+ if(document.visibilityState==="visible")window.SEC_BRIDGE?.toast?.(msg);
+ else if(typeof Notification!=="undefined"&&Notification.permission==="granted"){
+  try{new Notification("Gamedays Down South",{body:msg,tag:key});}catch(_error){}
+ }
+}
+async function liveRefresh(s,extraIds=[]){
+ const c=client(),games=cache[s]?.games;
+ if(!SPORT[s]||!c||typeof c.from!=="function"||!Array.isArray(games)||!games.length)return;
+ if(liveBusy[s]){liveQueued[s]=true;return;}
+ const ids=[...new Set([...games.filter(g=>inLiveWindow(g)).map(g=>g.id),...extraIds.filter(id=>games.some(g=>g.id===id))])];
+ if(!ids.length)return;
+ liveBusy[s]=true;const seq=updating[s];
+ try{
+  const result=await c.from("sec_sport_games").select(LIVE_COLUMNS).in("id",ids);
+  if(result?.error)throw result.error;
+  if(seq!==updating[s]||cache[s]?.games!==games)return;
+  let changed=false,finished=false;
+  for(const row of Array.isArray(result?.data)?result.data:[]){
+   const local=games.find(g=>g.id===row.id);
+   if(!local||!["scheduled","live","final","canceled","postponed"].includes(row.game_status))continue;
+   const fields=["game_status","status_detail","away_score","home_score","winner_code","kickoff_at"];
+   if(fields.some(f=>(local[f]??null)!==(row[f]??null))){
+    if(local.game_status!=="final"&&row.game_status==="final")finished=true;
+    for(const f of fields)local[f]=row[f]??null;
+    local.updated_at=row.updated_at||local.updated_at;
+    changed=true;
+   }
+  }
+  liveChecked[s]=Date.now();liveError[s]="";
+  if(changed){
+   const typing=document.activeElement?.matches?.("input,textarea,select");
+   if(window.SEC_BRIDGE?.view?.()===s&&!typing)renderSport(s);
+   window.SEC_GAMEDAY?.renderSport?.(s);
+  }
+  // A verified final changes standings; re-read them once, quietly.
+  if(finished)void load(s,false,true);
+ }catch(e){
+  liveError[s]="Scores temporarily unavailable";
+  console.info("SEC "+s+" live scores:",e?.message||"Unavailable");
+ }finally{
+  liveBusy[s]=false;
+  if(liveQueued[s]){liveQueued[s]=false;void liveRefresh(s);}
+ }
+}
+// Realtime is a nudge only: re-read the public score row rather than trusting
+// the socket payload. Needs sec_sport_games in the realtime publication;
+// without it, the 30-second score reads keep working.
+function subscribeSportScores(){
+ const c=client();
+ if(!c?.channel||sportChannel)return;
+ try{
+  sportChannel=c.channel("sec-public-sport-scores");
+  sportChannel.on("postgres_changes",{event:"UPDATE",schema:"public",table:"sec_sport_games"},event=>{
+   const s=String(event?.new?.sport||""),id=String(event?.new?.id||"");
+   if(!SPORT[s]||!id||document.visibilityState==="hidden"||window.SEC_BRIDGE?.view?.()!==s)return;
+   if(!(cache[s]?.games||[]).some(g=>g.id===id))return;
+   void liveRefresh(s,[id]);
+  }).subscribe(status=>{
+   sportRealtime=status==="SUBSCRIBED";
+  });
+ }catch(e){
+  sportChannel=null;sportRealtime=false;
+  console.info("SEC sport realtime unavailable; timed score reads remain active:",e?.message||"Unavailable");
+ }
+}
 function renderSport(s){
  const root=byId("sport-"+s+"-content");if(!root)return;
  const conf=SPORT[s],active=ownLeague(s),w=curWeek(s),weeks=groups(s);
@@ -205,7 +395,7 @@ function renderSport(s){
    '<div class="week-score-metric"><strong>'+chosen+'<span>/'+w.games.length+'</span></strong><small>Picks made</small></div>'+
    '<div class="week-score-metric"><strong>'+weekFinal.length+'<span>/'+w.games.length+'</span></strong><small>Final games</small></div></section>':"";
  const header='<div class="sport-heading"><div class="sport-heading-icon">'+conf.emoji+'</div>'+
-  '<div><div class="card-kicker">SEC '+conf.name.toUpperCase()+' · '+year(s)+'</div>'+
+  '<div><div class="card-kicker">SEC '+conf.name.toUpperCase()+' · '+seasonLabel(s)+'</div>'+
   '<h2>'+esc(conf.tagline)+'</h2><p>Pick each winner. Score points together. Win your league.</p></div>'+
   '</div>';
  const feedStatus=feed.sports?.[s]||{};
@@ -232,7 +422,7 @@ function renderSport(s){
  const note=feedStatus.warning?banner(feedStatus.warning,"sport-warning"):"";
  const status=feedIssue?banner(feedIssue,"sport-warning"):"";
  const stale=data.error?banner(data.error,"sport-warning"):"";
- const loadingText=loading[s]?banner("Checking verified games and league results…"):"";
+ const loadingText=loading[s]&&!quietLoad[s]?banner("Checking verified games and league results…"):"";
  const leagues=renderLeagues(s,signed,active);
  const statusOf=g=>g.game_status==="live"?"live":
    g.game_status==="final"?"final":"upcoming";
@@ -270,8 +460,8 @@ function renderSport(s){
   '<label class="sport-quick-league">League <select data-change-sport="'+s+'" aria-label="Choose '+esc(conf.name)+' league">'+leagueOptions+'</select></label></div>';
  const extras='<details class="sport-picks-extras"><summary>League options &amp; schedule details</summary>'+
   leagues+health+renderSeries(s)+'</details>';
- root.innerHTML=compactContext+note+status+stale+loadingText+games+
-  (w?sportStrip:'')+extras;
+ root.innerHTML=compactContext+note+status+stale+loadingText+liveStrip(s,picks,active?.mode)+games+
+  (w?sportStrip:'')+extras+renderSeasonSchedule(s);
 }
 function renderLeaguePanel(s){
  if(!SPORT[s])return "";
@@ -426,10 +616,12 @@ function renderTiebreak(s,w,league,saved){
 function inform(s,msg){notices[s]=msg;renderSport(s);
  if(window.SEC_BRIDGE?.view?.()==="league")window.SEC_FAN?.renderLeagueChoice?.();
 }
-async function load(s,force=false){
+async function load(s,force=false,quiet=false){
  if(!SPORT[s])return;
  if(loading[s]){if(force)pendingReload[s]=true;return;}
- loading[s]=true;renderSport(s);
+ loading[s]=true;quietLoad[s]=quiet;
+ // Background refreshes keep the slate on screen instead of flashing a banner.
+ if(!quiet)renderSport(s);
  const seq=++updating[s];
  try{
   await whenAuthReady();
@@ -510,7 +702,10 @@ async function load(s,force=false){
   }
  }catch(e){cache[s].error=e.message||"This sport is temporarily unavailable";console.warn("SEC sports:",e);}
  finally{
-  loading[s]=false;renderSport(s);renderHub();window.SEC_GAMEDAY?.renderSport?.(s);
+  loading[s]=false;quietLoad[s]=false;
+  if(!quiet||!document.activeElement?.matches?.("input,textarea,select"))renderSport(s);
+  renderHub();window.SEC_GAMEDAY?.renderSport?.(s);
+  subscribeSportScores();remindSport(s);
   if(window.SEC_BRIDGE?.view?.()==="league")window.SEC_FAN?.renderLeagueChoice?.();
   if(pendingReload[s]){pendingReload[s]=false;void load(s,true);}
  }
@@ -594,11 +789,17 @@ document.addEventListener("click",ev=>{
   const week=ev.target.closest?.("[data-sport-week]");
  if(week){selectedWeeks[week.dataset.sport]=Number(week.dataset.sportWeek);
   try{sessionStorage.setItem("sec-week-"+week.dataset.sport+"-"+year(week.dataset.sport),String(selectedWeeks[week.dataset.sport]));}catch(_error){}
+  // A jump from the live strip or full schedule shows the whole week's slate.
+  const jump=week.closest?.(".sport-season-schedule,.sport-live-strip");
+  if(jump)statusFilters[week.dataset.sport]="all";
   renderSport(week.dataset.sport); /* Avoid a full fetch on week navigation. */
+  if(jump)byId("sport-"+week.dataset.sport+"-content")?.scrollIntoView?.({behavior:"smooth",block:"start"});
   if(!loading[week.dataset.sport])void refreshWeek(week.dataset.sport); }
 });
 document.addEventListener("scroll",ev=>{const grid=ev.target?.closest?.('[data-swipe-grid]');if(!grid)return;const cards=grid.querySelectorAll('.sport-game-card');if(!cards.length)return;const current=Math.min(cards.length,Math.max(1,Math.round(grid.scrollLeft/Math.max(grid.clientWidth,1))+1));const count=grid.previousElementSibling?.querySelector('.sport-swipe-count');if(count)count.textContent=current+' / '+cards.length;},true);
 document.addEventListener("change",ev=>{
+ const team=ev.target.dataset?.scheduleTeam;
+ if(SPORT[team]){scheduleTeam[team]=String(ev.target.value||"all");openSchedule.add(team);renderSport(team);return;}
  const s=ev.target.dataset?.changeSport;
  if(!SPORT[s])return;
  selectLeague(s,ev.target.value);
@@ -639,6 +840,30 @@ function selectLeague(s,id){
  renderSport(s);
  void load(s,true);
 }
+// Home reads a short, picks-only summary of the sport that is in season, so
+// the Home screen follows basketball in winter instead of an empty football week.
+function homeSummary(s){
+ if(!SPORT[s]||!Array.isArray(cache[s]?.games))return null;
+ const sets=groups(s);if(!sets.length)return null;
+ const now=Date.now(),picks=cache[s].picks||{};
+ const open=sets.find(w=>w.games.some(g=>g.game_status==="scheduled"&&Date.parse(g.kickoff_at)>now));
+ const w=open||sets.at(-1);
+ let chosen=0,unpickedOpen=0,lockedMissing=0,live=0;
+ for(const g of w.games){
+  const picked=Boolean(picks[g.id]?.pick_code);
+  const openGame=g.game_status==="scheduled"&&Date.parse(g.kickoff_at)>now;
+  if(g.game_status==="live")live++;
+  if(picked)chosen++;else if(openGame)unpickedOpen++;else if(!["canceled","postponed"].includes(g.game_status))lockedMissing++;
+ }
+ const total=w.games.length;
+ return {sport:s,week:w.num,total,chosen,unpickedOpen,lockedMissing,open:w.games.filter(g=>g.game_status==="scheduled"&&Date.parse(g.kickoff_at)>now).length,
+  percent:total?Math.round(chosen*100/total):0,live,signedIn:Boolean(user()&&client())};
+}
+function warm(s){
+ if(!SPORT[s])return Promise.resolve();
+ if(Array.isArray(cache[s]?.games)||loading[s])return Promise.resolve();
+ return load(s,false,true);
+}
 function mount(route){
  renderHub();
  if(!SPORT[route]){void fetchFeed();return;}
@@ -649,17 +874,34 @@ function mount(route){
  if(route==="baseball")void getBaseballSeries();
  void load(route);
 }
-// Faster live-game browser refresh, standard polling outside the game window.
+// Game night: score-only reads every 30 seconds around tip-off. Leagues,
+// picks and standings re-load quietly every five minutes, and right after a
+// verified final. Pick reminders check the cached slate on the same timer.
 let lastPoll=0;
 setInterval(()=>{
+ for(const sport of Object.keys(SPORT))remindSport(sport);
  const active=window.SEC_BRIDGE?.view?.();
- if(!SPORT[active]||document.visibilityState!=="visible"||
-    document.activeElement?.matches?.("input,textarea,select"))return;
- const moment=Date.now(),fast=(cache[active]?.games||[]).some(x=>x.game_status==="live"||
-  x.game_status==="scheduled"&&moment>=Date.parse(x.kickoff_at)-30*60000&&moment<Date.parse(x.kickoff_at)+5*3600000);
- if(moment-lastPoll<(fast?60000:300000))return;
- lastPoll=moment;void load(active,true);
+ if(!SPORT[active]||document.visibilityState!=="visible")return;
+ const moment=Date.now();
+ if((cache[active]?.games||[]).some(g=>inLiveWindow(g,moment)))void liveRefresh(active);
+ if(document.activeElement?.matches?.("input,textarea,select")||moment-lastPoll<300000)return;
+ lastPoll=moment;void load(active,false,true);
 },30000);
-window.SEC_SPORTS=Object.freeze({mount,recommended,year,groups,renderHub,renderSport,load,authChanged,selectLeague,renderLeaguePanel,getState:s=>cache[s]});
+document.addEventListener("visibilitychange",()=>{
+ const active=window.SEC_BRIDGE?.view?.();
+ if(document.visibilityState==="visible"&&SPORT[active])void liveRefresh(active);
+});
+// Remember which schedule panels are open so 30-second score updates do not
+// fold them shut. "toggle" does not bubble, so listen in the capture phase.
+document.addEventListener("toggle",ev=>{
+ const el=ev.target;
+ if(el?.dataset?.scheduleSport){el.open?openSchedule.add(el.dataset.scheduleSport):openSchedule.delete(el.dataset.scheduleSport);}
+ const month=el?.dataset?.scheduleMonth;
+ if(month){
+  if(el.open){openMonths.add(month);openMonths.delete(month+"|closed");}
+  else{openMonths.delete(month);openMonths.add(month+"|closed");}
+ }
+},true);
+window.SEC_SPORTS=Object.freeze({mount,recommended,homeSummary,warm,year,seasonLabel,allGames,liveRefresh,liveStanding,groups,renderHub,renderSport,load,authChanged,selectLeague,renderLeaguePanel,getState:s=>cache[s]});
 if(["sports","basketball","baseball"].includes(window.SEC_BRIDGE?.view?.()))mount(window.SEC_BRIDGE.view());
 })();

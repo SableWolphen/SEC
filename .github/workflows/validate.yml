@@ -31,6 +31,7 @@ jobs:
           node scripts/smoke-chat-refresh.cjs
           node --check scripts/smoke-multi-sport.cjs
           node scripts/smoke-multi-sport.cjs
+          node scripts/smoke-basketball-live.cjs
           node --check scripts/smoke-basketball-reliability.cjs
           node scripts/smoke-basketball-reliability.cjs
           python3 -m unittest discover -s tests -p test_schedule_coverage.py -v
