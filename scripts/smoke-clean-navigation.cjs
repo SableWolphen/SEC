@@ -18,7 +18,7 @@ for(const route of ["game-center","settings","league"]){
 for(const label of ["Trophies","My Team","All Teams","Standings"]){
  assert.ok(home.includes(label),"Missing visible home link: "+label);
 }
-assert.match(home,/homeChats\(\)\+extraNews\(model\)/);
+assert.match(home,/extraNews\(model\)\+homeChats\(\)/);
 assert.match(home,/hq-calm-links/);
 for(const label of ["News","Trophies","Scores","League & Chat","My Results","My Team","All Teams"]){
  assert.ok(home.includes(label),"Missing visible feature: "+label);

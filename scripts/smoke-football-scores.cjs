@@ -38,6 +38,6 @@ assert.match(html,/\['MIZ','KANS','20:00','FOX',null,'2026-09-11'\]/,
  "Friday Missouri–Kansas game appears on correct date");
 assert.match(html,/if\(month>=7\)return 'picks'/,
  "October home routing keeps football ahead of future sports");
-assert.match(html,/2026\.10\.10-final-cards\.1/);
+assert.ok(((html.match(/name="sec-build" content="(\d{4}\.\d{2}\.\d{2})/)||[])[1]||"")>="2026.10.10","sec-build stamp must not roll back before the final-cards release");
 assert.match(sw,/const CACHE="sec-pickem-v[0-9]+"/,"PWA cache version is kept fresh");
 console.log("2026 live football synchronization regression passed: private Cron, correct FCS teams, ESPN verified finals, Friday game, football landing and cache.");

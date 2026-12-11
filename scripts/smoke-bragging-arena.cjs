@@ -72,7 +72,7 @@ const arena=window.SEC_BRAG_ARENA;
  assert.match(html.innerHTML,/PICK RECEIPTS/);
  assert.match(html.innerHTML,/League bulletin/);
  assert.match(html.innerHTML,/<section class="brag-showcase-section brag-featured-rival"/,"Featured rivalry is visible");
- assert.match(html.innerHTML,/BRAGGING <em>RIGHTS<\/em>/,"Bragging Rights hero is present");
+ assert.match(html.innerHTML,/<h2>Roast Room<\/h2>/,"Roast Room hero is present (renamed from Bragging Rights on Dec 2)");
  assert.match(html.innerHTML,/LEAGUE KING/,"Leader highlight rendered");
  assert.equal((html.innerHTML.match(/<article class="brag-showcase-receipt /g)||[]).length,3,
   "show distinct final games, not three copies of one game's picks");
@@ -84,7 +84,7 @@ const arena=window.SEC_BRAG_ARENA;
  assert.match(html.innerHTML,/<details class="brag-showcase-more" data-brag-panel="rivals"/,"Rivalry history tucked into details");
  assert.match(html.innerHTML,/data-brag-panel="receipts"/,"Receipts collapsed by default");
  assert.match(html.innerHTML,/data-brag-panel="honors"/,"Awards collapsed by default");
- assert.match(html.innerHTML,/LEAGUE BULLETIN/,"League bulletin available");
+ assert.match(html.innerHTML,/aria-label="League bulletin"[\s\S]*LATEST ROASTS/,"League bulletin available (headed Latest Roasts since Dec 2)");
  assert.match(html.innerHTML,/BELT CHASE/);
  assert.match(html.innerHTML,/SEC SCHOOL PRIDE/);
  assert.match(html.innerHTML,/Against the crowd/);

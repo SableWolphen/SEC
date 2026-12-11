@@ -292,7 +292,7 @@ assert.ok(html.indexOf('id="sec-fun-global"')<html.indexOf('id="home-view"'),
  "global roast must live outside any hidden routed view");
 assert.match(html,/sec-screen-consistency\.css\?v=20261014-ui-continuity-v3/);
 assert.match(read("sw.js"),/sec-screen-consistency\.css\?v=20261014-ui-continuity-v3/);
-assert.match(read("sw.js"),/sec-pickem-v120/);
+assert.ok(Number((read("sw.js").match(/sec-pickem-v(\d+)/)||[])[1])>=120,"service worker cache must not roll back below v120");
 assert.match(read("sec-screen-consistency.css"),/#sec-fun-global\[hidden\]/);
 assert.match(read("sec-screen-consistency.css"),/\.sdsx-brandline/);
 

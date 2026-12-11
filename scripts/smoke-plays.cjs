@@ -14,7 +14,7 @@ assert.match(center,/SEC_PLAYS\?\.hydrate\?\.\(host\)/,"Scores hydrates play tim
 assert.match(cards,/SEC_PLAYS\?\.placeholder\?\.\(g,"games"\)/);
 assert.match(center,/SEC_PLAYS\?\.placeholder\?\.\(g,"center",true\)/);
 assert.match(center,/SEC_PLAYS\?\.hydrate\?\.\(host\)/);
-assert.match(sw,/sec-pickem-v120/);
+assert.ok(Number((sw.match(/sec-pickem-v(\d+)/)||[])[1])>=120,"service worker cache must not roll back below v120");
 assert.match(sw,/sec-play-by-play\.js\?v=20261012-plays-v1/);
 assert.match(css,/@media\(max-width:390px\)/);
 assert.match(edge,/req\.headers\.get\("apikey"\)!==PUBLISHABLE/);

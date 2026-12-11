@@ -26,9 +26,10 @@ assert.ok(css.includes("#sec-home-root .hq-mobile-expand"),"secondary Home panel
 assert.ok(css.includes("#sec-home-root .hq-action:nth-child(n+5)"),"less Home clutter");
 assert.ok(css.includes(".secnext-quick-controls"),"Quick Pick navigation is styled");
 assert.ok(css.includes("@media(prefers-reduced-motion:reduce)"),"reduced motion is respected");
-assert.ok(sw.includes("sec-pickem-v120"),"Android cache is fresh");
-assert.ok(sw.includes("sec-feel.css?v=20261012-feel-v1"),"PWA caches polish assets");
-assert.ok(html.includes("sec-feel.css?v=20261012-feel-v1"),"the app loads polish assets");
+assert.ok(Number((sw.match(/sec-pickem-v(\d+)/)||[])[1])>=120,"Android cache is fresh");
+const feelCss=(html.match(/sec-feel\.css\?v=([^"']+)/)||[])[1];
+assert.ok(feelCss,"the app loads polish assets");
+assert.ok(sw.includes("sec-feel.css?v="+feelCss),"PWA caches polish assets");
 // Dynamic Quick Pick navigation needs no authentication or writes.
 const ids=["2026-7-UGA-ALA","2026-7-TENN-ARK","2026-7-LSU-UK"];
 const games=ids.map((id,i)=>({id,away:["UGA","TENN","LSU"][i],home:["ALA","ARK","UK"][i],

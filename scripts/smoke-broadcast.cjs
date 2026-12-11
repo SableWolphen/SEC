@@ -24,6 +24,6 @@ assert.match(src,/iconPaths\.?\[/);
 assert.match(read("sec-home.js"),/data-game-state/);
 assert.match(index,/sec-broadcast-finish\.css\?v=20261012-studio-v1/);
 assert.match(sw,/sec-broadcast-finish\.css\?v=20261012-studio-v1/);
-assert.match(sw,/sec-pickem-v120/);
+assert.ok(Number((sw.match(/sec-pickem-v(\d+)/)||[])[1])>=120,"service worker cache must not roll back below v120");
 assert.equal((css.match(/\{/g)||[]).length,(css.match(/\}/g)||[]).length,"balanced CSS");
 console.log("Broadcast finish: all six screens, consistent symbols, game-status branding, safe area, focus, motion and PWA PASS");
