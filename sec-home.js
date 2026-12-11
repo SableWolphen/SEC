@@ -94,7 +94,9 @@ function closestRival(model){
 function hero(m){
  const game=m.favoriteUpcoming||m.nextKickoff;
  const p=m.progress;
- const action=m.moment==="live"?"game-center":m.moment==="finals"?"results":"picks";
+ const focus=m.focus||"football",word=(sportText[focus]||"Football").toLowerCase();
+ const action=focus!=="football"?routeFor(focus):
+  m.moment==="live"?"game-center":m.moment==="finals"?"results":"picks";
  const actionLabel={
   live:"Watch live scores →",picks:"Finish my picks →",
   finals:"See my results →",upcoming:"View upcoming games →",idle:"Browse games →"
@@ -104,9 +106,9 @@ function hero(m){
   finals:"Final <em>scores.</em>",upcoming:"Game Day <em>HQ</em>",
   idle:"Game Day <em>HQ</em>"
  }[m.moment]||"Game Day <em>HQ</em>";
- const line=m.liveCount?m.liveCount+" live football game"+(m.liveCount===1?"":"s"):
-  p.unpickedOpen?p.unpickedOpen+" football pick"+(p.unpickedOpen===1?"":"s")+" still open":
-  p.total?p.chosen+" of "+p.total+" football picks selected · Week "+(m.week||"—"):
+ const line=m.liveCount?m.liveCount+" live "+word+" game"+(m.liveCount===1?"":"s"):
+  p.unpickedOpen?p.unpickedOpen+" "+word+" pick"+(p.unpickedOpen===1?"":"s")+" still open":
+  p.total?p.chosen+" of "+p.total+" "+word+" picks selected · Week "+(m.week||"—"):
   "Pick your school and get ready for game day.";
  return '<section class="hq-stadium-hero'+(game?"":" hq-no-upcoming")+
   '" aria-label="Game Day HQ"'+(m.favoriteSchool?' data-sds-school="'+esc(m.favoriteSchool)+'"':'')+'>'+
@@ -209,13 +211,14 @@ function homeChats(){
 }
 function actionCards(m){
  const p=m.progress,idx=m.leaderboard.findIndex(r=>r.user_id===user()?.id);
+ const route=routeFor(m.focus||"football");
  const tiles=[
- ["picks","✓","MAKE PICKS",p.unpickedOpen?p.unpickedOpen+" remaining":p.chosen+"/"+p.total+" selected"],
+ [route,"✓","MAKE PICKS",p.unpickedOpen?p.unpickedOpen+" remaining":p.chosen+"/"+p.total+" selected"],
  ["league","▥","LEAGUE RACE",idx>=0?"You're #"+(idx+1):"View standings"],
- ["picks","◉","LIVE SCORES",m.liveCount?m.liveCount+" live now":"See scores"]
+ [route,"◉","LIVE SCORES",m.liveCount?m.liveCount+" live now":"See scores"]
  ];
  return '<nav class="hq-actions" aria-label="Game Day shortcuts">'+tiles.map(t=>
- '<button type="button" data-hq-route="'+t[0]+'"'+(t[2]==="LIVE SCORES"?' data-hq-focus="live"':'')+
+ '<button type="button" data-hq-route="'+t[0]+'"'+(t[2]==="LIVE SCORES"&&t[0]==="picks"?' data-hq-focus="live"':'')+
  ' class="hq-action"><span class="hq-action-icon" aria-hidden="true">'+
  t[1]+'</span><strong>'+t[2]+'</strong><small>'+esc(t[3])+'</small></button>').join("")+'</nav>';
 }
@@ -311,6 +314,15 @@ function snapshot(a=app(),today=Date.now()){
   favoriteRecord:teamRecord(favorite),favoriteUpcoming:favoriteGame(favorite,gameList,today),
   headlines,moreHeadlines:moreNews(headlines),nextKickoff:next,
   recommended:window.SEC_SPORTS?.recommended?.()||"football"};
+ // Football's week can sit empty for months. When another sport is in season
+ // and football has nothing open, Home follows that sport's verified slate.
+ const sportFocus=model.recommended!=="football"&&!progress.open?
+  window.SEC_SPORTS?.homeSummary?.(model.recommended):null;
+ if(sportFocus&&sportFocus.total){
+  Object.assign(model,{focus:sportFocus.sport,progress:sportFocus,week:sportFocus.week,
+   liveCount:sportFocus.live,finalCount:0,visible:[],favoriteUpcoming:null,nextKickoff:null,
+   moment:sportFocus.live?"live":sportFocus.unpickedOpen?"picks":"upcoming"});
+ }else model.focus="football";
  return {...model,rival:closestRival(model)};
 }
 function niceTime(ms){
@@ -346,6 +358,14 @@ function match(g){
 }
 function scorePreview(model){
  const games=model.visible||[];
+ if(model.focus&&model.focus!=="football"){
+  const name=sportText[model.focus];
+  return '<section class="hq-panel gd-home-scores" aria-label="'+esc(name)+' scores">'+
+  '<div class="hq-panel-header"><span>'+(model.liveCount?'LIVE ':'')+esc(name.toUpperCase())+' SCORES</span>'+
+  '<button type="button" class="hq-inline" data-hq-route="'+routeFor(model.focus)+'">Open '+esc(name)+' →</button></div>'+
+  '<p class="hq-empty">'+(model.liveCount?model.liveCount+' '+name.toLowerCase()+' game'+(model.liveCount===1?' is':'s are')+' live. Scores update on the '+name+' page.':
+   'Scores, your picks and the full season schedule are on the '+name+' page.')+'</p></section>';
+ }
  return '<section class="hq-panel gd-home-scores" aria-label="Verified scoreboard">'+
  '<div class="hq-panel-header"><span>'+ (model.liveCount?'LIVE SCOREBOARD':'SCOREBOARD')+'</span><button type="button" class="hq-inline" data-hq-route="game-center">View all →</button></div>'+
  (games.length?games.map(match).join(""):'<p class="hq-empty">No verified games in this week yet. Open Scores to explore the schedule.</p>')+'</section>';
@@ -374,7 +394,7 @@ function render(model){
   !p.total?"Your next slate is coming":"You're caught up on available picks";
  const detail=p.lockedMissing?
   p.lockedMissing+" unpicked game"+(p.lockedMissing===1?" is":"s are")+" already locked.":
-  p.unpickedOpen?"Make your remaining selections before kickoff.":
+  p.unpickedOpen?"Make your remaining selections before "+(model.focus==="basketball"?"tip-off.":model.focus==="baseball"?"first pitch.":"kickoff."):
   "Review your saved choices or explore the league.";
  const sportNames=["football","basketball","baseball"];
  const currentUser=window.secOnline?.getUser?.()?.id||null;
@@ -393,13 +413,13 @@ function render(model){
  '<button type="button" data-hq-route="'+routeFor(s)+'"'+(model.recommended===s?' class="suggested"':'')+'>'+
  sportIcon[s]+' '+sportText[s]+'</button>').join("")+'</div>'+
  '<section class="hq-panel hq-picks hq-calm-picks" aria-label="Your next picks">'+
- '<div class="hq-panel-header"><span>YOUR PICKS</span><strong>Week '+(model.week||"—")+'</strong></div>'+
+ '<div class="hq-panel-header"><span>YOUR '+(model.focus&&model.focus!=="football"?esc(sportText[model.focus].toUpperCase())+' ':'')+'PICKS</span><strong>Week '+(model.week||"—")+'</strong></div>'+
  '<div class="hq-pick-head"><div><h3>'+esc(heading)+'</h3><p>'+esc(detail)+'</p></div>'+
  '<span class="hq-pick-count">'+p.chosen+'<small> / '+p.total+'</small></span></div>'+
  '<div class="hq-progress" role="progressbar" aria-label="Picks completed" aria-valuemin="0" aria-valuemax="'+p.total+
  '" aria-valuenow="'+p.chosen+'"><span style="width:'+p.percent+'%"></span></div>'+
  (signedOut?'<p class="hq-note">Sign in to save picks to your account.</p>':"")+
- '<button type="button" data-hq-route="picks" data-hq-focus="'+(p.unpickedOpen?"next":"all")+
+ '<button type="button" data-hq-route="'+routeFor(model.focus||"football")+'" data-hq-focus="'+(p.unpickedOpen?"next":"all")+
  '" class="hq-primary">'+(p.unpickedOpen?"Make my picks →":"Review my picks →")+'</button></section>'+
  hero(model)+scorePreview(model)+
  '<section class="hq-explore" aria-label="All the important SEC features">'+
@@ -447,6 +467,8 @@ function mount(){
  // Share the existing verified feeds; never run a second independent news scraper.
  void window.SEC_LIVE_SCORES?.refresh?.();
  void window.SEC_NEWS?.reload?.();
+ const inSeason=window.SEC_SPORTS?.recommended?.();
+ if(inSeason&&inSeason!=="football")void Promise.resolve(window.SEC_SPORTS?.warm?.(inSeason)).then(()=>refresh()).catch(()=>{});
  void Promise.resolve(window.SEC_TEAM_RECORDS?.refresh?.()).then(()=>refresh()).catch(()=>{});
  if(window.secOnline?.isAuthReady?.()!==false){
   void Promise.resolve(window.SEC_LEAGUE_SETTINGS?.load?.()).then(()=>refresh()).catch(()=>{});

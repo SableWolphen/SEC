@@ -18,13 +18,15 @@ const cMode=()=>MODES[mode()]||MODES.straight;
 const leagueGame=g=>games[g.id]||g;
 const isOpen=g=>Date.now()<Date.parse(leagueGame(g).kickoff_at||g.kickoff);
 const hasNumber=n=>n!==null&&n!==undefined&&n!=="";
+// Weeks whose revealed league picks are loaded for the current league/player.
+const revealWeeks=new Set();
 async function reload(c,l,u,a){
  const version=++reloadVersion;
  const switched=current?.id!==l?.id||user?.id!==u?.id;
  if(switched)tieDrafts={};
  client=c;current=l;user=u;app=a;
  Object.keys(own).forEach(k=>delete own[k]);
- Object.keys(revealedByGame).forEach(k=>delete revealedByGame[k]);
+ Object.keys(revealedByGame).forEach(k=>delete revealedByGame[k]);revealWeeks.clear();
  confidence={};tiebreakers={};history=[];
  if(!c||!l||!u){if(a?.state)a.state().picks={};return;}
  const week=a.week().num;
@@ -39,10 +41,31 @@ async function reload(c,l,u,a){
  if(version!==reloadVersion||current?.id!==l.id||user?.id!==u.id)return;
  for(const row of err(my)||[]){own[row.game_id]=row.pick_code;confidence[row.game_id]=row.confidence_points;}
  for(const row of err(reveals)||[])(revealedByGame[row.game_id]??=[]).push(row);
+ revealWeeks.add(week);
  for(const t of err(ties)||[])tiebreakers[t.week]=t;
  history=err(head)||[];
  a.state().picks={...own};
 }
+// Switching weeks used to show no friends' revealed picks until the next
+// 45-second league refresh. Load that week's reveals on demand instead.
+async function ensureReveals(){
+ const c=client,l=current,u=user,a=app;
+ if(!c||!l||!u||typeof a?.week!=="function")return;
+ const week=a.week()?.num;
+ if(!Number.isInteger(week)||revealWeeks.has(week))return;
+ const version=reloadVersion;
+ try{
+  const rows=err(await c.rpc("sec_revealed_league_picks",{p_league:l.id,p_week:week}))||[];
+  if(version!==reloadVersion||current?.id!==l.id||user?.id!==u.id)return;
+  for(const row of rows)if(!(revealedByGame[row.game_id]||[]).some(x=>x.user_id===row.user_id))
+   (revealedByGame[row.game_id]??=[]).push(row);
+  revealWeeks.add(week);
+  if(a.view?.()==="picks"&&a.week()?.num===week&&!document.activeElement?.matches?.("input,textarea,select"))a.renderPicks?.();
+ }catch(e){console.info("Revealed league picks unavailable:",e?.message||e);}
+}
+document.addEventListener("click",event=>{
+ if(event.target.closest?.("[data-week]"))setTimeout(()=>{void ensureReveals();},0);
+});
 function updateGames(list,a){
  app=a;
  for(const g of list||[]){
@@ -200,7 +223,7 @@ async function shareSlip(){
  const w=app.week(),made=w.games.filter(g=>own[g.id]===g.away||own[g.id]===g.home);
  if(!made.length){app.toast("Pick a team before sharing your slip.");return;}
  const lines=[
-  "🏈 Saturdays Down South",
+  "🏈 Gamedays Down South",
   current.name+" · "+cMode().name+" · Week "+w.num,
   made.length+" of "+w.games.length+" selected",
   ""
@@ -380,7 +403,7 @@ function remind(){
   sessionStorage.setItem(key,"yes");
   app.toast(message);
   if("Notification" in window&&Notification.permission==="granted"){
-   try{new Notification("Saturdays Down South",{body:message,tag:key});}catch(e){console.info("Notification unavailable",e);}
+   try{new Notification("Gamedays Down South",{body:message,tag:key});}catch(e){console.info("Notification unavailable",e);}
   }
  }
  const upcoming=app.week().games.filter(g=>isOpen(g)&&!own[g.id]&&Date.parse(leagueGame(g).kickoff_at||g.kickoff)-Date.now()<3*3600000);
@@ -447,5 +470,5 @@ document.addEventListener("click",event=>{
   else if(app?.view()==="league")app.setView("league");
  }).catch(error=>{app?.toast?.(error.message||"Unable to save.");});
 },true);
-window.SEC_FEATURES={MODES,finalData,control,updateGames,reload,extras,save,leagueDetails,leagueAchievements,setStandings,remind,getMode:mode,isUnavailable,pickResult,summaryPoints,modeDescription,shareSlip,tiebreakerCard,saveTiebreaker};
+window.SEC_FEATURES={MODES,finalData,control,updateGames,reload,ensureReveals,extras,save,leagueDetails,leagueAchievements,setStandings,remind,getMode:mode,isUnavailable,pickResult,summaryPoints,modeDescription,shareSlip,tiebreakerCard,saveTiebreaker};
 })();

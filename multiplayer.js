@@ -69,7 +69,7 @@
     }
     if(recoveryMode){
       host.innerHTML=card('Set your new password',
-        '<p>Create a new password for your Saturdays Down South account.</p>'+
+        '<p>Create a new password for your Gamedays Down South account.</p>'+
         '<label class="input-label" for="online-password">New password</label>'+
         '<input class="field" id="online-password" type="password" autocomplete="new-password" minlength="8" maxlength="72" placeholder="At least 8 characters">'+
         '<label class="input-label" for="online-password-confirm">Confirm new password</label>'+
@@ -106,8 +106,12 @@
         card('Compete with friends','<p><strong>1.</strong> Create a free player account.<br><strong>2.</strong> Make a private league and share your invitation.<br><strong>3.</strong> Pick winners before kickoff.<br><strong>4.</strong> Follow the weekly and season leaderboard.</p><div class="help-note">All SEC games count, including nonconference matchups. One correct pick earns one point.</div>')+'</div>';
       return;
     }
-    var chatDraft=host.querySelector?.("#sec-chat-input")?.value;
-    var chatFeedScroll=host.querySelector?.("#sec-chat-feed")?.scrollTop||0;
+    // League tabs move the chat out of #league-content into its own tab, so
+    // read the draft wherever the chat currently lives.
+    var oldInput=document.getElementById("sec-chat-input");
+    var chatDraft=oldInput?.value;
+    var chatTyping=Boolean(oldInput&&document.activeElement===oldInput);
+    var chatFeedScroll=document.getElementById("sec-chat-feed")?.scrollTop||0;
     var toolsOpen=Boolean(host.querySelector?.(".fan-football-tools")?.open);
     var choice = currentLeague();
     var list = leagues.map(function(l){return '<option value="'+safe(l.id)+'" '+(active===l.id?'selected':'')+'>'+safe(l.name)+'</option>';}).join('');
@@ -156,10 +160,20 @@
     // A background standings refresh must not silently discard an unsent chat.
     if(chatDraft!==undefined){
       var restoredInput=host.querySelector("#sec-chat-input");
-      if(restoredInput)restoredInput.value=chatDraft;
+      if(restoredInput){
+        restoredInput.value=chatDraft;
+        // The tab layer moves the chat after this render; refocus afterwards.
+        if(chatTyping)setTimeout(function(){
+          var again=document.getElementById("sec-chat-input");
+          if(again&&document.activeElement!==again){again.focus();try{again.setSelectionRange(again.value.length,again.value.length);}catch(e){}}
+        },0);
+      }
     }
     var restoredFeed=host.querySelector("#sec-chat-feed");
-    if(restoredFeed)restoredFeed.scrollTop=chatFeedScroll;
+    if(restoredFeed){
+      restoredFeed.scrollTop=chatFeedScroll;
+      setTimeout(function(){var feed=document.getElementById("sec-chat-feed");if(feed)feed.scrollTop=chatFeedScroll;},0);
+    }
   }
   function renderSettings(){
     var host=document.getElementById("settings-content");
@@ -436,7 +450,7 @@
     var l=currentLeague();if(!l){app.toast("Create or join a league first.");app.setView("league");return;}
     var share=urlForInvite(l.invite_code);
     try{
-      if(navigator.share){await navigator.share({title:"Join "+l.name+" on Saturdays Down South",text:"Join my SEC Pick'em league!",url:share});app.toast("League invite ready to share!");return;}
+      if(navigator.share){await navigator.share({title:"Join "+l.name+" on Gamedays Down South",text:"Join my SEC Pick'em league!",url:share});app.toast("League invite ready to share!");return;}
       await navigator.clipboard.writeText(share);app.toast("Invitation link copied!");
     }catch(err){
       if(err.name==="AbortError")return;

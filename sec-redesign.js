@@ -186,7 +186,7 @@ function enhanceDashboardProgress(){
 function enhanceProfileStats(){
  const profile=document.getElementById('settings-view');if(!profile)return;
  let area=profile.querySelector('#sec-profile-sport-stats');
- if(!area){area=make('section','sec-profile-sport-stats');area.id='sec-profile-sport-stats';profile.querySelector('#sec-profile-intro')?.after(area);}
+ if(!area){area=make('section','sec-profile-sport-stats');area.id='sec-profile-sport-stats';(profile.querySelector('.gd-settings-back')||profile.querySelector('.page-intro'))?.after(area);}
  const rows=[['football','🏈','Football'],['basketball','🏀','Basketball'],['baseball','⚾','Baseball']].map(([id,icon,name])=>{
   const state=window.SEC_SPORTS?.getState?.(id);
   if(!state?.games?.length)return null;
@@ -206,18 +206,6 @@ function enhanceProfileStats(){
   const desc=make('span','',r.made+' picks made · '+(r.graded?r.correct+' / '+r.graded+' correct':'Results pending'));
   row.append(title,desc);area.append(row);
  });
-}
-function enhanceLeagueSports(){
- const league=document.getElementById('league-view');
- if(!league||document.getElementById('sec-league-sports'))return;
- const wrapper=make('section','sec-league-sports');wrapper.id='sec-league-sports';
- wrapper.append(make('strong','', 'Choose a sport to make picks'));
- const nav=make('div','sec-score-shortcuts');
- [['football','🏈 Football'],['basketball','🏀 Basketball'],['baseball','⚾ Baseball']].forEach(([id,label])=>{
-  const b=make('button','sec-score-shortcut',label);b.type='button';b.dataset.simpleSport=id;nav.append(b);
- });
- wrapper.append(nav);
- league.querySelector('#sec-league-intro')?.after(wrapper);
 }
 let footballGameId=null;
 function enhanceFootballSwipe(){

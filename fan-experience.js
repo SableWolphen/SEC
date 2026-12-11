@@ -8,6 +8,8 @@ const date=x=>Number.isFinite(Date.parse(x))?new Date(x).toLocaleDateString("en-
 // The League page has one authoritative source of truth: SEC_LEAGUE_SETTINGS.
 let gameRows={},revealed={},myPicks=[],gamesAt=0,gamesLoading=false;
 let teamRows={football:[],basketball:[],baseball:[]},teamAt=0,teamLoading=false,teamSport="picks";
+// Sport switch on the favorite-team panel ("picks" is the football route).
+const sports=[["picks","🏈","Football"],["basketball","🏀","Basketball"],["baseball","⚾","Baseball"]];
 let identity=null;
 const openDetails=new Set();
 const safeNumber=n=>Number.isFinite(Number(n))?Number(n):0;

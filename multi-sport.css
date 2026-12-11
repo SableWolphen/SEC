@@ -1276,3 +1276,55 @@ button:focus-visible,a:focus-visible,[role="button"]:focus-visible,select:focus-
   .sport-score-scroll{max-width:100%;overflow-x:auto}
   .sport-game-top{line-height:1.5}
 }
+
+/* Game night: live basketball/baseball scores at the top of the picks page. */
+.sport-live-strip{margin:10px 0 14px;padding:12px;border:1px solid var(--sds-stroke,#354e64);
+ border-left:4px solid var(--sds-gold,#f0c775);border-radius:var(--sds-radius,15px);
+ background:var(--sds-panel,#112538);display:grid;gap:7px}
+.sport-live-title{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px}
+.sport-live-title strong{font-size:15px;color:var(--text,#f7f5ee)}
+.sport-live-title span{font-size:12px;color:var(--muted,#b5c5d3)}
+.sport-live-row{display:grid;gap:2px;width:100%;min-height:44px;text-align:left;padding:9px 11px;
+ border-radius:10px;border:1px solid var(--sds-stroke-soft,#273b4e);background:var(--sds-panel-raised,#192e43);
+ color:var(--text,#f7f5ee);cursor:pointer;font:inherit}
+.sport-live-row:hover{border-color:var(--sds-gold,#f0c775)}
+.sport-live-teams{font-size:14px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.sport-live-row small{font-size:12px;color:var(--muted,#b5c5d3)}
+.sport-live-row .is-ahead{color:var(--sds-success,#8ed0ae);font-weight:800}
+.sport-live-row .is-behind{color:var(--sds-error,#f6a0a1);font-weight:800}
+.sport-live-row .is-even{color:var(--sds-gold,#f0c775);font-weight:800}
+.sport-live-row.is-next{border-style:dashed}
+
+/* Full-season schedule, grouped by month and filterable by school. */
+.sport-season-schedule{margin:14px 0;border:1px solid var(--sds-stroke,#354e64);border-radius:14px;
+ background:var(--sds-panel,#112538);color:var(--text,#f7f5ee);overflow:hidden}
+.sport-season-schedule>summary,.sport-season-month>summary{display:flex;flex-wrap:wrap;justify-content:space-between;
+ align-items:center;gap:8px;cursor:pointer;list-style:none;min-height:44px}
+.sport-season-schedule>summary{padding:12px 14px}
+.sport-season-schedule>summary::-webkit-details-marker,.sport-season-month>summary::-webkit-details-marker{display:none}
+.sport-season-schedule>summary strong{font-size:15px;color:var(--sds-gold,#f0c775)}
+.sport-season-schedule>summary span,.sport-season-month>summary span{font-size:12px;color:var(--muted,#b5c5d3)}
+.sport-season-schedule>summary:before{content:"▸";color:var(--sds-gold,#f0c775)}
+.sport-season-schedule[open]>summary:before{content:"▾"}
+.sport-season-filter{display:flex;align-items:center;gap:8px;padding:0 14px 10px}
+.sport-season-filter label{font-size:12px;color:var(--muted,#b5c5d3);font-weight:700}
+.sport-season-filter select{flex:1;max-width:280px;min-height:40px}
+.sport-season-month{border-top:1px solid var(--sds-stroke-soft,#273b4e)}
+.sport-season-month>summary{padding:10px 14px;background:var(--sds-panel-raised,#192e43)}
+.sport-season-month>summary strong{font-size:13px}
+.sport-season-month>summary:before{content:"+";color:var(--sds-gold,#f0c775)}
+.sport-season-month[open]>summary:before{content:"−"}
+.sport-season-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:10px 12px}
+.sport-season-game{display:grid;gap:3px;min-width:0;width:100%;text-align:left;padding:10px 11px;border-radius:9px;
+ background:var(--card,#101f30);color:var(--text,#f7f5ee);border:1px solid var(--sds-stroke-soft,#273b4e);cursor:pointer;font:inherit}
+.sport-season-game:hover{border-color:var(--sds-gold,#f0c775)}
+.sport-season-game time{font-size:11px;color:var(--muted,#b5c5d3)}
+.sport-season-game strong{font-size:13px;line-height:1.35;overflow-wrap:anywhere}
+.sport-season-game strong span{color:var(--muted,#b5c5d3);font-size:11px;font-weight:500}
+.sport-season-game small{color:var(--sds-gold,#f0c775);font-size:11px}
+.sport-season-source{margin:0;padding:10px 14px;font-size:11px;color:var(--muted,#b5c5d3);
+ border-top:1px solid var(--sds-stroke-soft,#273b4e)}
+@media(max-width:680px){
+ .sport-season-rows{grid-template-columns:minmax(0,1fr);padding:8px}
+ .sport-season-filter select{max-width:none}
+}
