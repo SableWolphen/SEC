@@ -1,11 +1,92 @@
 {
-  "updated_at": "2026-12-11T20:57:53.528956Z",
-  "checked_at": "2026-12-11T20:57:53.528956Z",
+  "updated_at": "2026-12-12T11:11:41.403634Z",
+  "checked_at": "2026-12-12T11:11:41.403634Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "49a606744e29f7f7",
+      "title": "Alabama hires LSU's Charlie Weis Jr. for offensive coordinator vacancy",
+      "summary": "Alabama has hired LSU offensive coordinator Charlie Weis Jr. for the same role with the Crimson Tide. He has served as Lane Kiffin's OC for three programs.",
+      "url": "https://www.espn.com/college-football/story/_/id/50755445/sources-alabama-targets-lsu-charlie-weis-jr-oc-job",
+      "source": "ESPN",
+      "published_at": "2026-12-12T06:23:30Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "LSU"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "fa203fe88f7da2ca",
+      "title": "North Carolina Central Eagles vs. Drake Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50756796/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-12T02:31:07Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2f351c491fdcd845",
+      "title": "South Carolina State Bulldogs vs. Northern Kentucky Norse: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50756755/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-12T02:27:17Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia",
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "768a3c95457fbda5",
+      "title": "Cumberland (TN) Bulldogs vs. North Alabama Lions: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50756632/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-12T02:14:16Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "8e59fe447f944b11",
+      "title": "Tennessee State Tigers vs. Western Illinois Leathernecks: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50756590/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-12T02:09:47Z",
+      "sport": "basketball",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2eebb38ac3eef7df",
+      "title": "Alabama re-signs Keelon Russell, Lotzeir Brooks for '27 season",
+      "summary": "Alabama QB Keelon Russell, who threw for 2,696 yards and 22 TDs in his first season as a starter, has re-signed for 2027 along with leading WR Lotzeir Brooks.",
+      "url": "https://www.espn.com/college-football/story/_/id/50754701/alabama-re-signs-starting-qb-keelon-russell-27-season",
+      "source": "ESPN",
+      "published_at": "2026-12-11T22:11:18Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
     {
       "id": "f338e4216d2b78db",
       "title": "Tennessee superfan to make heartfelt donation to children's hospital for Iowa game",
@@ -107,33 +188,6 @@
       "sport": "football",
       "teams": [
         "South Carolina"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6d24be30aaa55171",
-      "title": "Baylor's DJ Lagway to transfer portal; OC Jake Spavital to Arkansas, sources say",
-      "summary": "Baylor QB DJ Lagway said he plans to enter the transfer portal and will not play in the Texas Bowl after talks with the new coaching staff, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50742166/baylor-dj-lagway-enter-transfer-portal-miss-bowl-game",
-      "source": "ESPN",
-      "published_at": "2026-12-10T16:47:21Z",
-      "sport": "football",
-      "teams": [
-        "Arkansas",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c8e034bf6425573c",
-      "title": "Ranking all 76 teams in College Football Playoff history",
-      "summary": "How do Georgia, unbeaten Utah and the rest of this season's CFP participants measure up?",
-      "url": "https://www.espn.com/college-football/story/_/id/42874905/ranking-every-team-college-football-playoff-history",
-      "source": "ESPN",
-      "published_at": "2026-12-10T11:42:46Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
       ],
       "breaking": false
     },
