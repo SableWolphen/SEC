@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T01:52:17.659520Z",
+  "updated_at": "2026-12-12T17:18:02.953810Z",
   "sports": {
     "basketball": {
       "season": 2027,
@@ -3040,10 +3040,10 @@
           "home_code": "2509",
           "away_name": "Tennessee Volunteers",
           "home_name": "Purdue Boilermakers",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 63,
+          "home_score": 90,
+          "winner_code": "2509",
+          "game_status": "final",
           "source": "ESPN",
           "espn_event_id": "401906856"
         },
@@ -6794,22 +6794,22 @@
         "99": 32
       },
       "sec_team_game_counts": {
-        "142": 34,
-        "61": 35,
-        "333": 34,
-        "145": 33,
-        "251": 36,
-        "238": 35,
-        "2": 36,
-        "57": 38,
-        "2579": 33,
-        "8": 35,
-        "2633": 35,
         "201": 32,
         "96": 37,
+        "238": 35,
+        "99": 33,
+        "142": 34,
         "344": 32,
+        "2579": 33,
+        "8": 35,
+        "251": 36,
+        "61": 35,
         "245": 33,
-        "99": 33
+        "57": 38,
+        "2633": 35,
+        "2": 36,
+        "145": 33,
+        "333": 34
       },
       "warning": null
     },
@@ -7514,6 +7514,23 @@
           "provisional": true
         },
         {
+          "id": "baseball-2027-401942023",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 9,
+          "kickoff_at": "2027-03-30T04:00:00Z",
+          "away_code": "98",
+          "home_code": "99",
+          "away_name": "Creighton Bluejays",
+          "home_name": "Nebraska Cornhuskers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": true
+        },
+        {
           "id": "baseball-2027-401941544",
           "sport": "baseball",
           "season": 2027,
@@ -7625,6 +7642,23 @@
           "home_code": "96",
           "away_name": "Virginia Tech Hokies",
           "home_name": "North Carolina Tar Heels",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": true
+        },
+        {
+          "id": "baseball-2027-401942031",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 11,
+          "kickoff_at": "2027-04-13T04:00:00Z",
+          "away_code": "98",
+          "home_code": "99",
+          "away_name": "Creighton Bluejays",
+          "home_name": "Nebraska Cornhuskers",
           "away_score": null,
           "home_score": null,
           "winner_code": null,
@@ -7939,6 +7973,23 @@
           "provisional": true
         },
         {
+          "id": "baseball-2027-401942047",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 15,
+          "kickoff_at": "2027-05-11T04:00:00Z",
+          "away_code": "99",
+          "home_code": "98",
+          "away_name": "Nebraska Cornhuskers",
+          "home_name": "Creighton Bluejays",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": true
+        },
+        {
           "id": "baseball-2027-401941561",
           "sport": "baseball",
           "season": 2027,
@@ -8071,25 +8122,25 @@
         "57": 6,
         "61": 3,
         "96": 55,
-        "99": 1
+        "99": 4
       },
       "sec_team_game_counts": {
-        "142": 5,
-        "61": 3,
-        "333": 0,
-        "145": 0,
-        "251": 0,
-        "238": 0,
-        "2": 0,
-        "57": 6,
-        "2579": 0,
-        "8": 0,
-        "2633": 0,
         "201": 3,
         "96": 55,
+        "238": 0,
+        "99": 4,
+        "142": 5,
         "344": 0,
+        "2579": 0,
+        "8": 0,
+        "251": 0,
+        "61": 3,
         "245": 0,
-        "99": 1
+        "57": 6,
+        "2633": 0,
+        "2": 0,
+        "145": 0,
+        "333": 0
       },
       "warning": null
     }
