@@ -1,18 +1,162 @@
 {
-  "updated_at": "2026-12-12T11:11:41.403634Z",
-  "checked_at": "2026-12-12T11:11:41.403634Z",
+  "updated_at": "2026-12-13T02:58:29.358536Z",
+  "checked_at": "2026-12-13T02:58:29.358536Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "4c278687c3b828b8",
+      "title": "Kentucky's Zoom Diallo hits 'dream' shot to beat rival Louisville",
+      "summary": "Kentucky guard Zoom Diallo hit a game-winning step-back jumper to give the Wildcats a win over archrival Louisville.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50765706/kentucky-diallo-hits-dream-shot-beat-rival-louisville",
+      "source": "ESPN",
+      "published_at": "2026-12-13T02:47:20Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5d6497dd9190b1bd",
+      "title": "Missouri Tigers vs. Nebraska Cornhuskers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50766218/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-13T02:38:05Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a120314ea97a501d",
+      "title": "Samford Bulldogs vs. Presbyterian Blue Hose: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50766081/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-13T02:20:43Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1a2f2f593826ac59",
+      "title": "UAB Blazers vs. Western Kentucky Hilltoppers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50765964/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-13T02:06:16Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "16e732e6380971f7",
+      "title": "Kentucky Christian Knights vs. Marshall Thundering Herd: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50765863/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-13T01:52:23Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "de66f9c80ebdba00",
+      "title": "David Punch illustrates No. 3 Texas' 'special' mentality, resilience",
+      "summary": "Punch describes how the Longhorns embrace the challenges the Hurricanes brought and explains why the journey of persevering, learning and growing as a team is special to him.",
+      "url": "https://www.espn.com/video/clip/_/id/50765842/david-punch-illustrates-no-3-texas-special-mentality-resilience",
+      "source": "ESPN",
+      "published_at": "2026-12-13T01:46:06Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ce2fd457fddb0070",
+      "title": "Miami Hurricanes vs. Texas Longhorns: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50765749/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-13T01:45:02Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ff436b7020d64c24",
+      "title": "East Tennessee State Buccaneers vs. Jacksonville State Gamecocks: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50765266/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-13T00:28:06Z",
+      "sport": "basketball",
+      "teams": [
+        "South Carolina",
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "8be83420d1e44f33",
+      "title": "UK's Zoom Diallo after hitting game-winner: 'The middy is not broken!'",
+      "summary": "With overflowing passion, Diallo recounts his mindset while clinching the Wildcats' upset as he cherishes the \"unreal\" moment at his dream school and sends a few messages to fans.",
+      "url": "https://www.espn.com/video/clip/_/id/50764984/middy-not-broken",
+      "source": "ESPN",
+      "published_at": "2026-12-13T00:10:40Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1ac2299bd3747aa2",
+      "title": "UM Kansas City Roos vs. Southeast Missouri State Redhawks: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50764937/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-12T23:53:56Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "03c78e817b20c175",
+      "title": "Western Michigan hires ex-Notre Dame, LSU coach Brian Kelly",
+      "summary": "Western Michigan hired former Notre Dame and LSU coach Brian Kelly on Saturday, bringing him back to a region where he spent most of his career.",
+      "url": "https://www.espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan",
+      "source": "ESPN",
+      "published_at": "2026-12-12T21:37:57Z",
+      "sport": "football",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": true
+    },
+    {
       "id": "49a606744e29f7f7",
       "title": "Alabama hires LSU's Charlie Weis Jr. for offensive coordinator vacancy",
       "summary": "Alabama has hired LSU offensive coordinator Charlie Weis Jr. for the same role with the Crimson Tide. He has served as Lane Kiffin's OC for three programs.",
       "url": "https://www.espn.com/college-football/story/_/id/50755445/sources-alabama-targets-lsu-charlie-weis-jr-oc-job",
       "source": "ESPN",
-      "published_at": "2026-12-12T06:23:30Z",
+      "published_at": "2026-12-12T21:02:00Z",
       "sport": "football",
       "teams": [
         "Alabama",
@@ -21,53 +165,25 @@
       "breaking": true
     },
     {
-      "id": "fa203fe88f7da2ca",
-      "title": "North Carolina Central Eagles vs. Drake Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50756796/game-highlights",
+      "id": "f8d5c8bdb49277c3",
+      "title": "Former Florida RB Chris Rainey arrested on battery charges",
+      "summary": "Former NFL running back and Florida standout Chris Rainey was arrested earlier this week on two counts of battery amid concerns about possible CTE symptoms.",
+      "url": "https://www.espn.com/college-football/story/_/id/50762663/former-florida-rb-chris-rainey-arrested-battery-charges",
       "source": "ESPN",
-      "published_at": "2026-12-12T02:31:07Z",
-      "sport": "basketball",
+      "published_at": "2026-12-12T20:45:06Z",
+      "sport": "football",
       "teams": [
-        "Georgia"
+        "Florida"
       ],
       "breaking": false
     },
     {
-      "id": "2f351c491fdcd845",
-      "title": "South Carolina State Bulldogs vs. Northern Kentucky Norse: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50756755/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-12T02:27:17Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia",
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "768a3c95457fbda5",
-      "title": "Cumberland (TN) Bulldogs vs. North Alabama Lions: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50756632/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-12T02:14:16Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8e59fe447f944b11",
-      "title": "Tennessee State Tigers vs. Western Illinois Leathernecks: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50756590/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-12T02:09:47Z",
+      "id": "0a66f826fc6966a1",
+      "title": "Purdue's blow out win over Tennessee continues matchup — and season — of unpredictability",
+      "summary": "Struggling Purdue blows out defensive stalwart Tennessee in another installment of a rivalry — and season — that continues to surprise.",
+      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-12/purdues-blow-out-win-over-tennessee-continues-matchup-and-season",
+      "source": "NCAA",
+      "published_at": "2026-12-12T14:44:50Z",
       "sport": "basketball",
       "teams": [
         "Tennessee"
@@ -114,84 +230,6 @@
       "breaking": false
     },
     {
-      "id": "1d745f5abefa9e4f",
-      "title": "One of one: Steve Spurrier 60 years after winning Florida's first Heisman",
-      "summary": "ESPN sat in Gainesville with the Head Ball Coach to talk about six decades of innovation.",
-      "url": "https://www.espn.com/college-football/story/_/id/50635298/steve-spurrier-heisman-florida-gators",
-      "source": "ESPN",
-      "published_at": "2026-12-11T12:14:50Z",
-      "sport": "football",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3c137455d0b12038",
-      "title": "West Virginia hires Mississippi State assistant Matt Brock as new DC",
-      "summary": "Mississippi State co-defensive coordinator and linebackers coach Matt Brock was named defensive coordinator at West Virginia on Thursday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50746116/west-virginia-hires-mississippi-st-assistant-brock-new-dc",
-      "source": "ESPN",
-      "published_at": "2026-12-10T23:20:19Z",
-      "sport": "football",
-      "teams": [
-        "Mississippi State"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "136ff2a89ed7b0fe",
-      "title": "Alabama AD 'highly convinced' Kalen DeBoer wouldn't leave",
-      "summary": "Alabama AD Greg Byrne told ESPN he was \"highly convinced\" that football coach Kalen DeBoer would stay despite being a candidate for the same job at Michigan.",
-      "url": "https://www.espn.com/college-football/story/_/id/50745367/alabama-ad-highly-convinced-kalen-deboer-leave",
-      "source": "ESPN",
-      "published_at": "2026-12-10T22:57:19Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "519ff8effaa14485",
-      "title": "Vanderbilt promotes Nick Lezynski to DC; Steve Gregory to NC State",
-      "summary": "Vanderbilt on Thursday has promoted Nick Lezynski to defensive coordinator, replacing Steve Gregory, who is heading to NC State in the same role.",
-      "url": "https://www.espn.com/college-football/story/_/id/50743155/vanderbilt-nick-lezynski-dc-steve-gregory-nc-state",
-      "source": "ESPN",
-      "published_at": "2026-12-10T22:34:46Z",
-      "sport": "football",
-      "teams": [
-        "Vanderbilt"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "160f6fe15ddcbf7b",
-      "title": "South Carolina star edge rusher Dylan Stewart declaring for NFL draft",
-      "summary": "South Carolina star edge rusher Dylan Stewart is declaring for the NFL draft, he told ESPN, a move that brings one of the best defensive players in college football to the next level.",
-      "url": "https://www.espn.com/nfl/story/_/id/50743012/south-carolina-star-dylan-stewart-declaring-nfl-draft",
-      "source": "ESPN",
-      "published_at": "2026-12-10T18:47:40Z",
-      "sport": "football",
-      "teams": [
-        "South Carolina"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "32a71ceef6a716f1",
-      "title": "Dylan Stewart's standout plays at South Carolina",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50743382/dylan-stewart-standout-plays-south-carolina",
-      "source": "ESPN",
-      "published_at": "2026-12-10T18:36:35Z",
-      "sport": "football",
-      "teams": [
-        "South Carolina"
-      ],
-      "breaking": false
-    },
-    {
       "id": "ece73a4e82743e7c",
       "title": "College Football Playoff bracket, schedule, rankings, seeds",
       "summary": "Here's the official College Football Playoff, as announced on Sunday, Dec. 6 during the selection show. The 12-team bracket includes Georgia as No. 1.",
@@ -225,17 +263,6 @@
       "source": "NCAA",
       "published_at": "2026-12-06T04:28:05Z",
       "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "9ccc4cd96f6272bf",
-      "title": "SEC takes over ACC arenas to dominate the ACC/SEC Challenge 12-4",
-      "summary": "The ACC/SEC Challenge tournament left a lot to talk about. Check out the 16 games' final scores, recaps, and big takeaways.",
-      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-03/sec-takes-over-acc-arenas-dominate-acc/sec-challenge-12-4",
-      "source": "NCAA",
-      "published_at": "2026-12-03T16:19:58Z",
-      "sport": "basketball",
       "teams": [],
       "breaking": false
     }
