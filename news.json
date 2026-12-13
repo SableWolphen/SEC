@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-13T02:58:29.358536Z",
-  "checked_at": "2026-12-13T02:58:29.358536Z",
+  "updated_at": "2026-12-13T17:52:53.713105Z",
+  "checked_at": "2026-12-13T17:52:53.713105Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "4c278687c3b828b8",
-      "title": "Kentucky's Zoom Diallo hits 'dream' shot to beat rival Louisville",
-      "summary": "Kentucky guard Zoom Diallo hit a game-winning step-back jumper to give the Wildcats a win over archrival Louisville.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50765706/kentucky-diallo-hits-dream-shot-beat-rival-louisville",
+      "id": "03c78e817b20c175",
+      "title": "Western Michigan hires ex-Notre Dame, LSU coach Brian Kelly",
+      "summary": "Western Michigan has hired former Notre Dame and LSU coach Brian Kelly, bringing him back to a region where he spent most of his career.",
+      "url": "https://www.espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan",
       "source": "ESPN",
-      "published_at": "2026-12-13T02:47:20Z",
-      "sport": "basketball",
+      "published_at": "2026-12-13T15:50:24Z",
+      "sport": "football",
       "teams": [
-        "Kentucky"
+        "LSU"
       ],
-      "breaking": false
+      "breaking": true
     },
     {
       "id": "5d6497dd9190b1bd",
@@ -59,98 +59,6 @@
       "breaking": false
     },
     {
-      "id": "16e732e6380971f7",
-      "title": "Kentucky Christian Knights vs. Marshall Thundering Herd: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50765863/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-13T01:52:23Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "de66f9c80ebdba00",
-      "title": "David Punch illustrates No. 3 Texas' 'special' mentality, resilience",
-      "summary": "Punch describes how the Longhorns embrace the challenges the Hurricanes brought and explains why the journey of persevering, learning and growing as a team is special to him.",
-      "url": "https://www.espn.com/video/clip/_/id/50765842/david-punch-illustrates-no-3-texas-special-mentality-resilience",
-      "source": "ESPN",
-      "published_at": "2026-12-13T01:46:06Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ce2fd457fddb0070",
-      "title": "Miami Hurricanes vs. Texas Longhorns: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50765749/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-13T01:45:02Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ff436b7020d64c24",
-      "title": "East Tennessee State Buccaneers vs. Jacksonville State Gamecocks: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50765266/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-13T00:28:06Z",
-      "sport": "basketball",
-      "teams": [
-        "South Carolina",
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8be83420d1e44f33",
-      "title": "UK's Zoom Diallo after hitting game-winner: 'The middy is not broken!'",
-      "summary": "With overflowing passion, Diallo recounts his mindset while clinching the Wildcats' upset as he cherishes the \"unreal\" moment at his dream school and sends a few messages to fans.",
-      "url": "https://www.espn.com/video/clip/_/id/50764984/middy-not-broken",
-      "source": "ESPN",
-      "published_at": "2026-12-13T00:10:40Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1ac2299bd3747aa2",
-      "title": "UM Kansas City Roos vs. Southeast Missouri State Redhawks: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50764937/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-12T23:53:56Z",
-      "sport": "basketball",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "03c78e817b20c175",
-      "title": "Western Michigan hires ex-Notre Dame, LSU coach Brian Kelly",
-      "summary": "Western Michigan hired former Notre Dame and LSU coach Brian Kelly on Saturday, bringing him back to a region where he spent most of his career.",
-      "url": "https://www.espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan",
-      "source": "ESPN",
-      "published_at": "2026-12-12T21:37:57Z",
-      "sport": "football",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": true
-    },
-    {
       "id": "49a606744e29f7f7",
       "title": "Alabama hires LSU's Charlie Weis Jr. for offensive coordinator vacancy",
       "summary": "Alabama has hired LSU offensive coordinator Charlie Weis Jr. for the same role with the Crimson Tide. He has served as Lane Kiffin's OC for three programs.",
@@ -162,7 +70,7 @@
         "Alabama",
         "LSU"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "f8d5c8bdb49277c3",
