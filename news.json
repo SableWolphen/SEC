@@ -1,11 +1,142 @@
 {
-  "updated_at": "2026-12-13T17:52:53.713105Z",
-  "checked_at": "2026-12-13T17:52:53.713105Z",
+  "updated_at": "2026-12-14T07:59:07.988516Z",
+  "checked_at": "2026-12-14T07:59:07.988516Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "ec5e0d4e6ff84556",
+      "title": "No. 14 LSU stuns No. 1 Houston, hands Cougars first loss of season",
+      "summary": "No. 14 LSU delivered an early-season upset, taking down No. 1 Houston 76-63 to remain undefeated.",
+      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-13/no-14-lsu-stuns-no-1-houston-hands-cougars-first-loss-season",
+      "source": "NCAA",
+      "published_at": "2026-12-14T03:54:31Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5c3526a0de4e3354",
+      "title": "LSU topples No. 1 Houston as Wade touts Tigers' title aspirations",
+      "summary": "No. 14 LSU beat top-ranked Houston 76-63 for the program's first win vs. a No. 1-ranked team since the 2006 men's NCAA tournament.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50774852/lsu-topples-no-1-houston-wade-touts-title-aspirations",
+      "source": "ESPN",
+      "published_at": "2026-12-14T02:05:49Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1532d6cd4ff822a6",
+      "title": "Davion Thompson on being an offensive connector vs. UT Arlington",
+      "summary": "Thompson expresses pride in his 20-point performance as he describes what it means to be an offensive leader for the Razorbacks and help contribute to the win over the Mavericks.",
+      "url": "https://www.espn.com/video/clip/_/id/50775318/davion-thompson-being-offensive-connector-vs-ut-arlington",
+      "source": "ESPN",
+      "published_at": "2026-12-14T00:16:21Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d11108fc26bae8b8",
+      "title": "UT Arlington Mavericks vs. Arkansas Razorbacks: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50775205/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-14T00:08:12Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6d07fce00b802a62",
+      "title": "LSU upsets top-ranked Houston to stay undefeated",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50774297/lsu-upsets-top-ranked-houston-stay-undefeated",
+      "source": "ESPN",
+      "published_at": "2026-12-13T23:58:11Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9394564c6825789b",
+      "title": "Lipscomb Bisons vs. Eastern Kentucky Colonels: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50774967/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-13T23:47:32Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1ed75e8ea7c6bf1d",
+      "title": "Brice Dessert on No. 14 LSU's potential after win vs. No. 1 Houston",
+      "summary": "Dessert recaps his game-high 18 points as he expresses excitement in the Tigers' upset over the Cougars and describes how far they can really go this season.",
+      "url": "https://www.espn.com/video/clip/_/id/50774629/brice-dessert-no-14-lsu-potential-win-vs-no-1-houston",
+      "source": "ESPN",
+      "published_at": "2026-12-13T23:27:30Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3a945a04258347b1",
+      "title": "Alabama State Hornets vs. Auburn Tigers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50774493/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-13T23:17:07Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
+        "Auburn"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4c528591ee0c8002",
+      "title": "Missouri Baptist Spartans vs. SIU Edwardsville Cougars: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50774209/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-13T22:55:43Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c2e40106c07024ef",
+      "title": "Abilene Christian Wildcats vs. Utah Utes: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50774032/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-13T22:41:33Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
     {
       "id": "03c78e817b20c175",
       "title": "Western Michigan hires ex-Notre Dame, LSU coach Brian Kelly",
@@ -16,45 +147,6 @@
       "sport": "football",
       "teams": [
         "LSU"
-      ],
-      "breaking": true
-    },
-    {
-      "id": "5d6497dd9190b1bd",
-      "title": "Missouri Tigers vs. Nebraska Cornhuskers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50766218/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-13T02:38:05Z",
-      "sport": "basketball",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a120314ea97a501d",
-      "title": "Samford Bulldogs vs. Presbyterian Blue Hose: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50766081/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-13T02:20:43Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1a2f2f593826ac59",
-      "title": "UAB Blazers vs. Western Kentucky Hilltoppers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50765964/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-13T02:06:16Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
       ],
       "breaking": false
     },
