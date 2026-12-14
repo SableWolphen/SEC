@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:52:30.732822Z",
+  "updated_at": "2026-12-14T05:17:57.640404Z",
   "sports": {
     "basketball": {
       "season": 2027,
@@ -175,6 +175,23 @@
           "espn_event_id": "sec-20261103-2747-2633"
         },
         {
+          "id": "basketball-2027-401906848",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 1,
+          "kickoff_at": "2026-11-03T23:00:00Z",
+          "away_code": "2747",
+          "home_code": "2633",
+          "away_name": "Wofford Terriers",
+          "home_name": "Tennessee Volunteers",
+          "away_score": 59,
+          "home_score": 90,
+          "winner_code": "2633",
+          "game_status": "final",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-401921801",
           "sport": "basketball",
           "season": 2027,
@@ -189,7 +206,7 @@
           "winner_code": "96",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921801"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921819",
@@ -206,7 +223,7 @@
           "winner_code": "2579",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921819"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906757",
@@ -223,7 +240,7 @@
           "winner_code": "333",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906757"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920806",
@@ -240,7 +257,7 @@
           "winner_code": "245",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920806"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921165",
@@ -257,7 +274,7 @@
           "winner_code": "142",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921165"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921808",
@@ -274,7 +291,7 @@
           "winner_code": "99",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921808"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401929372",
@@ -291,7 +308,7 @@
           "winner_code": "8",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401929372"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920798",
@@ -308,7 +325,7 @@
           "winner_code": "2",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920798"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401909726",
@@ -325,7 +342,7 @@
           "winner_code": "238",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401909726"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-tv-20261105-nonsec-wake-forest-238",
@@ -393,7 +410,7 @@
           "winner_code": "344",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906792"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906770",
@@ -410,7 +427,7 @@
           "winner_code": "57",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906770"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906864",
@@ -427,7 +444,7 @@
           "winner_code": "251",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906864"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906780",
@@ -444,7 +461,7 @@
           "winner_code": "61",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906780"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401911249",
@@ -461,7 +478,7 @@
           "winner_code": "139",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401911249"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921802",
@@ -478,7 +495,7 @@
           "winner_code": "96",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921802"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906758",
@@ -495,7 +512,7 @@
           "winner_code": "333",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906758"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906802",
@@ -512,7 +529,7 @@
           "winner_code": "201",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906802"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920807",
@@ -529,7 +546,7 @@
           "winner_code": "245",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920807"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921809",
@@ -546,7 +563,7 @@
           "winner_code": "99",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921809"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401917914",
@@ -563,7 +580,7 @@
           "winner_code": "145",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401917914"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920424",
@@ -580,7 +597,7 @@
           "winner_code": "258",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920424"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921820",
@@ -597,7 +614,7 @@
           "winner_code": "2579",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921820"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-tv-20261108-8-nonsec-virginia",
@@ -665,7 +682,24 @@
           "winner_code": "61",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906781"
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401906849",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 2,
+          "kickoff_at": "2026-11-10T00:00:00Z",
+          "away_code": "2515",
+          "home_code": "2633",
+          "away_name": "Radford Highlanders",
+          "home_name": "Tennessee Volunteers",
+          "away_score": 47,
+          "home_score": 70,
+          "winner_code": "2633",
+          "game_status": "final",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906865",
@@ -682,7 +716,7 @@
           "winner_code": "251",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906865"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20261110-2515-2633",
@@ -716,7 +750,7 @@
           "winner_code": "333",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906759"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906793",
@@ -733,7 +767,7 @@
           "winner_code": "344",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906793"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906803",
@@ -750,7 +784,7 @@
           "winner_code": "201",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906803"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401917978",
@@ -767,7 +801,7 @@
           "winner_code": "245",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401917978"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921810",
@@ -784,7 +818,7 @@
           "winner_code": "99",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921810"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921815",
@@ -801,7 +835,7 @@
           "winner_code": "142",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921815"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920799",
@@ -818,7 +852,7 @@
           "winner_code": "2",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920799"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-tv-20261110-nonsec-kansas-96",
@@ -852,7 +886,7 @@
           "winner_code": "57",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906771"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-tv-20261110-57-nonsec-florida-state",
@@ -886,7 +920,7 @@
           "winner_code": "238",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401918987"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920817",
@@ -903,14 +937,14 @@
           "winner_code": "145",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920817"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401909786",
           "sport": "basketball",
           "season": 2027,
           "week": 2,
-          "kickoff_at": "2026-11-11T02:30:00Z",
+          "kickoff_at": "2026-11-11T02:58:00Z",
           "away_code": "2305",
           "home_code": "96",
           "away_name": "Kansas Jayhawks",
@@ -920,7 +954,7 @@
           "winner_code": "2305",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401909786"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921821",
@@ -937,7 +971,7 @@
           "winner_code": "2579",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921821"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401928824",
@@ -954,7 +988,7 @@
           "winner_code": "8",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401928824"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-tv-20261113-61-nonsec-north-carolina",
@@ -1005,7 +1039,7 @@
           "winner_code": "245",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401919041"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-tv-20261113-nonsec-arizona-2",
@@ -1056,7 +1090,7 @@
           "winner_code": "57",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906772"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906782",
@@ -1073,7 +1107,24 @@
           "winner_code": "61",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906782"
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401906850",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 2,
+          "kickoff_at": "2026-11-14T00:00:00Z",
+          "away_code": "2634",
+          "home_code": "2633",
+          "away_name": "Tennessee State Tigers",
+          "home_name": "Tennessee Volunteers",
+          "away_score": 78,
+          "home_score": 83,
+          "winner_code": "2633",
+          "game_status": "final",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921803",
@@ -1090,7 +1141,7 @@
           "winner_code": "96",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921803"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921825",
@@ -1107,7 +1158,7 @@
           "winner_code": "238",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921825"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20261114-2634-2633",
@@ -1141,7 +1192,7 @@
           "winner_code": "201",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906804"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401917916",
@@ -1158,7 +1209,7 @@
           "winner_code": "8",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401917916"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906760",
@@ -1175,7 +1226,7 @@
           "winner_code": "333",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906760"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906794",
@@ -1192,7 +1243,7 @@
           "winner_code": "2752",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906794"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401909741",
@@ -1209,7 +1260,7 @@
           "winner_code": "12",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401909741"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401911392",
@@ -1226,7 +1277,7 @@
           "winner_code": "2579",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401911392"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921689",
@@ -1243,7 +1294,7 @@
           "winner_code": "99",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921689"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401909525",
@@ -1251,16 +1302,16 @@
           "season": 2027,
           "week": 3,
           "kickoff_at": "2026-11-15T19:30:00Z",
-          "away_code": "142",
-          "home_code": "269",
-          "away_name": "Missouri Tigers",
-          "home_name": "Marquette Golden Eagles",
+          "away_code": "269",
+          "home_code": "142",
+          "away_name": "Marquette Golden Eagles",
+          "home_name": "Missouri Tigers",
           "away_score": 64,
           "home_score": 69,
           "winner_code": "142",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401909525"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906866",
@@ -1277,7 +1328,7 @@
           "winner_code": "251",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906866"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-tv-20261115-nonsec-baylor-251",
@@ -1328,7 +1379,7 @@
           "winner_code": "61",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906783"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921804",
@@ -1345,7 +1396,7 @@
           "winner_code": "96",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921804"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920808",
@@ -1362,7 +1413,7 @@
           "winner_code": "245",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920808"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-tv-20261117-nonsec-michigan-state-2633",
@@ -1382,23 +1433,6 @@
           "espn_event_id": "sec-tv-20261117-nonsec-michigan-state-2633"
         },
         {
-          "id": "basketball-2027-401906773",
-          "sport": "basketball",
-          "season": 2027,
-          "week": 3,
-          "kickoff_at": "2026-11-17T21:30:00Z",
-          "away_code": "57",
-          "home_code": "87",
-          "away_name": "Florida Gators",
-          "home_name": "Notre Dame Fighting Irish",
-          "away_score": 78,
-          "home_score": 86,
-          "winner_code": "57",
-          "game_status": "final",
-          "source": "ESPN",
-          "espn_event_id": "401906773"
-        },
-        {
           "id": "basketball-2027-sec-tv-20261117-57-nonsec-notre-dame",
           "sport": "basketball",
           "season": 2027,
@@ -1416,6 +1450,23 @@
           "espn_event_id": "sec-tv-20261117-57-nonsec-notre-dame"
         },
         {
+          "id": "basketball-2027-401906773",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 3,
+          "kickoff_at": "2026-11-17T21:51:00Z",
+          "away_code": "87",
+          "home_code": "57",
+          "away_name": "Notre Dame Fighting Irish",
+          "home_name": "Florida Gators",
+          "away_score": 78,
+          "home_score": 86,
+          "winner_code": "57",
+          "game_status": "final",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-401921756",
           "sport": "basketball",
           "season": 2027,
@@ -1430,7 +1481,7 @@
           "winner_code": "344",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921756"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-tv-20261118-nonsec-elon-2579",
@@ -1464,7 +1515,7 @@
           "winner_code": "333",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906761"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401916289",
@@ -1481,7 +1532,7 @@
           "winner_code": "84",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401916289"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921826",
@@ -1498,7 +1549,7 @@
           "winner_code": "238",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921826"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401925064",
@@ -1515,7 +1566,24 @@
           "winner_code": "145",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401925064"
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401906851",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 3,
+          "kickoff_at": "2026-11-18T02:00:00Z",
+          "away_code": "127",
+          "home_code": "2633",
+          "away_name": "Michigan State Spartans",
+          "home_name": "Tennessee Volunteers",
+          "away_score": 46,
+          "home_score": 61,
+          "winner_code": "2633",
+          "game_status": "final",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20261118-127-2633",
@@ -1566,7 +1634,7 @@
           "winner_code": "277",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920512"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920514",
@@ -1600,7 +1668,7 @@
           "winner_code": "2579",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921141"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906805",
@@ -1617,7 +1685,7 @@
           "winner_code": "201",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906805"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401917982",
@@ -1634,7 +1702,7 @@
           "winner_code": "99",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401917982"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921816",
@@ -1651,7 +1719,7 @@
           "winner_code": "142",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921816"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920516",
@@ -1719,7 +1787,7 @@
           "winner_code": "251",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906867"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401919050",
@@ -1736,7 +1804,7 @@
           "winner_code": "245",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401919050"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-tv-20261120-61-nonsec-georgia-tech",
@@ -1754,6 +1822,23 @@
           "game_status": "scheduled",
           "source": "SEC official ESPN 2026-27 TV schedule · confirmed tipoff",
           "espn_event_id": "sec-tv-20261120-61-nonsec-georgia-tech"
+        },
+        {
+          "id": "basketball-2027-401906852",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 3,
+          "kickoff_at": "2026-11-21T00:00:00Z",
+          "away_code": "324",
+          "home_code": "2633",
+          "away_name": "Coastal Carolina Chanticleers",
+          "home_name": "Tennessee Volunteers",
+          "away_score": 51,
+          "home_score": 78,
+          "winner_code": "2633",
+          "game_status": "final",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20261121-324-2633",
@@ -1778,16 +1863,16 @@
           "season": 2027,
           "week": 3,
           "kickoff_at": "2026-11-21T00:30:00Z",
-          "away_code": "344",
-          "home_code": "202",
-          "away_name": "Mississippi State Bulldogs",
-          "home_name": "Tulsa Golden Hurricane",
+          "away_code": "202",
+          "home_code": "344",
+          "away_name": "Tulsa Golden Hurricane",
+          "home_name": "Mississippi State Bulldogs",
           "away_score": 61,
           "home_score": 72,
           "winner_code": "344",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401925865"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906784",
@@ -1804,7 +1889,7 @@
           "winner_code": "61",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906784"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401916290",
@@ -1821,7 +1906,7 @@
           "winner_code": "84",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401916290"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401919784",
@@ -1838,7 +1923,7 @@
           "winner_code": "142",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401919784"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921757",
@@ -1855,7 +1940,7 @@
           "winner_code": "238",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921757"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401925740",
@@ -1872,7 +1957,7 @@
           "winner_code": "8",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401925740"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921811",
@@ -1906,7 +1991,7 @@
           "winner_code": "251",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906868"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401918076",
@@ -1923,7 +2008,7 @@
           "winner_code": "145",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401918076"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906806",
@@ -1940,7 +2025,7 @@
           "winner_code": "221",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906806"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921709",
@@ -1974,7 +2059,7 @@
           "winner_code": "2633",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906853"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906774",
@@ -1991,7 +2076,7 @@
           "winner_code": "57",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906774"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401916319",
@@ -2008,7 +2093,7 @@
           "winner_code": "238",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401916319"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920709",
@@ -2025,7 +2110,7 @@
           "winner_code": "2",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920709"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921817",
@@ -2042,14 +2127,14 @@
           "winner_code": "142",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921817"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906762",
           "sport": "basketball",
           "season": 2027,
           "week": 4,
-          "kickoff_at": "2026-11-25T03:00:00Z",
+          "kickoff_at": "2026-11-25T03:05:00Z",
           "away_code": "239",
           "home_code": "333",
           "away_name": "Baylor Bears",
@@ -2059,7 +2144,7 @@
           "winner_code": "239",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906762"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921669",
@@ -2067,33 +2152,16 @@
           "season": 2027,
           "week": 4,
           "kickoff_at": "2026-11-25T19:00:00Z",
-          "away_code": "9",
-          "home_code": "99",
-          "away_name": "Arizona State Sun Devils",
-          "home_name": "LSU Tigers",
+          "away_code": "99",
+          "home_code": "9",
+          "away_name": "LSU Tigers",
+          "home_name": "Arizona State Sun Devils",
           "away_score": 94,
           "home_score": 92,
           "winner_code": "99",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921669"
-        },
-        {
-          "id": "basketball-2027-401920809",
-          "sport": "basketball",
-          "season": 2027,
-          "week": 4,
-          "kickoff_at": "2026-11-25T19:30:00Z",
-          "away_code": "245",
-          "home_code": "2752",
-          "away_name": "Texas A&M Aggies",
-          "home_name": "Xavier Musketeers",
-          "away_score": 83,
-          "home_score": 88,
-          "winner_code": "2752",
-          "game_status": "final",
-          "source": "ESPN",
-          "espn_event_id": "401920809"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921715",
@@ -2113,11 +2181,28 @@
           "provisional": false
         },
         {
+          "id": "basketball-2027-401920809",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 4,
+          "kickoff_at": "2026-11-25T21:13:00Z",
+          "away_code": "245",
+          "home_code": "2752",
+          "away_name": "Texas A&M Aggies",
+          "home_name": "Xavier Musketeers",
+          "away_score": 83,
+          "home_score": 88,
+          "winner_code": "2752",
+          "game_status": "final",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-401921670",
           "sport": "basketball",
           "season": 2027,
           "week": 4,
-          "kickoff_at": "2026-11-25T21:30:00Z",
+          "kickoff_at": "2026-11-25T22:17:00Z",
           "away_code": "2579",
           "home_code": "30",
           "away_name": "South Carolina Gamecocks",
@@ -2127,14 +2212,14 @@
           "winner_code": "30",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921670"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401929287",
           "sport": "basketball",
           "season": 2027,
           "week": 4,
-          "kickoff_at": "2026-11-26T00:30:00Z",
+          "kickoff_at": "2026-11-26T02:29:00Z",
           "away_code": "154",
           "home_code": "344",
           "away_name": "Wake Forest Demon Deacons",
@@ -2144,7 +2229,7 @@
           "winner_code": "154",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401929287"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401929281",
@@ -2161,7 +2246,7 @@
           "winner_code": "2132",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401929281"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906807",
@@ -2178,7 +2263,7 @@
           "winner_code": "201",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906807"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921674",
@@ -2186,16 +2271,16 @@
           "season": 2027,
           "week": 4,
           "kickoff_at": "2026-11-26T19:00:00Z",
-          "away_code": "2579",
-          "home_code": "9",
-          "away_name": "South Carolina Gamecocks",
-          "home_name": "Arizona State Sun Devils",
+          "away_code": "9",
+          "home_code": "2579",
+          "away_name": "Arizona State Sun Devils",
+          "home_name": "South Carolina Gamecocks",
           "away_score": 73,
           "home_score": 80,
           "winner_code": "2579",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921674"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906869",
@@ -2212,7 +2297,7 @@
           "winner_code": "251",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906869"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920529",
@@ -2246,7 +2331,7 @@
           "winner_code": "127",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401925757"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401918972",
@@ -2254,16 +2339,16 @@
           "season": 2027,
           "week": 4,
           "kickoff_at": "2026-11-27T00:00:00Z",
-          "away_code": "2567",
-          "home_code": "99",
-          "away_name": "SMU Mustangs",
-          "home_name": "LSU Tigers",
+          "away_code": "99",
+          "home_code": "2567",
+          "away_name": "LSU Tigers",
+          "home_name": "SMU Mustangs",
           "away_score": 95,
           "home_score": 86,
           "winner_code": "99",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401918972"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920539",
@@ -2297,7 +2382,7 @@
           "winner_code": "238",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921827"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921818",
@@ -2314,7 +2399,7 @@
           "winner_code": "142",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921818"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920810",
@@ -2331,7 +2416,7 @@
           "winner_code": "245",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920810"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921718",
@@ -2416,7 +2501,7 @@
           "winner_code": "2724",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401919033"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920534",
@@ -2450,7 +2535,7 @@
           "winner_code": "61",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906785"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906854",
@@ -2467,7 +2552,7 @@
           "winner_code": "2633",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906854"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401909710",
@@ -2484,7 +2569,7 @@
           "winner_code": "221",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401909710"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401918077",
@@ -2501,7 +2586,7 @@
           "winner_code": "2",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401918077"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401918962",
@@ -2518,7 +2603,7 @@
           "winner_code": "2579",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401918962"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401912712",
@@ -2535,7 +2620,7 @@
           "winner_code": "8",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401912712"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906808",
@@ -2552,7 +2637,7 @@
           "winner_code": "183",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906808"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906870",
@@ -2569,7 +2654,7 @@
           "winner_code": "251",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906870"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401909731",
@@ -2586,7 +2671,7 @@
           "winner_code": "99",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401909731"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920383",
@@ -2603,7 +2688,7 @@
           "winner_code": "145",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920383"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906775",
@@ -2620,7 +2705,7 @@
           "winner_code": "150",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906775"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920430",
@@ -2637,7 +2722,7 @@
           "winner_code": "96",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920430"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921647",
@@ -2654,7 +2739,7 @@
           "winner_code": "238",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921647"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906763",
@@ -2671,7 +2756,7 @@
           "winner_code": "2390",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906763"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906795",
@@ -2688,7 +2773,7 @@
           "winner_code": "344",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906795"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920811",
@@ -2705,7 +2790,7 @@
           "winner_code": "245",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920811"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906809",
@@ -2722,7 +2807,7 @@
           "winner_code": "9",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906809"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921805",
@@ -2739,7 +2824,7 @@
           "winner_code": "96",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921805"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921812",
@@ -2756,7 +2841,7 @@
           "winner_code": "99",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921812"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401929374",
@@ -2773,7 +2858,7 @@
           "winner_code": "8",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401929374"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906776",
@@ -2790,7 +2875,7 @@
           "winner_code": "57",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906776"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921822",
@@ -2807,7 +2892,7 @@
           "winner_code": "2579",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921822"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920800",
@@ -2824,7 +2909,7 @@
           "winner_code": "2",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920800"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920812",
@@ -2841,7 +2926,7 @@
           "winner_code": "245",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920812"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401909791",
@@ -2858,7 +2943,7 @@
           "winner_code": "2305",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401909791"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906855",
@@ -2875,7 +2960,7 @@
           "winner_code": "152",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906855"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401918059",
@@ -2892,7 +2977,7 @@
           "winner_code": "238",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401918059"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906796",
@@ -2909,7 +2994,7 @@
           "winner_code": "344",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906796"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401918458",
@@ -2926,7 +3011,7 @@
           "winner_code": "145",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401918458"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906810",
@@ -2943,7 +3028,7 @@
           "winner_code": "201",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906810"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906764",
@@ -2960,7 +3045,7 @@
           "winner_code": "248",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906764"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921806",
@@ -2977,7 +3062,7 @@
           "winner_code": "96",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921806"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906871",
@@ -2994,7 +3079,7 @@
           "winner_code": "251",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906871"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906786",
@@ -3011,7 +3096,7 @@
           "winner_code": "150",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906786"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401928815",
@@ -3028,7 +3113,7 @@
           "winner_code": "8",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401928815"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906856",
@@ -3045,7 +3130,7 @@
           "winner_code": "2509",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906856"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920313",
@@ -3062,7 +3147,7 @@
           "winner_code": "57",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920313"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401917908",
@@ -3079,7 +3164,7 @@
           "winner_code": "238",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401917908"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401917986",
@@ -3096,7 +3181,7 @@
           "winner_code": "145",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401917986"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906811",
@@ -3113,7 +3198,7 @@
           "winner_code": "201",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906811"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401909701",
@@ -3130,7 +3215,7 @@
           "winner_code": "245",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401909701"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906765",
@@ -3147,7 +3232,7 @@
           "winner_code": "333",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906765"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401918952",
@@ -3164,7 +3249,7 @@
           "winner_code": "96",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401918952"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920757",
@@ -3181,14 +3266,14 @@
           "winner_code": "2579",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920757"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906872",
           "sport": "basketball",
           "season": 2027,
           "week": 6,
-          "kickoff_at": "2026-12-12T22:30:00Z",
+          "kickoff_at": "2026-12-12T22:50:00Z",
           "away_code": "2390",
           "home_code": "251",
           "away_name": "Miami Hurricanes",
@@ -3198,7 +3283,7 @@
           "winner_code": "251",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906872"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906797",
@@ -3215,7 +3300,7 @@
           "winner_code": "269",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906797"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921690",
@@ -3232,7 +3317,7 @@
           "winner_code": "158",
           "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921690"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906787",
@@ -3244,12 +3329,12 @@
           "home_code": "61",
           "away_name": "Alabama A&M Bulldogs",
           "home_name": "Georgia Bulldogs",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 56,
+          "home_score": 92,
+          "winner_code": "61",
+          "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401906787"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921705",
@@ -3261,12 +3346,12 @@
           "home_code": "248",
           "away_name": "LSU Tigers",
           "home_name": "Houston Cougars",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 76,
+          "home_score": 63,
+          "winner_code": "99",
+          "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401921705"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920801",
@@ -3278,12 +3363,12 @@
           "home_code": "2",
           "away_name": "Alabama State Hornets",
           "home_name": "Auburn Tigers",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 44,
+          "home_score": 88,
+          "winner_code": "2",
+          "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401920801"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401929360",
@@ -3295,12 +3380,12 @@
           "home_code": "8",
           "away_name": "UT Arlington Mavericks",
           "home_name": "Arkansas Razorbacks",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 71,
+          "home_score": 101,
+          "winner_code": "8",
+          "game_status": "final",
           "source": "ESPN",
-          "espn_event_id": "401929360"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920754",
@@ -3317,7 +3402,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401920754"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906798",
@@ -3334,7 +3419,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906798"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920802",
@@ -3351,7 +3436,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401920802"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401918080",
@@ -3368,7 +3453,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401918080"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906788",
@@ -3385,7 +3470,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906788"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906766",
@@ -3402,7 +3487,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906766"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906857",
@@ -3419,7 +3504,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906857"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906873",
@@ -3436,7 +3521,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906873"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920813",
@@ -3453,7 +3538,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401920813"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906812",
@@ -3470,7 +3555,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906812"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921828",
@@ -3487,7 +3572,24 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401921828"
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401916294",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 7,
+          "kickoff_at": "2026-12-18T22:30:00Z",
+          "away_code": "142",
+          "home_code": "84",
+          "away_name": "Missouri Tigers",
+          "home_name": "Indiana Hoosiers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "basketball-2027-401911353",
@@ -3504,24 +3606,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401911353"
-        },
-        {
-          "id": "basketball-2027-401916294",
-          "sport": "basketball",
-          "season": 2027,
-          "week": 7,
-          "kickoff_at": "2026-12-18T23:00:00Z",
-          "away_code": "142",
-          "home_code": "84",
-          "away_name": "Missouri Tigers",
-          "home_name": "Indiana Hoosiers",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
-          "source": "ESPN",
-          "espn_event_id": "401916294"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920419",
@@ -3538,7 +3623,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401920419"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401916301",
@@ -3555,7 +3640,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401916301"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401912714",
@@ -3572,7 +3657,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401912714"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920207",
@@ -3589,7 +3674,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401920207"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920803",
@@ -3606,7 +3691,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401920803"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401909747",
@@ -3623,7 +3708,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401909747"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401918964",
@@ -3640,7 +3725,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401918964"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906789",
@@ -3657,7 +3742,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906789"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906858",
@@ -3674,7 +3759,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906858"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401913533",
@@ -3691,7 +3776,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401913533"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920814",
@@ -3708,7 +3793,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401920814"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921829",
@@ -3725,7 +3810,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401921829"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906767",
@@ -3742,7 +3827,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906767"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906777",
@@ -3759,7 +3844,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906777"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906874",
@@ -3776,7 +3861,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906874"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921807",
@@ -3793,7 +3878,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401921807"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921823",
@@ -3810,7 +3895,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401921823"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401929376",
@@ -3827,7 +3912,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401929376"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921813",
@@ -3844,7 +3929,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401921813"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401911063",
@@ -3861,7 +3946,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401911063"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401919742",
@@ -3878,7 +3963,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401919742"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906813",
@@ -3895,7 +3980,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906813"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920804",
@@ -3912,7 +3997,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401920804"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401911400",
@@ -3929,7 +4014,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401911400"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921041",
@@ -3946,7 +4031,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401921041"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906799",
@@ -3963,7 +4048,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906799"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906814",
@@ -3980,7 +4065,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906814"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921814",
@@ -3997,7 +4082,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401921814"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921824",
@@ -4014,7 +4099,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401921824"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906778",
@@ -4031,7 +4116,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906778"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906790",
@@ -4048,7 +4133,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906790"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906859",
@@ -4065,7 +4150,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906859"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906875",
@@ -4082,7 +4167,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906875"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920815",
@@ -4099,7 +4184,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401920815"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401921830",
@@ -4116,7 +4201,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401921830"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401925111",
@@ -4133,7 +4218,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401925111"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401920805",
@@ -4150,7 +4235,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401920805"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401906768",
@@ -4167,7 +4252,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401906768"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270102-142-8",
@@ -4289,6 +4374,142 @@
           "espn_event_id": "sec-20270102-96-201"
         },
         {
+          "id": "basketball-2027-401902306",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 9,
+          "kickoff_at": "2027-01-02T17:00:00Z",
+          "away_code": "96",
+          "home_code": "201",
+          "away_name": "Kentucky Wildcats",
+          "home_name": "Oklahoma Sooners",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902308",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 9,
+          "kickoff_at": "2027-01-02T18:00:00Z",
+          "away_code": "61",
+          "home_code": "145",
+          "away_name": "Georgia Bulldogs",
+          "home_name": "Ole Miss Rebels",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902309",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 9,
+          "kickoff_at": "2027-01-02T19:00:00Z",
+          "away_code": "238",
+          "home_code": "2633",
+          "away_name": "Vanderbilt Commodores",
+          "home_name": "Tennessee Volunteers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902304",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 9,
+          "kickoff_at": "2027-01-02T20:30:00Z",
+          "away_code": "2579",
+          "home_code": "99",
+          "away_name": "South Carolina Gamecocks",
+          "home_name": "LSU Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902303",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 9,
+          "kickoff_at": "2027-01-02T21:00:00Z",
+          "away_code": "142",
+          "home_code": "8",
+          "away_name": "Missouri Tigers",
+          "home_name": "Arkansas Razorbacks",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902305",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 9,
+          "kickoff_at": "2027-01-02T23:00:00Z",
+          "away_code": "333",
+          "home_code": "344",
+          "away_name": "Alabama Crimson Tide",
+          "home_name": "Mississippi State Bulldogs",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902310",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 9,
+          "kickoff_at": "2027-01-02T23:00:00Z",
+          "away_code": "57",
+          "home_code": "251",
+          "away_name": "Florida Gators",
+          "home_name": "Texas Longhorns",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902307",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 10,
+          "kickoff_at": "2027-01-03T01:30:00Z",
+          "away_code": "2",
+          "home_code": "245",
+          "away_name": "Auburn Tigers",
+          "home_name": "Texas A&M Aggies",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-sec-20270102-2-245",
           "sport": "basketball",
           "season": 2027,
@@ -4320,7 +4541,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902311"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902314",
@@ -4337,7 +4558,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902314"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902316",
@@ -4354,7 +4575,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902316"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902317",
@@ -4371,7 +4592,24 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902317"
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902312",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 10,
+          "kickoff_at": "2027-01-07T00:00:00Z",
+          "away_code": "2633",
+          "home_code": "2",
+          "away_name": "Tennessee Volunteers",
+          "home_name": "Auburn Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902315",
@@ -4388,7 +4626,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902315"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270106-2633-2",
@@ -4422,7 +4660,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902313"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902318",
@@ -4439,7 +4677,24 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902318"
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902324",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 10,
+          "kickoff_at": "2027-01-09T16:00:00Z",
+          "away_code": "238",
+          "home_code": "57",
+          "away_name": "Vanderbilt Commodores",
+          "home_name": "Florida Gators",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270109-238-57",
@@ -4561,6 +4816,40 @@
           "espn_event_id": "sec-20270109-96-142"
         },
         {
+          "id": "basketball-2027-401902325",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 10,
+          "kickoff_at": "2027-01-09T17:00:00Z",
+          "away_code": "251",
+          "home_code": "145",
+          "away_name": "Texas Longhorns",
+          "home_name": "Ole Miss Rebels",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902320",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 10,
+          "kickoff_at": "2027-01-09T18:00:00Z",
+          "away_code": "61",
+          "home_code": "2",
+          "away_name": "Georgia Bulldogs",
+          "home_name": "Auburn Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-sec-20270109-61-2",
           "sport": "basketball",
           "season": 2027,
@@ -4578,6 +4867,91 @@
           "espn_event_id": "sec-20270109-61-2"
         },
         {
+          "id": "basketball-2027-401902319",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 10,
+          "kickoff_at": "2027-01-09T19:00:00Z",
+          "away_code": "333",
+          "home_code": "8",
+          "away_name": "Alabama Crimson Tide",
+          "home_name": "Arkansas Razorbacks",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902326",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 10,
+          "kickoff_at": "2027-01-09T20:30:00Z",
+          "away_code": "245",
+          "home_code": "2579",
+          "away_name": "Texas A&M Aggies",
+          "home_name": "South Carolina Gamecocks",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902322",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 10,
+          "kickoff_at": "2027-01-09T21:00:00Z",
+          "away_code": "96",
+          "home_code": "142",
+          "away_name": "Kentucky Wildcats",
+          "home_name": "Missouri Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902323",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 10,
+          "kickoff_at": "2027-01-09T23:00:00Z",
+          "away_code": "344",
+          "home_code": "201",
+          "away_name": "Mississippi State Bulldogs",
+          "home_name": "Oklahoma Sooners",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902321",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 11,
+          "kickoff_at": "2027-01-10T01:30:00Z",
+          "away_code": "2633",
+          "home_code": "99",
+          "away_name": "Tennessee Volunteers",
+          "home_name": "LSU Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-401902328",
           "sport": "basketball",
           "season": 2027,
@@ -4592,7 +4966,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902328"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902332",
@@ -4609,7 +4983,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902332"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902330",
@@ -4626,7 +5000,24 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902330"
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902334",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 11,
+          "kickoff_at": "2027-01-13T02:00:00Z",
+          "away_code": "2",
+          "home_code": "251",
+          "away_name": "Auburn Tigers",
+          "home_name": "Texas Longhorns",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270112-2-251",
@@ -4660,7 +5051,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902329"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902333",
@@ -4677,7 +5068,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902333"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902327",
@@ -4694,7 +5085,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902327"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902331",
@@ -4711,7 +5102,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902331"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270116-201-251",
@@ -4833,6 +5224,142 @@
           "espn_event_id": "sec-20270116-99-245"
         },
         {
+          "id": "basketball-2027-401902341",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 11,
+          "kickoff_at": "2027-01-16T17:00:00Z",
+          "away_code": "8",
+          "home_code": "2633",
+          "away_name": "Arkansas Razorbacks",
+          "home_name": "Tennessee Volunteers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902342",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 11,
+          "kickoff_at": "2027-01-16T17:00:00Z",
+          "away_code": "201",
+          "home_code": "251",
+          "away_name": "Oklahoma Sooners",
+          "home_name": "Texas Longhorns",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902335",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 11,
+          "kickoff_at": "2027-01-16T18:00:00Z",
+          "away_code": "57",
+          "home_code": "333",
+          "away_name": "Florida Gators",
+          "home_name": "Alabama Crimson Tide",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902337",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 11,
+          "kickoff_at": "2027-01-16T18:00:00Z",
+          "away_code": "2579",
+          "home_code": "142",
+          "away_name": "South Carolina Gamecocks",
+          "home_name": "Missouri Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902339",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 11,
+          "kickoff_at": "2027-01-16T20:30:00Z",
+          "away_code": "344",
+          "home_code": "61",
+          "away_name": "Mississippi State Bulldogs",
+          "home_name": "Georgia Bulldogs",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902340",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 11,
+          "kickoff_at": "2027-01-16T21:00:00Z",
+          "away_code": "238",
+          "home_code": "96",
+          "away_name": "Vanderbilt Commodores",
+          "home_name": "Kentucky Wildcats",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902338",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 11,
+          "kickoff_at": "2027-01-16T23:00:00Z",
+          "away_code": "99",
+          "home_code": "245",
+          "away_name": "LSU Tigers",
+          "home_name": "Texas A&M Aggies",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902336",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 12,
+          "kickoff_at": "2027-01-17T01:30:00Z",
+          "away_code": "145",
+          "home_code": "2",
+          "away_name": "Ole Miss Rebels",
+          "home_name": "Auburn Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-sec-20270116-145-2",
           "sport": "basketball",
           "season": 2027,
@@ -4850,6 +5377,23 @@
           "espn_event_id": "sec-20270116-145-2"
         },
         {
+          "id": "basketball-2027-401902344",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 12,
+          "kickoff_at": "2027-01-20T00:00:00Z",
+          "away_code": "2",
+          "home_code": "238",
+          "away_name": "Auburn Tigers",
+          "home_name": "Vanderbilt Commodores",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-401902347",
           "sport": "basketball",
           "season": 2027,
@@ -4864,7 +5408,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902347"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270119-2-238",
@@ -4898,7 +5442,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902343"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902345",
@@ -4915,7 +5459,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902345"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902349",
@@ -4932,7 +5476,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902349"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902348",
@@ -4949,7 +5493,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902348"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902346",
@@ -4966,7 +5510,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902346"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270123-142-238",
@@ -5088,6 +5632,57 @@
           "espn_event_id": "sec-20270123-8-251"
         },
         {
+          "id": "basketball-2027-401902352",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 12,
+          "kickoff_at": "2027-01-23T18:00:00Z",
+          "away_code": "2579",
+          "home_code": "344",
+          "away_name": "South Carolina Gamecocks",
+          "home_name": "Mississippi State Bulldogs",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902354",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 12,
+          "kickoff_at": "2027-01-23T19:00:00Z",
+          "away_code": "2633",
+          "home_code": "96",
+          "away_name": "Tennessee Volunteers",
+          "home_name": "Kentucky Wildcats",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902351",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 12,
+          "kickoff_at": "2027-01-23T20:30:00Z",
+          "away_code": "2",
+          "home_code": "99",
+          "away_name": "Auburn Tigers",
+          "home_name": "LSU Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-sec-20270123-2-99",
           "sport": "basketball",
           "season": 2027,
@@ -5105,6 +5700,91 @@
           "espn_event_id": "sec-20270123-2-99"
         },
         {
+          "id": "basketball-2027-401902353",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 12,
+          "kickoff_at": "2027-01-23T21:00:00Z",
+          "away_code": "57",
+          "home_code": "61",
+          "away_name": "Florida Gators",
+          "home_name": "Georgia Bulldogs",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902355",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 12,
+          "kickoff_at": "2027-01-23T23:00:00Z",
+          "away_code": "245",
+          "home_code": "145",
+          "away_name": "Texas A&M Aggies",
+          "home_name": "Ole Miss Rebels",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902356",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 12,
+          "kickoff_at": "2027-01-23T23:00:00Z",
+          "away_code": "8",
+          "home_code": "251",
+          "away_name": "Arkansas Razorbacks",
+          "home_name": "Texas Longhorns",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902357",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 13,
+          "kickoff_at": "2027-01-24T01:00:00Z",
+          "away_code": "142",
+          "home_code": "238",
+          "away_name": "Missouri Tigers",
+          "home_name": "Vanderbilt Commodores",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902350",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 13,
+          "kickoff_at": "2027-01-24T01:30:00Z",
+          "away_code": "201",
+          "home_code": "333",
+          "away_name": "Oklahoma Sooners",
+          "home_name": "Alabama Crimson Tide",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-401902359",
           "sport": "basketball",
           "season": 2027,
@@ -5119,7 +5799,24 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902359"
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902361",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 13,
+          "kickoff_at": "2027-01-27T00:00:00Z",
+          "away_code": "344",
+          "home_code": "2",
+          "away_name": "Mississippi State Bulldogs",
+          "home_name": "Auburn Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270126-344-2",
@@ -5153,7 +5850,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902358"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902360",
@@ -5170,7 +5867,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902360"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902363",
@@ -5187,7 +5884,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902363"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902362",
@@ -5204,7 +5901,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902362"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902364",
@@ -5377,6 +6074,108 @@
           "espn_event_id": "sec-20270130-99-61"
         },
         {
+          "id": "basketball-2027-401902370",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 13,
+          "kickoff_at": "2027-01-30T17:00:00Z",
+          "away_code": "96",
+          "home_code": "251",
+          "away_name": "Kentucky Wildcats",
+          "home_name": "Texas Longhorns",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902367",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 13,
+          "kickoff_at": "2027-01-30T18:00:00Z",
+          "away_code": "2579",
+          "home_code": "201",
+          "away_name": "South Carolina Gamecocks",
+          "home_name": "Oklahoma Sooners",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902371",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 13,
+          "kickoff_at": "2027-01-30T19:00:00Z",
+          "away_code": "245",
+          "home_code": "238",
+          "away_name": "Texas A&M Aggies",
+          "home_name": "Vanderbilt Commodores",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902368",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 13,
+          "kickoff_at": "2027-01-30T20:30:00Z",
+          "away_code": "99",
+          "home_code": "61",
+          "away_name": "LSU Tigers",
+          "home_name": "Georgia Bulldogs",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902366",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 13,
+          "kickoff_at": "2027-01-30T23:00:00Z",
+          "away_code": "145",
+          "home_code": "142",
+          "away_name": "Ole Miss Rebels",
+          "home_name": "Missouri Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902365",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 14,
+          "kickoff_at": "2027-01-31T01:30:00Z",
+          "away_code": "344",
+          "home_code": "8",
+          "away_name": "Mississippi State Bulldogs",
+          "home_name": "Arkansas Razorbacks",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-401902377",
           "sport": "basketball",
           "season": 2027,
@@ -5408,7 +6207,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902372"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902374",
@@ -5425,7 +6224,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902374"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902376",
@@ -5442,7 +6241,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902376"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902373",
@@ -5459,7 +6258,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902373"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902375",
@@ -5476,7 +6275,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902375"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270205-145-99",
@@ -5615,6 +6414,74 @@
           "espn_event_id": "sec-20270206-8-238"
         },
         {
+          "id": "basketball-2027-401902382",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 14,
+          "kickoff_at": "2027-02-06T17:00:00Z",
+          "away_code": "251",
+          "home_code": "57",
+          "away_name": "Texas Longhorns",
+          "home_name": "Florida Gators",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902380",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 14,
+          "kickoff_at": "2027-02-06T18:00:00Z",
+          "away_code": "2633",
+          "home_code": "142",
+          "away_name": "Tennessee Volunteers",
+          "home_name": "Missouri Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902383",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 14,
+          "kickoff_at": "2027-02-06T19:00:00Z",
+          "away_code": "333",
+          "home_code": "96",
+          "away_name": "Alabama Crimson Tide",
+          "home_name": "Kentucky Wildcats",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902379",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 14,
+          "kickoff_at": "2027-02-06T20:30:00Z",
+          "away_code": "201",
+          "home_code": "2",
+          "away_name": "Oklahoma Sooners",
+          "home_name": "Auburn Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-sec-20270206-201-2",
           "sport": "basketball",
           "season": 2027,
@@ -5649,6 +6516,57 @@
           "provisional": false
         },
         {
+          "id": "basketball-2027-401902381",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 14,
+          "kickoff_at": "2027-02-06T23:00:00Z",
+          "away_code": "245",
+          "home_code": "344",
+          "away_name": "Texas A&M Aggies",
+          "home_name": "Mississippi State Bulldogs",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902384",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 15,
+          "kickoff_at": "2027-02-07T01:30:00Z",
+          "away_code": "61",
+          "home_code": "2579",
+          "away_name": "Georgia Bulldogs",
+          "home_name": "South Carolina Gamecocks",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902386",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 15,
+          "kickoff_at": "2027-02-10T00:00:00Z",
+          "away_code": "57",
+          "home_code": "2",
+          "away_name": "Florida Gators",
+          "home_name": "Auburn Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-401902387",
           "sport": "basketball",
           "season": 2027,
@@ -5663,7 +6581,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902387"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902391",
@@ -5680,7 +6598,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902391"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270209-57-2",
@@ -5714,7 +6632,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902389"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902390",
@@ -5731,7 +6649,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902390"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902388",
@@ -5748,7 +6666,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902388"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270213-142-57",
@@ -5870,6 +6788,108 @@
           "espn_event_id": "sec-20270213-99-201"
         },
         {
+          "id": "basketball-2027-401902395",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 15,
+          "kickoff_at": "2027-02-13T17:00:00Z",
+          "away_code": "142",
+          "home_code": "57",
+          "away_name": "Missouri Tigers",
+          "home_name": "Florida Gators",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902393",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 15,
+          "kickoff_at": "2027-02-13T18:00:00Z",
+          "away_code": "99",
+          "home_code": "201",
+          "away_name": "LSU Tigers",
+          "home_name": "Oklahoma Sooners",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902399",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 15,
+          "kickoff_at": "2027-02-13T19:00:00Z",
+          "away_code": "251",
+          "home_code": "238",
+          "away_name": "Texas Longhorns",
+          "home_name": "Vanderbilt Commodores",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902394",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 15,
+          "kickoff_at": "2027-02-13T20:30:00Z",
+          "away_code": "61",
+          "home_code": "245",
+          "away_name": "Georgia Bulldogs",
+          "home_name": "Texas A&M Aggies",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902398",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 15,
+          "kickoff_at": "2027-02-13T21:00:00Z",
+          "away_code": "96",
+          "home_code": "2633",
+          "away_name": "Kentucky Wildcats",
+          "home_name": "Tennessee Volunteers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902397",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 15,
+          "kickoff_at": "2027-02-13T23:00:00Z",
+          "away_code": "2",
+          "home_code": "2579",
+          "away_name": "Auburn Tigers",
+          "home_name": "South Carolina Gamecocks",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-sec-20270213-2-2579",
           "sport": "basketball",
           "season": 2027,
@@ -5887,6 +6907,40 @@
           "espn_event_id": "sec-20270213-2-2579"
         },
         {
+          "id": "basketball-2027-401902392",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 16,
+          "kickoff_at": "2027-02-14T01:00:00Z",
+          "away_code": "8",
+          "home_code": "333",
+          "away_name": "Arkansas Razorbacks",
+          "home_name": "Alabama Crimson Tide",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902396",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 16,
+          "kickoff_at": "2027-02-14T01:30:00Z",
+          "away_code": "344",
+          "home_code": "145",
+          "away_name": "Mississippi State Bulldogs",
+          "home_name": "Ole Miss Rebels",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-401902401",
           "sport": "basketball",
           "season": 2027,
@@ -5901,7 +6955,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902401"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902404",
@@ -5918,7 +6972,24 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902404"
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902400",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 16,
+          "kickoff_at": "2027-02-17T02:00:00Z",
+          "away_code": "2",
+          "home_code": "8",
+          "away_name": "Auburn Tigers",
+          "home_name": "Arkansas Razorbacks",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902402",
@@ -5935,7 +7006,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902402"
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270216-2-8",
@@ -5969,7 +7040,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902405"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902403",
@@ -5986,7 +7057,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902403"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902406",
@@ -6003,7 +7074,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902406"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902410",
@@ -6159,6 +7230,23 @@
           "espn_event_id": "sec-20270220-99-344"
         },
         {
+          "id": "basketball-2027-401902407",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 16,
+          "kickoff_at": "2027-02-20T17:00:00Z",
+          "away_code": "142",
+          "home_code": "2",
+          "away_name": "Missouri Tigers",
+          "home_name": "Auburn Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-sec-20270220-142-2",
           "sport": "basketball",
           "season": 2027,
@@ -6174,6 +7262,91 @@
           "game_status": "scheduled",
           "source": "Auburn Athletics · confirmed tipoff",
           "espn_event_id": "sec-20270220-142-2"
+        },
+        {
+          "id": "basketball-2027-401902414",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 16,
+          "kickoff_at": "2027-02-20T19:00:00Z",
+          "away_code": "333",
+          "home_code": "2633",
+          "away_name": "Alabama Crimson Tide",
+          "home_name": "Tennessee Volunteers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902413",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 16,
+          "kickoff_at": "2027-02-20T20:30:00Z",
+          "away_code": "145",
+          "home_code": "2579",
+          "away_name": "Ole Miss Rebels",
+          "home_name": "South Carolina Gamecocks",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902408",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 16,
+          "kickoff_at": "2027-02-20T23:00:00Z",
+          "away_code": "99",
+          "home_code": "344",
+          "away_name": "LSU Tigers",
+          "home_name": "Mississippi State Bulldogs",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902409",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 17,
+          "kickoff_at": "2027-02-21T01:30:00Z",
+          "away_code": "251",
+          "home_code": "201",
+          "away_name": "Texas Longhorns",
+          "home_name": "Oklahoma Sooners",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902411",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 17,
+          "kickoff_at": "2027-02-21T01:30:00Z",
+          "away_code": "61",
+          "home_code": "57",
+          "away_name": "Georgia Bulldogs",
+          "home_name": "Florida Gators",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270223-2579-2633",
@@ -6210,6 +7383,40 @@
           "espn_event_id": "sec-20270223-8-142"
         },
         {
+          "id": "basketball-2027-401902415",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 17,
+          "kickoff_at": "2027-02-24T00:00:00Z",
+          "away_code": "8",
+          "home_code": "142",
+          "away_name": "Arkansas Razorbacks",
+          "home_name": "Missouri Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902416",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 17,
+          "kickoff_at": "2027-02-24T00:00:00Z",
+          "away_code": "2579",
+          "home_code": "2633",
+          "away_name": "South Carolina Gamecocks",
+          "home_name": "Tennessee Volunteers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-401902420",
           "sport": "basketball",
           "season": 2027,
@@ -6224,7 +7431,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902420"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902422",
@@ -6241,7 +7448,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902422"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902417",
@@ -6258,7 +7465,24 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902417"
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902419",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 17,
+          "kickoff_at": "2027-02-25T00:00:00Z",
+          "away_code": "99",
+          "home_code": "2",
+          "away_name": "LSU Tigers",
+          "home_name": "Auburn Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270224-99-2",
@@ -6292,7 +7516,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902418"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902421",
@@ -6309,7 +7533,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902421"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902427",
@@ -6482,6 +7706,108 @@
           "espn_event_id": "sec-20270227-57-8"
         },
         {
+          "id": "basketball-2027-401902429",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 17,
+          "kickoff_at": "2027-02-27T18:00:00Z",
+          "away_code": "344",
+          "home_code": "2579",
+          "away_name": "Mississippi State Bulldogs",
+          "home_name": "South Carolina Gamecocks",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902424",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 17,
+          "kickoff_at": "2027-02-27T20:00:00Z",
+          "away_code": "57",
+          "home_code": "8",
+          "away_name": "Florida Gators",
+          "home_name": "Arkansas Razorbacks",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902428",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 17,
+          "kickoff_at": "2027-02-27T20:30:00Z",
+          "away_code": "201",
+          "home_code": "145",
+          "away_name": "Oklahoma Sooners",
+          "home_name": "Ole Miss Rebels",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902426",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 17,
+          "kickoff_at": "2027-02-27T23:00:00Z",
+          "away_code": "142",
+          "home_code": "61",
+          "away_name": "Missouri Tigers",
+          "home_name": "Georgia Bulldogs",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902423",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 18,
+          "kickoff_at": "2027-02-28T01:30:00Z",
+          "away_code": "238",
+          "home_code": "333",
+          "away_name": "Vanderbilt Commodores",
+          "home_name": "Alabama Crimson Tide",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902425",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 18,
+          "kickoff_at": "2027-02-28T01:30:00Z",
+          "away_code": "245",
+          "home_code": "99",
+          "away_name": "Texas A&M Aggies",
+          "home_name": "LSU Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-401902434",
           "sport": "basketball",
           "season": 2027,
@@ -6496,7 +7822,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902434"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902435",
@@ -6513,7 +7839,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902435"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902438",
@@ -6530,7 +7856,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902438"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902431",
@@ -6547,7 +7873,24 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902431"
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902433",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 18,
+          "kickoff_at": "2027-03-03T03:00:00Z",
+          "away_code": "2",
+          "home_code": "145",
+          "away_name": "Auburn Tigers",
+          "home_name": "Ole Miss Rebels",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "basketball-2027-sec-20270302-2-145",
@@ -6581,7 +7924,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902436"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902437",
@@ -6598,7 +7941,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902437"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902432",
@@ -6615,7 +7958,7 @@
           "winner_code": null,
           "game_status": "scheduled",
           "source": "ESPN",
-          "espn_event_id": "401902432"
+          "provisional": false
         },
         {
           "id": "basketball-2027-401902444",
@@ -6754,6 +8097,108 @@
           "espn_event_id": "sec-20270306-99-142"
         },
         {
+          "id": "basketball-2027-401902439",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 18,
+          "kickoff_at": "2027-03-06T17:00:00Z",
+          "away_code": "201",
+          "home_code": "8",
+          "away_name": "Oklahoma Sooners",
+          "home_name": "Arkansas Razorbacks",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902445",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 18,
+          "kickoff_at": "2027-03-06T17:00:00Z",
+          "away_code": "2579",
+          "home_code": "61",
+          "away_name": "South Carolina Gamecocks",
+          "home_name": "Georgia Bulldogs",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902441",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 18,
+          "kickoff_at": "2027-03-06T19:00:00Z",
+          "away_code": "99",
+          "home_code": "142",
+          "away_name": "LSU Tigers",
+          "home_name": "Missouri Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902446",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 18,
+          "kickoff_at": "2027-03-06T19:00:00Z",
+          "away_code": "2633",
+          "home_code": "238",
+          "away_name": "Tennessee Volunteers",
+          "home_name": "Vanderbilt Commodores",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902442",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 18,
+          "kickoff_at": "2027-03-06T21:00:00Z",
+          "away_code": "145",
+          "home_code": "344",
+          "away_name": "Ole Miss Rebels",
+          "home_name": "Mississippi State Bulldogs",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902440",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 18,
+          "kickoff_at": "2027-03-06T23:00:00Z",
+          "away_code": "333",
+          "home_code": "2",
+          "away_name": "Alabama Crimson Tide",
+          "home_name": "Auburn Tigers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "basketball-2027-sec-20270306-333-2",
           "sport": "basketball",
           "season": 2027,
@@ -6769,12 +8214,29 @@
           "game_status": "scheduled",
           "source": "Auburn Athletics · confirmed tipoff",
           "espn_event_id": "sec-20270306-333-2"
+        },
+        {
+          "id": "basketball-2027-401902443",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 19,
+          "kickoff_at": "2027-03-07T01:00:00Z",
+          "away_code": "251",
+          "home_code": "245",
+          "away_name": "Texas Longhorns",
+          "home_name": "Texas A&M Aggies",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         }
       ],
       "source": "Verified SEC/university fixtures + ESPN",
       "source_windows": 12,
-      "verified_database_games": 367,
-      "database_connected": true,
+      "verified_database_games": 0,
+      "database_connected": false,
       "team_coverage": {
         "142": 32,
         "145": 32,
@@ -6794,22 +8256,22 @@
         "99": 32
       },
       "sec_team_game_counts": {
-        "96": 37,
-        "2579": 33,
-        "99": 33,
-        "245": 33,
-        "61": 35,
-        "201": 32,
-        "8": 35,
-        "145": 33,
-        "57": 38,
-        "142": 34,
-        "238": 35,
-        "2633": 35,
-        "2": 36,
-        "344": 32,
-        "333": 34,
-        "251": 36
+        "2": 52,
+        "145": 43,
+        "245": 42,
+        "2633": 50,
+        "99": 43,
+        "2579": 44,
+        "333": 43,
+        "8": 45,
+        "142": 45,
+        "344": 43,
+        "61": 45,
+        "201": 42,
+        "96": 44,
+        "251": 46,
+        "57": 47,
+        "238": 44
       },
       "warning": null
     },
@@ -8112,7 +9574,7 @@
       "source": "Verified SEC/university fixtures + ESPN",
       "source_windows": 5,
       "verified_database_games": 0,
-      "database_connected": true,
+      "database_connected": false,
       "team_coverage": {
         "142": 5,
         "145": 0,
@@ -8125,22 +9587,22 @@
         "99": 4
       },
       "sec_team_game_counts": {
-        "96": 55,
-        "2579": 0,
-        "99": 4,
+        "2": 0,
+        "145": 0,
         "245": 0,
+        "2633": 0,
+        "99": 4,
+        "2579": 0,
+        "333": 0,
+        "8": 0,
+        "142": 5,
+        "344": 0,
         "61": 3,
         "201": 3,
-        "8": 0,
-        "145": 0,
+        "96": 55,
+        "251": 0,
         "57": 6,
-        "142": 5,
-        "238": 0,
-        "2633": 0,
-        "2": 0,
-        "344": 0,
-        "333": 0,
-        "251": 0
+        "238": 0
       },
       "warning": null
     }
