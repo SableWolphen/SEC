@@ -1,11 +1,182 @@
 {
-  "updated_at": "2026-12-14T07:59:07.988516Z",
-  "checked_at": "2026-12-14T07:59:07.988516Z",
+  "updated_at": "2026-12-15T05:15:06.758601Z",
+  "checked_at": "2026-12-15T05:15:06.758601Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "a2df3f8dacfa53c1",
+      "title": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
+      "summary": "Ohio State is working toward a three-year deal with LSU assistant coach Blake Baker to become the Buckeyes' next defensive coordinator.",
+      "url": "https://www.espn.com/college-football/story/_/id/50786137/sourcesohio-state-working-deal-lsu-dc-baker",
+      "source": "ESPN",
+      "published_at": "2026-12-15T04:40:21Z",
+      "sport": "football",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "35e39a103efa9898",
+      "title": "Cameron Aggies vs. Wichita State Shockers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50785256/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-15T02:25:20Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "53e2ca1c067665cd",
+      "title": "Kalen DeBoer: 'Never been a question' about commitment to Alabama",
+      "summary": "Kalen DeBoer, in his first time taking questions since he rebuffed interest from Michigan, told ESPN that his focus hasn't strayed from Alabama.",
+      "url": "https://www.espn.com/college-football/story/_/id/50784594/kalen-deboer-never-question-commitment-alabama",
+      "source": "ESPN",
+      "published_at": "2026-12-15T01:34:23Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "fbccfa44e1d39293",
+      "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 6",
+      "summary": "LSU's win over Houston leads to a top-5 shakeup in the latest AP poll -- including a new No. 1 team.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50773580/ap-mens-top-25-poll-reaction-week-6",
+      "source": "ESPN",
+      "published_at": "2026-12-15T01:03:00Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "f7de162c11c4f599",
+      "title": "Longhorns' Arch Manning on CFP mindset: 'Everyone is 0-0'",
+      "summary": "Asked about his message to his Texas teammates ahead of the College Football Playoff, Manning says the Longhorns have a fresh start and are taking it one game at a time.",
+      "url": "https://www.espn.com/video/clip/_/id/50783546/everyone-0-0",
+      "source": "ESPN",
+      "published_at": "2026-12-14T22:53:27Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2a26edd8e04602d3",
+      "title": "Josh Heupel details Tennessee's advantage with CFP experience",
+      "summary": "Heupel explains how prior College Football Playoff experience can benefit the Volunteers and why preparation will be key to getting another win in Neyland Stadium.",
+      "url": "https://www.espn.com/video/clip/_/id/50783367/josh-heupel-details-tennessee-advantage-cfp-experience",
+      "source": "ESPN",
+      "published_at": "2026-12-14T22:03:22Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e2e4e2f4271298fb",
+      "title": "Longhorns' Steve Sarkisian emphasizes importance of player development",
+      "summary": "With Texas set to face Boise State in the first round of the College Football Playoff, Sarkisian explains the importance of player development and why both programs excel in that area.",
+      "url": "https://www.espn.com/video/clip/_/id/50782970/longhorns-steve-sarkisian-emphasizes-importance-player-development",
+      "source": "ESPN",
+      "published_at": "2026-12-14T21:05:46Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "72ddc1ed15d80b65",
+      "title": "Texas QB Arch Manning is rested, focused on CFP, not 'future plans'",
+      "summary": "Texas QB Arch Manning, who has yet to declare his status for next season, is focused on Saturday's CFP matchup vs. Boise State, not his \"future plans.\"",
+      "url": "https://www.espn.com/college-football/story/_/id/50782769/texas-qb-manning-rested-focused-cfp-not-future-plans",
+      "source": "ESPN",
+      "published_at": "2026-12-14T21:03:30Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "126e92ccdecdb269",
+      "title": "Hot Half-Dozen: 6 undefeated teams remain in men's basketball",
+      "summary": "The college basketball regular season is a third over and defeat has yet to find the Spotless Six: High Point, Indiana, LSU, Oregon State, Texas and Vanderbilt.",
+      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-14/hot-half-dozen-6-undefeated-teams-remain-mens-basketball",
+      "source": "NCAA",
+      "published_at": "2026-12-14T20:45:16Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU",
+        "Texas",
+        "Vanderbilt"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "258ad62da914dd47",
+      "title": "Ryan Coleman-Williams' best TDs at Alabama",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50782791/ryan-coleman-williams-best-tds-alabama",
+      "source": "ESPN",
+      "published_at": "2026-12-14T20:41:27Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "af8ad5cbbcb5b70b",
+      "title": "Alabama star WR Ryan Coleman-Williams to forgo eligibility, enter 2027 NFL draft",
+      "summary": "Alabama star wide receiver Ryan Coleman-Williams announced Monday that he would forgo his remaining eligibility and enter the 2027 NFL draft.",
+      "url": "https://www.espn.com/college-football/story/_/id/50782146/alabama-ryan-coleman-williams-declares-2027-nfl-draft",
+      "source": "ESPN",
+      "published_at": "2026-12-14T20:32:39Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2ff59cf9a93a37df",
+      "title": "Sources: QB Sellers to return to South Carolina for fifth year",
+      "summary": "South Carolina quarterback LaNorris Sellers has agreed to a new deal to return to the school for his final season of eligibility, sources said.",
+      "url": "https://www.espn.com/college-football/story/_/id/50782136/sources-qb-sellers-return-south-carolina-fifth-year",
+      "source": "ESPN",
+      "published_at": "2026-12-14T19:35:43Z",
+      "sport": "football",
+      "teams": [
+        "South Carolina"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2b4b80ebcd63cbf8",
+      "title": "Despite a four-game win streak, the pressure is still on Mark Pope and Kentucky",
+      "summary": "The firestorm around Mark Pope might have calmed, for now, but the pressure is still on as conference play looms.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50777136/mark-pope-kentucky-pressure",
+      "source": "ESPN",
+      "published_at": "2026-12-14T13:14:09Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
     {
       "id": "ec5e0d4e6ff84556",
       "title": "No. 14 LSU stuns No. 1 Houston, hands Cougars first loss of season",
@@ -16,124 +187,6 @@
       "sport": "basketball",
       "teams": [
         "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "5c3526a0de4e3354",
-      "title": "LSU topples No. 1 Houston as Wade touts Tigers' title aspirations",
-      "summary": "No. 14 LSU beat top-ranked Houston 76-63 for the program's first win vs. a No. 1-ranked team since the 2006 men's NCAA tournament.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50774852/lsu-topples-no-1-houston-wade-touts-title-aspirations",
-      "source": "ESPN",
-      "published_at": "2026-12-14T02:05:49Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1532d6cd4ff822a6",
-      "title": "Davion Thompson on being an offensive connector vs. UT Arlington",
-      "summary": "Thompson expresses pride in his 20-point performance as he describes what it means to be an offensive leader for the Razorbacks and help contribute to the win over the Mavericks.",
-      "url": "https://www.espn.com/video/clip/_/id/50775318/davion-thompson-being-offensive-connector-vs-ut-arlington",
-      "source": "ESPN",
-      "published_at": "2026-12-14T00:16:21Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d11108fc26bae8b8",
-      "title": "UT Arlington Mavericks vs. Arkansas Razorbacks: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50775205/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-14T00:08:12Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6d07fce00b802a62",
-      "title": "LSU upsets top-ranked Houston to stay undefeated",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50774297/lsu-upsets-top-ranked-houston-stay-undefeated",
-      "source": "ESPN",
-      "published_at": "2026-12-13T23:58:11Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9394564c6825789b",
-      "title": "Lipscomb Bisons vs. Eastern Kentucky Colonels: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50774967/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-13T23:47:32Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1ed75e8ea7c6bf1d",
-      "title": "Brice Dessert on No. 14 LSU's potential after win vs. No. 1 Houston",
-      "summary": "Dessert recaps his game-high 18 points as he expresses excitement in the Tigers' upset over the Cougars and describes how far they can really go this season.",
-      "url": "https://www.espn.com/video/clip/_/id/50774629/brice-dessert-no-14-lsu-potential-win-vs-no-1-houston",
-      "source": "ESPN",
-      "published_at": "2026-12-13T23:27:30Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3a945a04258347b1",
-      "title": "Alabama State Hornets vs. Auburn Tigers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50774493/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-13T23:17:07Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4c528591ee0c8002",
-      "title": "Missouri Baptist Spartans vs. SIU Edwardsville Cougars: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50774209/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-13T22:55:43Z",
-      "sport": "basketball",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c2e40106c07024ef",
-      "title": "Abilene Christian Wildcats vs. Utah Utes: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50774032/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-13T22:41:33Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
       ],
       "breaking": false
     },
@@ -151,33 +204,6 @@
       "breaking": false
     },
     {
-      "id": "49a606744e29f7f7",
-      "title": "Alabama hires LSU's Charlie Weis Jr. for offensive coordinator vacancy",
-      "summary": "Alabama has hired LSU offensive coordinator Charlie Weis Jr. for the same role with the Crimson Tide. He has served as Lane Kiffin's OC for three programs.",
-      "url": "https://www.espn.com/college-football/story/_/id/50755445/sources-alabama-targets-lsu-charlie-weis-jr-oc-job",
-      "source": "ESPN",
-      "published_at": "2026-12-12T21:02:00Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f8d5c8bdb49277c3",
-      "title": "Former Florida RB Chris Rainey arrested on battery charges",
-      "summary": "Former NFL running back and Florida standout Chris Rainey was arrested earlier this week on two counts of battery amid concerns about possible CTE symptoms.",
-      "url": "https://www.espn.com/college-football/story/_/id/50762663/former-florida-rb-chris-rainey-arrested-battery-charges",
-      "source": "ESPN",
-      "published_at": "2026-12-12T20:45:06Z",
-      "sport": "football",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
       "id": "0a66f826fc6966a1",
       "title": "Purdue's blow out win over Tennessee continues matchup — and season — of unpredictability",
       "summary": "Struggling Purdue blows out defensive stalwart Tennessee in another installment of a rivalry — and season — that continues to surprise.",
@@ -187,45 +213,6 @@
       "sport": "basketball",
       "teams": [
         "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2eebb38ac3eef7df",
-      "title": "Alabama re-signs Keelon Russell, Lotzeir Brooks for '27 season",
-      "summary": "Alabama QB Keelon Russell, who threw for 2,696 yards and 22 TDs in his first season as a starter, has re-signed for 2027 along with leading WR Lotzeir Brooks.",
-      "url": "https://www.espn.com/college-football/story/_/id/50754701/alabama-re-signs-starting-qb-keelon-russell-27-season",
-      "source": "ESPN",
-      "published_at": "2026-12-11T22:11:18Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f338e4216d2b78db",
-      "title": "Tennessee superfan to make heartfelt donation to children's hospital for Iowa game",
-      "summary": "Funding of $21,000 will be spent in the donation, while the surplus up to $21,000 will go toward gifts for patients at the Dolly Parton Children's Hospital in Knoxville.",
-      "url": "https://www.espn.com/college-football/story/_/id/50753590/tennessee-superfan-donation-iowa-childrens-hospital-james-dean",
-      "source": "ESPN",
-      "published_at": "2026-12-11T20:07:28Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "badde65bd720928b",
-      "title": "Skip makes bold proclamation about Arch, Texas in CFP",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50752888/skip-makes-bold-proclamation-arch-texas-cfp",
-      "source": "ESPN",
-      "published_at": "2026-12-11T17:35:12Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     },
@@ -253,17 +240,6 @@
       "teams": [
         "Georgia"
       ],
-      "breaking": false
-    },
-    {
-      "id": "a5e02e4ece09a2b0",
-      "title": "2026 SEC Championship Game: Date, time, TV channel, history",
-      "summary": "Here's the quick guide to the 2026 SEC Football Championship Game.",
-      "url": "https://www.ncaa.com/news/football/article/2026-12-05/2026-sec-championship-game-date-time-tv-channel-history",
-      "source": "NCAA",
-      "published_at": "2026-12-06T04:28:05Z",
-      "sport": "football",
-      "teams": [],
       "breaking": false
     }
   ],
