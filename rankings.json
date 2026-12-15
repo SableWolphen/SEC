@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T05:41:19Z",
+  "checked_at": "2026-12-15T01:49:59Z",
   "source": "ESPN",
   "sports": {
     "baseball": {
@@ -23,34 +23,38 @@
     "basketball": {
       "poll": "AP Top 25",
       "poll_size": 25,
-      "published_at": "2026-12-07",
+      "published_at": "2026-12-14",
       "season": 2027,
       "source": "ESPN",
       "source_url": "https://www.espn.com/mens-college-basketball/rankings",
       "teams": {
         "FLA": {
-          "previous": 3,
-          "rank": 9
+          "previous": 9,
+          "rank": 7
         },
         "LSU": {
-          "previous": 17,
-          "rank": 14
+          "previous": 14,
+          "rank": 5
         },
         "MISS": {
-          "previous": 23,
-          "rank": 21
+          "previous": 21,
+          "rank": 20
+        },
+        "TAMU": {
+          "previous": null,
+          "rank": 23
         },
         "TENN": {
-          "previous": 11,
-          "rank": 17
+          "previous": 17,
+          "rank": 25
         },
         "TEX": {
-          "previous": 5,
-          "rank": 3
+          "previous": 3,
+          "rank": 2
         },
         "VAN": {
-          "previous": 12,
-          "rank": 10
+          "previous": 10,
+          "rank": 8
         }
       }
     },
