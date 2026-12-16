@@ -1,11 +1,112 @@
 {
-  "updated_at": "2026-12-16T12:28:57.527528Z",
-  "checked_at": "2026-12-16T12:28:57.527528Z",
+  "updated_at": "2026-12-16T21:46:57.659586Z",
+  "checked_at": "2026-12-16T21:46:57.659586Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "2cad1b5e4c425ecf",
+      "title": "Oklahoma CB Courtland Guillory suspected of DUI in single-car crash",
+      "summary": "Oklahoma CB Courtland Guillory was involved in a single-car crash Wednesday, and police are seeking DUI charges against him, according a report obtained by ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50801218/oklahoma-cb-guillory-suspected-dui-single-car-crash",
+      "source": "ESPN",
+      "published_at": "2026-12-16T20:06:32Z",
+      "sport": "football",
+      "teams": [
+        "Oklahoma"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "37c116955a7ceed2",
+      "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
+      "summary": "The SEC released its complete 2027 football schedule Wednesday, signaling the official end of what commissioner Greg Sankey called \"cupcake weekend\" in late November.",
+      "url": "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
+      "source": "ESPN",
+      "published_at": "2026-12-16T20:00:46Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "6f4481e359ca60c3",
+      "title": "2027 SEC football schedules: Team-by-team listings",
+      "summary": "Find out when every SEC game will be during the 2027 season.",
+      "url": "https://www.espn.com/college-football/story/_/id/50791017/2027-sec-football-schedules-team-team-listings",
+      "source": "ESPN",
+      "published_at": "2026-12-16T19:13:22Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "8409a95b0fd062ad",
+      "title": "Reinhardt Eagles vs. Jacksonville State Gamecocks: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50800951/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-16T18:53:38Z",
+      "sport": "basketball",
+      "teams": [
+        "South Carolina"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "78a4f5a6c126d6f1",
+      "title": "Missouri assistant Jason Crowe Sr. to miss game after chat spat",
+      "summary": "Missouri assistant Jason Crowe Sr., father of star guard Jason Crowe Jr., will not coach against Indiana after reportedly cursing in a social media group chat.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50799947/missouri-assistant-jason-crowe-miss-game-chat-spat",
+      "source": "ESPN",
+      "published_at": "2026-12-16T16:54:57Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "153c3447c2ce193c",
+      "title": "How can Iowa beat Tennessee?",
+      "summary": "Adam Rittenberg looks at just how big of a test Tennessee is for Iowa in the CFP.",
+      "url": "https://www.espn.com/video/clip/_/id/50793411/how-iowa-beat-tennessee",
+      "source": "ESPN",
+      "published_at": "2026-12-16T15:43:53Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "29cd0ac89b213f75",
+      "title": "Are these seven early-season men's basketball trends real or not?",
+      "summary": "From LSU's rise to the continuation of eligibility uncertainty, experts discuss these trends' staying power.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50790986/real-not-nonconference-trends",
+      "source": "ESPN",
+      "published_at": "2026-12-16T14:33:23Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6242ac238ea401a7",
+      "title": "Sources: Ex-Giants HC Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
+      "summary": "Former Giants head coach Joe Judge is leaving his position at Ole Miss to rejoin Lane Kiffin as LSU's offensive coordinator next season, sources told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu",
+      "source": "ESPN",
+      "published_at": "2026-12-16T13:49:45Z",
+      "sport": "football",
+      "teams": [
+        "LSU",
+        "Ole Miss"
+      ],
+      "breaking": false
+    },
     {
       "id": "b3deeefc5f08ade8",
       "title": "Piped in noise? Paranoia? Either way, Tennessee's stadium is ear-splitting loud",
@@ -112,59 +213,6 @@
       "breaking": false
     },
     {
-      "id": "d9e80226f3010cea",
-      "title": "Josh Hubbard on what it means to be MS State's all-time leading scorer",
-      "summary": "Hubbard shows love to his parents, teammates and coaches after passing Jeff Malone to become the Bulldogs all-time leading scorer following the Bulldogs' win.",
-      "url": "https://www.espn.com/video/clip/_/id/50794952/josh-hubbard-means-ms-state-all-leading-scorer",
-      "source": "ESPN",
-      "published_at": "2026-12-16T03:13:25Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ac244c8038b75cc0",
-      "title": "Drake Bulldogs vs. Evansville Purple Aces: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50794937/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-16T03:11:00Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "dd3a3bba66439f05",
-      "title": "Florida A&M Rattlers vs. Saint Louis Billikens: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50794928/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-16T03:09:05Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a5c7e59e4190cc28",
-      "title": "East Texas A&M Lions vs. Central Arkansas Bears: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50794812/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-16T03:00:03Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas",
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
       "id": "3acf57356168ad53",
       "title": "ESPN's Max Olson dives into QBs to watch this transfer portal season",
       "summary": "Olson analyzes some of the QB recruiting battles for SEC teams with the opening of the transfer portal, listing Minnesota transfer Drake Lindsey as one of the biggest names.",
@@ -173,32 +221,6 @@
       "published_at": "2026-12-16T00:09:13Z",
       "sport": "football",
       "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "153c3447c2ce193c",
-      "title": "How can Iowa beat Tennessee?",
-      "summary": "Adam Rittenberg looks at just how big of a test Tennessee is for Iowa in the CFP.",
-      "url": "https://www.espn.com/video/clip/_/id/50793411/how-iowa-beat-tennessee",
-      "source": "ESPN",
-      "published_at": "2026-12-16T00:06:38Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "df9d2fe9238e47b7",
-      "title": "Inside Boise State's trick plays and proposal 20 years later",
-      "summary": "Two decades after stunning Oklahoma and captivating the country, we asked the Broncos how they did it.",
-      "url": "https://www.espn.com/college-football/story/_/id/50000136/college-football-boise-state-trick-plays-proposal",
-      "source": "ESPN",
-      "published_at": "2026-12-15T22:28:26Z",
-      "sport": "football",
-      "teams": [
-        "Oklahoma"
-      ],
       "breaking": false
     },
     {
@@ -240,97 +262,6 @@
       "teams": [
         "Alabama",
         "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2a05ee02a875dcac",
-      "title": "Stephen A. calls out Kalen DeBoer after saying he's committed to Alabama",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50789773/stephen-calls-kalen-deboer-saying-committed-alabama",
-      "source": "ESPN",
-      "published_at": "2026-12-15T16:25:12Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6e9d5425d2b5e043",
-      "title": "Children's hospitals make bet over Iowa-Tennessee College Football Playoff game",
-      "summary": "Leaders at area children's hospitals made a bet on the Iowa-Tennessee CFP first-round game on Saturday, involving \"Rocky Top\" and the \"Wave.\"",
-      "url": "https://www.espn.com/college-football/story/_/id/50789152/iowa-tennessee-children-hospitals-make-bet-cfp-game",
-      "source": "ESPN",
-      "published_at": "2026-12-15T15:08:34Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a2df3f8dacfa53c1",
-      "title": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
-      "summary": "Ohio State is working toward a three-year deal with LSU assistant coach Blake Baker to become the Buckeyes' next defensive coordinator.",
-      "url": "https://www.espn.com/college-football/story/_/id/50786137/sourcesohio-state-working-deal-lsu-dc-baker",
-      "source": "ESPN",
-      "published_at": "2026-12-15T13:13:05Z",
-      "sport": "football",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "53e2ca1c067665cd",
-      "title": "Kalen DeBoer: 'Never been a question' about commitment to Alabama",
-      "summary": "Kalen DeBoer, in his first time taking questions since he rebuffed interest from Michigan, told ESPN that his focus hasn't strayed from Alabama.",
-      "url": "https://www.espn.com/college-football/story/_/id/50784594/kalen-deboer-never-question-commitment-alabama",
-      "source": "ESPN",
-      "published_at": "2026-12-15T01:34:23Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f7de162c11c4f599",
-      "title": "Longhorns' Arch Manning on CFP mindset: 'Everyone is 0-0'",
-      "summary": "Asked about his message to his Texas teammates ahead of the College Football Playoff, Manning says the Longhorns have a fresh start and are taking it one game at a time.",
-      "url": "https://www.espn.com/video/clip/_/id/50783546/everyone-0-0",
-      "source": "ESPN",
-      "published_at": "2026-12-14T22:53:27Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2a26edd8e04602d3",
-      "title": "Josh Heupel details Tennessee's advantage with CFP experience",
-      "summary": "Heupel explains how prior College Football Playoff experience can benefit the Volunteers and why preparation will be key to getting another win in Neyland Stadium.",
-      "url": "https://www.espn.com/video/clip/_/id/50783367/josh-heupel-details-tennessee-advantage-cfp-experience",
-      "source": "ESPN",
-      "published_at": "2026-12-14T22:03:22Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e2e4e2f4271298fb",
-      "title": "Longhorns' Steve Sarkisian emphasizes importance of player development",
-      "summary": "With Texas set to face Boise State in the first round of the College Football Playoff, Sarkisian explains the importance of player development and why both programs excel in that area.",
-      "url": "https://www.espn.com/video/clip/_/id/50782970/longhorns-steve-sarkisian-emphasizes-importance-player-development",
-      "source": "ESPN",
-      "published_at": "2026-12-14T21:05:46Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     },
