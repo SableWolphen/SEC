@@ -1,34 +1,178 @@
 {
-  "updated_at": "2026-12-15T05:15:06.758601Z",
-  "checked_at": "2026-12-15T05:15:06.758601Z",
+  "updated_at": "2026-12-16T01:16:33.131853Z",
+  "checked_at": "2026-12-16T01:16:33.131853Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "a2df3f8dacfa53c1",
-      "title": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
-      "summary": "Ohio State is working toward a three-year deal with LSU assistant coach Blake Baker to become the Buckeyes' next defensive coordinator.",
-      "url": "https://www.espn.com/college-football/story/_/id/50786137/sourcesohio-state-working-deal-lsu-dc-baker",
+      "id": "f85839fcec15a08c",
+      "title": "Court ruling puts status of Texas Tech QB Castellanos in question",
+      "summary": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 college…",
+      "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
       "source": "ESPN",
-      "published_at": "2026-12-15T04:40:21Z",
+      "published_at": "2026-12-16T01:15:00Z",
       "sport": "football",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3acf57356168ad53",
+      "title": "ESPN's Max Olson dives into QBs to watch this transfer portal season",
+      "summary": "Olson analyzes some of the QB recruiting battles for SEC teams with the opening of the transfer portal, listing Minnesota transfer Drake Lindsey as one of the biggest names.",
+      "url": "https://www.espn.com/video/clip/_/id/50793459/espn-max-olson-dives-qbs-watch-transfer-portal-season",
+      "source": "ESPN",
+      "published_at": "2026-12-16T00:09:13Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": true
+    },
+    {
+      "id": "153c3447c2ce193c",
+      "title": "How can Iowa beat Tennessee?",
+      "summary": "Adam Rittenberg looks at just how big of a test Tennessee is for Iowa in the CFP.",
+      "url": "https://www.espn.com/video/clip/_/id/50793411/how-iowa-beat-tennessee",
+      "source": "ESPN",
+      "published_at": "2026-12-16T00:06:38Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "23df07d16c32b6de",
+      "title": "Louisville's Seth Trimble among players declared ineligible by appeals court",
+      "summary": "Louisville star guard Seth Trimble heads a list of 17 men's college basketball players who are no longer eligible following an appeals court ruling in Kentucky.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50791999/louisville-seth-trimble-players-declared-ineligible",
+      "source": "ESPN",
+      "published_at": "2026-12-15T23:09:08Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "df9d2fe9238e47b7",
+      "title": "Inside Boise State's trick plays and proposal 20 years later",
+      "summary": "Two decades after stunning Oklahoma and captivating the country, we asked the Broncos how they did it.",
+      "url": "https://www.espn.com/college-football/story/_/id/50000136/college-football-boise-state-trick-plays-proposal",
+      "source": "ESPN",
+      "published_at": "2026-12-15T22:28:26Z",
+      "sport": "football",
+      "teams": [
+        "Oklahoma"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "cd19e1171c6c7a94",
+      "title": "Betting lines for the first round of the CFP: Hoosiers, Vols slim favorites",
+      "summary": "Odds and FPI predictions for the first round of the CFP.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50731846/2026-cfp-first-round-betting-lines-odds",
+      "source": "ESPN",
+      "published_at": "2026-12-15T21:39:17Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5db6483cc50e7428",
+      "title": "Vanderbilt, Auburn to meet Sept. 4 in first college game at Titans' new stadium",
+      "summary": "Vanderbilt and Auburn will square off next season on Sept. 4 in the first college football game to take place at the new home of the Tennessee Titans.",
+      "url": "https://www.espn.com/college-football/story/_/id/50791917/vanderbilt-auburn-meet-sept-4-titans-new-stadium",
+      "source": "ESPN",
+      "published_at": "2026-12-15T21:08:22Z",
+      "sport": "football",
+      "teams": [
+        "Auburn",
+        "Tennessee",
+        "Vanderbilt"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ea0e6975f4061fbb",
+      "title": "Ole Miss hires former California coach Tosh Lupoi as defensive coordinator",
+      "summary": "Ole Miss coach Pete Golding has hired former California head coach Tosh Lupoi as his defensive coordinator. The two worked together as assistants at Alabama.",
+      "url": "https://www.espn.com/college-football/story/_/id/50791432/ole-miss-hires-former-cal-head-coach-tosh-lupoi-dc",
+      "source": "ESPN",
+      "published_at": "2026-12-15T20:31:00Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Ole Miss"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "385aed928021d35a",
+      "title": "LSU vacates win from game played by RJ Luis, after SEC agreement",
+      "summary": "LSU is now 10-0 after dropping from its record the one game RJ Luis played for the Tigers, a 79-67 win over Louisiana-Monroe.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50791215/lsu-removes-win-which-rj-luis-played-dropping-10-0",
+      "source": "ESPN",
+      "published_at": "2026-12-15T20:20:13Z",
+      "sport": "basketball",
       "teams": [
         "LSU"
       ],
       "breaking": false
     },
     {
-      "id": "35e39a103efa9898",
-      "title": "Cameron Aggies vs. Wichita State Shockers: Game Highlights",
+      "id": "177e8c871e52d1cd",
+      "title": "Bryan (TN) Lions vs. Samford Bulldogs: Game Highlights",
       "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50785256/game-highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50790846/game-highlights",
       "source": "ESPN",
-      "published_at": "2026-12-15T02:25:20Z",
+      "published_at": "2026-12-15T18:39:47Z",
       "sport": "basketball",
       "teams": [
-        "Texas A&M"
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2a05ee02a875dcac",
+      "title": "Stephen A. calls out Kalen DeBoer after saying he's committed to Alabama",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50789773/stephen-calls-kalen-deboer-saying-committed-alabama",
+      "source": "ESPN",
+      "published_at": "2026-12-15T16:25:12Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6e9d5425d2b5e043",
+      "title": "Children's hospitals make bet over Iowa-Tennessee College Football Playoff game",
+      "summary": "Leaders at area children's hospitals made a bet on the Iowa-Tennessee CFP first-round game on Saturday, involving \"Rocky Top\" and the \"Wave.\"",
+      "url": "https://www.espn.com/college-football/story/_/id/50789152/iowa-tennessee-children-hospitals-make-bet-cfp-game",
+      "source": "ESPN",
+      "published_at": "2026-12-15T15:08:34Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a2df3f8dacfa53c1",
+      "title": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
+      "summary": "Ohio State is working toward a three-year deal with LSU assistant coach Blake Baker to become the Buckeyes' next defensive coordinator.",
+      "url": "https://www.espn.com/college-football/story/_/id/50786137/sourcesohio-state-working-deal-lsu-dc-baker",
+      "source": "ESPN",
+      "published_at": "2026-12-15T13:13:05Z",
+      "sport": "football",
+      "teams": [
+        "LSU"
       ],
       "breaking": false
     },
@@ -43,20 +187,7 @@
       "teams": [
         "Alabama"
       ],
-      "breaking": true
-    },
-    {
-      "id": "fbccfa44e1d39293",
-      "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 6",
-      "summary": "LSU's win over Houston leads to a top-5 shakeup in the latest AP poll -- including a new No. 1 team.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50773580/ap-mens-top-25-poll-reaction-week-6",
-      "source": "ESPN",
-      "published_at": "2026-12-15T01:03:00Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "f7de162c11c4f599",
@@ -165,19 +296,6 @@
       "breaking": false
     },
     {
-      "id": "2b4b80ebcd63cbf8",
-      "title": "Despite a four-game win streak, the pressure is still on Mark Pope and Kentucky",
-      "summary": "The firestorm around Mark Pope might have calmed, for now, but the pressure is still on as conference play looms.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50777136/mark-pope-kentucky-pressure",
-      "source": "ESPN",
-      "published_at": "2026-12-14T13:14:09Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
       "id": "ec5e0d4e6ff84556",
       "title": "No. 14 LSU stuns No. 1 Houston, hands Cougars first loss of season",
       "summary": "No. 14 LSU delivered an early-season upset, taking down No. 1 Houston 76-63 to remain undefeated.",
@@ -185,19 +303,6 @@
       "source": "NCAA",
       "published_at": "2026-12-14T03:54:31Z",
       "sport": "basketball",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "03c78e817b20c175",
-      "title": "Western Michigan hires ex-Notre Dame, LSU coach Brian Kelly",
-      "summary": "Western Michigan has hired former Notre Dame and LSU coach Brian Kelly, bringing him back to a region where he spent most of his career.",
-      "url": "https://www.espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan",
-      "source": "ESPN",
-      "published_at": "2026-12-13T15:50:24Z",
-      "sport": "football",
       "teams": [
         "LSU"
       ],
@@ -213,32 +318,6 @@
       "sport": "basketball",
       "teams": [
         "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ece73a4e82743e7c",
-      "title": "College Football Playoff bracket, schedule, rankings, seeds",
-      "summary": "Here's the official College Football Playoff, as announced on Sunday, Dec. 6 during the selection show. The 12-team bracket includes Georgia as No. 1.",
-      "url": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds",
-      "source": "NCAA",
-      "published_at": "2026-12-06T19:20:00Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6156cfa20dda0c8f",
-      "title": "Georgia, Utah, Notre Dame and Wake Forest lead final College Football Playoff rankings of 2026",
-      "summary": "Here's everything you need to know from the final College Football Playoff rankings revealed on December 6, 2026.",
-      "url": "https://www.ncaa.com/news/football/article/2026-12-06/georgia-utah-notre-dame-and-wake-forest-lead-final-college-football-playoff-rankings",
-      "source": "NCAA",
-      "published_at": "2026-12-06T18:26:22Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
       ],
       "breaking": false
     }
