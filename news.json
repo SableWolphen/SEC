@@ -1,11 +1,51 @@
 {
-  "updated_at": "2026-12-17T16:38:42.723925Z",
-  "checked_at": "2026-12-17T16:38:42.723925Z",
+  "updated_at": "2026-12-17T21:16:38.250234Z",
+  "checked_at": "2026-12-17T21:16:38.250234Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "f16214dcb04c0c2b",
+      "title": "Texas Tech QB Thomas Castellanos files lawsuit vs. NCAA, seeks CFP eligibility",
+      "summary": "Texas Tech QB Thomas Castellanos has filed a lawsuit in Texas against the NCAA in an effort to regain his eligibility in time for Saturday's CFP game vs. Miami.",
+      "url": "https://www.espn.com/college-football/story/_/id/50811492/texas-tech-qb-thomas-castellanos-files-civil-suit-vs-ncaa",
+      "source": "ESPN",
+      "published_at": "2026-12-17T20:42:43Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "8501e9e838a4a647",
+      "title": "Eastern Kentucky's GM Caleb Cox's wife Sharonda has historic perfect game in 'Survivor'",
+      "summary": "Sharonda and Caleb Cox both attended Kentucky Christian together before Caleb took a job at EKU and Tennessee.",
+      "url": "https://www.espn.com/nfl/story/_/id/50810643/sharonda-caleb-cox-survivor-51-eastern-kentucky",
+      "source": "ESPN",
+      "published_at": "2026-12-17T19:12:08Z",
+      "sport": "football",
+      "teams": [
+        "Kentucky",
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "050ebeba071acbf1",
+      "title": "Hugh Freeze passes on possible return at UL Monroe, sources say",
+      "summary": "Former Auburn coach Hugh Freeze has informed UL Monroe officials that he will not be taking the Warhawks' head coaching job, sources told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50810375/sources-hugh-freeze-passes-possible-return-ul-monroe",
+      "source": "ESPN",
+      "published_at": "2026-12-17T17:38:13Z",
+      "sport": "football",
+      "teams": [
+        "Auburn"
+      ],
+      "breaking": false
+    },
     {
       "id": "8b40d79251b522c3",
       "title": "Men's Power Rankings: Undefeated High Point joins the top 25",
@@ -29,20 +69,6 @@
       "sport": "football",
       "teams": [
         "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6242ac238ea401a7",
-      "title": "Sources: Ex-Giants coach Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's OC",
-      "summary": "Former Giants head coach Joe Judge is leaving his position at Ole Miss to rejoin Lane Kiffin as LSU's offensive coordinator next season, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu",
-      "source": "ESPN",
-      "published_at": "2026-12-17T11:16:48Z",
-      "sport": "football",
-      "teams": [
-        "LSU",
-        "Ole Miss"
       ],
       "breaking": false
     },
@@ -217,32 +243,6 @@
       "published_at": "2026-12-16T19:13:22Z",
       "sport": "football",
       "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "b3deeefc5f08ade8",
-      "title": "Piped in noise? Paranoia? Either way, Tennessee's stadium is ear-splitting loud",
-      "summary": "Neyland Stadium hosts a playoff game Saturday, and the noise -- real or contrived -- is definitely a factor.",
-      "url": "https://www.espn.com/college-football/story/_/id/50784924/tennessee-volunteers-neyland-stadium-noise",
-      "source": "ESPN",
-      "published_at": "2026-12-16T12:21:33Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d2ba3123282e17ab",
-      "title": "Nobody has dealt with tough opponents more than Arch Manning and Texas",
-      "summary": "The Longhorns and their quarterback have had to grind out wins all season. Has their tough path to the CFP prepared them well?",
-      "url": "https://www.espn.com/college-football/story/_/id/50790797/arch-manning-texas-longhorns-cfp-tough-opponents",
-      "source": "ESPN",
-      "published_at": "2026-12-16T12:20:27Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
       "breaking": false
     },
     {
