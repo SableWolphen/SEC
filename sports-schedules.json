@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:06:54.877532Z",
+  "updated_at": "2026-12-17T01:35:13.276377Z",
   "sports": {
     "basketball": {
       "season": 2027,
@@ -3465,10 +3465,10 @@
           "home_code": "61",
           "away_name": "West Georgia Wolves",
           "home_name": "Georgia Bulldogs",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 71,
+          "home_score": 90,
+          "winner_code": "61",
+          "game_status": "final",
           "source": "ESPN",
           "provisional": false
         },
@@ -3485,7 +3485,7 @@
           "away_score": null,
           "home_score": null,
           "winner_code": null,
-          "game_status": "scheduled",
+          "game_status": "live",
           "source": "ESPN",
           "provisional": false
         },
@@ -3502,7 +3502,7 @@
           "away_score": null,
           "home_score": null,
           "winner_code": null,
-          "game_status": "scheduled",
+          "game_status": "live",
           "source": "ESPN",
           "provisional": false
         },
@@ -8257,21 +8257,21 @@
       },
       "sec_team_game_counts": {
         "57": 47,
-        "2633": 50,
-        "99": 43,
-        "238": 44,
         "201": 42,
-        "333": 43,
-        "8": 45,
-        "142": 45,
+        "245": 42,
+        "99": 43,
+        "2579": 44,
         "344": 43,
-        "145": 43,
-        "61": 45,
+        "8": 45,
+        "238": 44,
         "2": 52,
         "96": 44,
-        "251": 46,
-        "2579": 44,
-        "245": 42
+        "2633": 50,
+        "142": 45,
+        "61": 45,
+        "333": 43,
+        "145": 43,
+        "251": 46
       },
       "warning": null
     },
@@ -10914,21 +10914,21 @@
       },
       "sec_team_game_counts": {
         "57": 6,
-        "2633": 0,
-        "99": 28,
-        "238": 0,
         "201": 56,
-        "333": 0,
-        "8": 0,
-        "142": 5,
+        "245": 0,
+        "99": 28,
+        "2579": 0,
         "344": 0,
-        "145": 1,
-        "61": 3,
+        "8": 0,
+        "238": 0,
         "2": 0,
         "96": 55,
-        "251": 0,
-        "2579": 0,
-        "245": 0
+        "2633": 0,
+        "142": 5,
+        "61": 3,
+        "333": 0,
+        "145": 1,
+        "251": 0
       },
       "warning": null
     }
