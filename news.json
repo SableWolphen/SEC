@@ -1,11 +1,179 @@
 {
-  "updated_at": "2026-12-16T21:46:57.659586Z",
-  "checked_at": "2026-12-16T21:46:57.659586Z",
+  "updated_at": "2026-12-17T02:29:24.948446Z",
+  "checked_at": "2026-12-17T02:29:24.948446Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "7bd084b558667e4a",
+      "title": "Alabama State Hornets vs. West Florida Argonauts: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50804877/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-17T02:17:29Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "7ba278b98bb5b00b",
+      "title": "UNC Asheville Bulldogs vs. Queens NC Royals: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50804814/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-17T02:09:25Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "703e22b10f88083a",
+      "title": "South Carolina Upstate Spartans vs. Butler Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50804798/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-17T02:07:11Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia",
+        "South Carolina"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "79ce4caa76cb86b6",
+      "title": "Georgia St Panthers vs. James Madison Dukes: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50804750/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-17T01:59:27Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b5f5f16433220d3d",
+      "title": "West Georgia Wolves vs. Georgia Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50804223/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-17T01:15:21Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "47f05c3cab22999a",
+      "title": "The projected hottest games of the 2027 SEC football season",
+      "summary": "The Paul Finebaum Show takes us through some SEC games you don't want to miss next season, starting with an early Labor Day battle between the Wolverines and the Longhorns.",
+      "url": "https://www.espn.com/video/clip/_/id/50803262/the-projected-hottest-games-2027-sec-football-season",
+      "source": "ESPN",
+      "published_at": "2026-12-16T23:27:36Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a592988434e4c1a3",
+      "title": "How does the CFP expansion affect team decisions late in the season?",
+      "summary": "Paul Finebaum explores the impact of the College Football Playoff expansion to 24 teams by asking SEC Network's Gene Chizik about how teams might approach games down the stretch.",
+      "url": "https://www.espn.com/video/clip/_/id/50803071/how-does-cfp-expansion-affect-team-decisions-late-season",
+      "source": "ESPN",
+      "published_at": "2026-12-16T23:05:42Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "e4a44439bf9a4d28",
+      "title": "Gene Chizik lauds Texas for boasting a tough slate with early tests",
+      "summary": "With a Week 2 matchup against Michigan plus a visit to Alabama before welcoming Georgia shortly after, Chizik credits the Longhorns for scheduling the heavy hitters.",
+      "url": "https://www.espn.com/video/clip/_/id/50802928/gene-chizik-lauds-texas-boasting-tough-slate-early-tests",
+      "source": "ESPN",
+      "published_at": "2026-12-16T22:54:34Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d17cebcf3a6e943f",
+      "title": "Can Tennessee, Alabama weather challenging SEC schedules in 2027?",
+      "summary": "SEC Network's Gene Chizik discusses where the Vols and Crimson Tide could see their toughest games in 2027 on The Paul Finebaum Show.",
+      "url": "https://www.espn.com/video/clip/_/id/50802870/can-tennessee-alabama-weather-challenging-sec-schedules-2027",
+      "source": "ESPN",
+      "published_at": "2026-12-16T22:47:41Z",
+      "sport": "football",
+      "teams": [
+        "Alabama",
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "7b4ad16a7ec988a8",
+      "title": "A peak into the 2027 SEC football 'warmup,' Labor Day thrills",
+      "summary": "On The Paul Finebaum Show, SEC Network's Gene Chizik dissects the first two weeks of the 2027 SEC football schedule as he spotlights a couple of Labor Day weekend matchups.",
+      "url": "https://www.espn.com/video/clip/_/id/50802731/a-peak-2027-sec-football-warmup-labor-day-thrills",
+      "source": "ESPN",
+      "published_at": "2026-12-16T22:34:00Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "f337ff1d428b28df",
+      "title": "Breaking down Georgia's challenging second half of the 2027 schedule",
+      "summary": "SEC Network's Gene Chizik joins The Paul Finebaum Show to discuss the Bulldogs' tough stretch to end the 2027 season.",
+      "url": "https://www.espn.com/video/clip/_/id/50802661/breaking-georgia-challenging-second-half-2027-schedule",
+      "source": "ESPN",
+      "published_at": "2026-12-16T22:19:29Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "36680990e46006a6",
+      "title": "How earlier marquee matchups can help ease gauntlet stretches",
+      "summary": "SEC Network's Gene Chizik joins The Paul Finebaum Show for the SEC football schedule reveal to discuss how big games sliding into early weeks can help teams pace themselves during the long season.",
+      "url": "https://www.espn.com/video/clip/_/id/50802577/how-earlier-marquee-matchups-help-ease-gauntlet-stretches",
+      "source": "ESPN",
+      "published_at": "2026-12-16T22:09:45Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "6b0625ad23a976e2",
+      "title": "Omaha accepts invite to Missouri Valley Conf. in 2027-28",
+      "summary": "Omaha has accepted an invitation to move from the Summit League to become the 12th member of the Missouri Valley Conference in 2027-28.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50802382/omaha-accepts-invite-missouri-valley-conf-2027-28",
+      "source": "ESPN",
+      "published_at": "2026-12-16T21:48:02Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
     {
       "id": "2cad1b5e4c425ecf",
       "title": "Oklahoma CB Courtland Guillory suspected of DUI in single-car crash",
@@ -134,85 +302,6 @@
       "breaking": false
     },
     {
-      "id": "06b601e06019e413",
-      "title": "Tahaad Pettiford credits teammates and Auburn fans after win",
-      "summary": "Pettiford shows love to the Tiger fans that traveled well for their matchup at Middle Tennessee and says his teammates make it easy on him after passing Charles Barkley on the all-time scoring list.",
-      "url": "https://www.espn.com/video/clip/_/id/50795620/tahaad-pettiford-credits-teammates-auburn-fans-win",
-      "source": "ESPN",
-      "published_at": "2026-12-16T04:38:11Z",
-      "sport": "basketball",
-      "teams": [
-        "Auburn",
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0957d70691ce53bd",
-      "title": "Clemson Tigers vs. South Carolina Gamecocks: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50795541/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-16T04:35:01Z",
-      "sport": "basketball",
-      "teams": [
-        "South Carolina"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "5df6d734b6e47d97",
-      "title": "Gardner-Webb Bulldogs vs. Wake Forest Demon Deacons: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50795562/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-16T04:19:59Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e831a3c867653afd",
-      "title": "Pacific Tigers vs. New Mexico State Aggies: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50795548/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-16T04:18:20Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f85839fcec15a08c",
-      "title": "Court ruling puts status of Texas Tech QB Castellanos in question",
-      "summary": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 college…",
-      "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
-      "source": "ESPN",
-      "published_at": "2026-12-16T04:17:17Z",
-      "sport": "football",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ab7ee7b355dfe768",
-      "title": "Weber State Wildcats vs. BYU Cougars: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50795430/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-16T04:05:51Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
       "id": "3acf57356168ad53",
       "title": "ESPN's Max Olson dives into QBs to watch this transfer portal season",
       "summary": "Olson analyzes some of the QB recruiting battles for SEC teams with the opening of the transfer portal, listing Minnesota transfer Drake Lindsey as one of the biggest names.",
@@ -248,20 +337,6 @@
         "Auburn",
         "Tennessee",
         "Vanderbilt"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ea0e6975f4061fbb",
-      "title": "Ole Miss hires former California coach Tosh Lupoi as defensive coordinator",
-      "summary": "Ole Miss coach Pete Golding has hired former California head coach Tosh Lupoi as his defensive coordinator. The two worked together as assistants at Alabama.",
-      "url": "https://www.espn.com/college-football/story/_/id/50791432/ole-miss-hires-former-cal-head-coach-tosh-lupoi-dc",
-      "source": "ESPN",
-      "published_at": "2026-12-15T20:31:00Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Ole Miss"
       ],
       "breaking": false
     },
