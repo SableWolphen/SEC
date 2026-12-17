@@ -1,59 +1,22 @@
 {
-  "updated_at": "2026-12-17T09:57:17.024416Z",
-  "checked_at": "2026-12-17T09:57:17.024416Z",
+  "updated_at": "2026-12-17T16:38:42.723925Z",
+  "checked_at": "2026-12-17T16:38:42.723925Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "53b0b2e17671abf6",
-      "title": "Trimble lawyer: Asking Kentucky Supreme Court to reinstate injunction",
-      "summary": "A lawyer representing Louisville's Seth Trimble and other college athletes said he is asking a higher court to restore the athletes' eligibility.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50807275/trimble-lawyer-ky-supreme-court-reinstate-injunction",
+      "id": "8b40d79251b522c3",
+      "title": "Men's Power Rankings: Undefeated High Point joins the top 25",
+      "summary": "Friday's tilt at LSU has real postseason implications for undefeated High Point.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50802179/mens-college-basketball-power-rankings-high-point",
       "source": "ESPN",
-      "published_at": "2026-12-17T07:32:16Z",
+      "published_at": "2026-12-17T14:42:15Z",
       "sport": "basketball",
       "teams": [
-        "Kentucky"
+        "LSU"
       ],
-      "breaking": false
-    },
-    {
-      "id": "e1e1535766816ec0",
-      "title": "Louisiana Tech Bulldogs vs. Troy Trojans: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50806517/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-17T05:06:28Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8a68f835ecce7192",
-      "title": "Memphis Tigers vs. Texas Longhorns: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50806485/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-17T05:01:04Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "efae568ad4eba9c3",
-      "title": "Highlighting top players and performances so far this hoops season",
-      "summary": "SEC Network's Pat Bradley and Steffi Sorensen pick the best players and wins so far this SEC season and look ahead to key matchups and teams to watch.",
-      "url": "https://www.espn.com/video/clip/_/id/50806329/highlighting-top-players-performances-far-hoops-season",
-      "source": "ESPN",
-      "published_at": "2026-12-17T04:45:47Z",
-      "sport": "basketball",
-      "teams": [],
       "breaking": false
     },
     {
@@ -62,10 +25,24 @@
       "summary": "Stinchcomb advises the Longhorns to lean on their passing game against Boise State to open the College Football Playoffs as he analyzes the Broncos' pass defense.",
       "url": "https://www.espn.com/video/clip/_/id/50806123/matt-stinchcomb-discusses-passing-game-opportunities-texas-cfp",
       "source": "ESPN",
-      "published_at": "2026-12-17T04:43:18Z",
+      "published_at": "2026-12-17T14:01:38Z",
       "sport": "football",
       "teams": [
         "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6242ac238ea401a7",
+      "title": "Sources: Ex-Giants coach Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's OC",
+      "summary": "Former Giants head coach Joe Judge is leaving his position at Ole Miss to rejoin Lane Kiffin as LSU's offensive coordinator next season, sources told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu",
+      "source": "ESPN",
+      "published_at": "2026-12-17T11:16:48Z",
+      "sport": "football",
+      "teams": [
+        "LSU",
+        "Ole Miss"
       ],
       "breaking": false
     },
@@ -80,17 +57,6 @@
       "teams": [
         "Tennessee"
       ],
-      "breaking": true
-    },
-    {
-      "id": "dbcaf2b8cccee933",
-      "title": "Pat Bradley says he has no issue saying the SEC is the best league",
-      "summary": "The SEC Now crew analyzes the strength of SEC men's basketball, highlighting the results of the SEC/ACC challenge and the conference's seven teams ranked in the AP poll.",
-      "url": "https://www.espn.com/video/clip/_/id/50806054/pat-bradley-says-no-issue-saying-sec-best-league",
-      "source": "ESPN",
-      "published_at": "2026-12-17T04:11:43Z",
-      "sport": "basketball",
-      "teams": [],
       "breaking": false
     },
     {
@@ -125,19 +91,6 @@
       "source": "ESPN",
       "published_at": "2026-12-17T03:47:43Z",
       "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "83ed7edddc0377b3",
-      "title": "Ron Slay turns Vols' post game interview up a notch, talks CFP",
-      "summary": "Ron Slay turns Vols' post game interview up a notch, talks CFP After \"feeling the orange tingle in [his] veins\" from commentating at his alma mater, Slay takes us on a must-see animated \"Slay ride\" through his…",
-      "url": "https://www.espn.com/video/clip/_/id/50805904/ron-slay-turns-vols-post-game-interview-notch-talks-cfp",
-      "source": "ESPN",
-      "published_at": "2026-12-17T03:47:43Z",
-      "sport": "basketball",
       "teams": [
         "Tennessee"
       ],
@@ -264,20 +217,6 @@
       "published_at": "2026-12-16T19:13:22Z",
       "sport": "football",
       "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "6242ac238ea401a7",
-      "title": "Sources: Ex-Giants HC Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
-      "summary": "Former Giants head coach Joe Judge is leaving his position at Ole Miss to rejoin Lane Kiffin as LSU's offensive coordinator next season, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu",
-      "source": "ESPN",
-      "published_at": "2026-12-16T13:49:45Z",
-      "sport": "football",
-      "teams": [
-        "LSU",
-        "Ole Miss"
-      ],
       "breaking": false
     },
     {
