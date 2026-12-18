@@ -1,21 +1,112 @@
 {
-  "updated_at": "2026-12-18T18:58:00.032736Z",
-  "checked_at": "2026-12-18T18:58:00.032736Z",
+  "updated_at": "2026-12-18T22:50:47.324021Z",
+  "checked_at": "2026-12-18T22:50:47.324021Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "7e497a6589bb3a65",
+      "title": "Morgan Wallen, Ashton Kutcher set charity wager for Iowa-Tennessee",
+      "summary": "Wallen and Kutcher have pledged $150,000 each, plus another $50K from the loser, inspired by a friendly bet between children's hospitals in Knoxville and Iowa City.",
+      "url": "https://www.espn.com/college-football/story/_/id/50820801/morgan-wallen-ashton-kutcher-wager-iowa-tennessee",
+      "source": "ESPN",
+      "published_at": "2026-12-18T22:29:26Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
       "id": "34fc4e8863f0925b",
-      "title": "Judge grants TRO, restores Mark Mitchell Jr.'s eligibility at Missouri",
-      "summary": "A judge has granted a new temporary restraining order to Missouri basketball player Mark Mitchell Jr., restoring his eligibility to play for the Tigers.",
+      "title": "Missouri's Mark Mitchell (ankle) out vs. Indiana after eligibility restored",
+      "summary": "Missouri basketball player Mark Mitchell Jr., who had his eligibility restored Friday, will not play against Indiana due to inflammation in his ankle.",
       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50819570/judge-grants-tro-restores-mitchell-missouri-eligibility",
       "source": "ESPN",
-      "published_at": "2026-12-18T18:48:44Z",
+      "published_at": "2026-12-18T22:26:11Z",
       "sport": "basketball",
       "teams": [
         "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b61a21951db65b4a",
+      "title": "Matt Barrie says Vols are facing their biggest game in program history",
+      "summary": "Barrie joins The Paul Finebaum Show from Knoxville to break down why this CFP matchup against Iowa could be the biggest game in program history because it could open the door for a deep run.",
+      "url": "https://www.espn.com/video/clip/_/id/50821032/matt-barrie-says-vols-facing-their-biggest-game-program-history",
+      "source": "ESPN",
+      "published_at": "2026-12-18T21:55:38Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c251cf7066d4b2da",
+      "title": "Dari Nowkhah gives updates from Austin on Manning and Longhorns",
+      "summary": "SEC Network's Nowkhah joins The Paul Finebaum Show from Texas to discuss the atmosphere around the CFP matchup with Boise State and Arch Manning's future.",
+      "url": "https://www.espn.com/video/clip/_/id/50820849/dari-nowkhah-gives-updates-austin-manning-longhorns",
+      "source": "ESPN",
+      "published_at": "2026-12-18T21:33:49Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d6c487ff07e557d2",
+      "title": "NCAA files emergency appeal to keep QB Thomas Castellanos off field vs. Miami",
+      "summary": "The NCAA is asking a Texas appeals court for an emergency order to prevent Texas Tech quarterback Thomas Castellanos from playing in this weekend's College Football Playoff.",
+      "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+      "source": "ESPN",
+      "published_at": "2026-12-18T21:28:13Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b274cbc467824efd",
+      "title": "How Vols' Heupel can scheme up a successful gameplan for MacIntyre",
+      "summary": "SEC Network's Chase Daniel and Roman Harper join The Paul Finebaum Show to break down how Josh Heupel will have to use quarterback George MacIntyre to attack the Iowa defense.",
+      "url": "https://www.espn.com/video/clip/_/id/50820765/how-vols-heupel-scheme-successful-gameplan-macintyre",
+      "source": "ESPN",
+      "published_at": "2026-12-18T21:21:42Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "17428b745ad1531a",
+      "title": "Tim Tebow analyzes differences in Tennessee and Iowa's physical styles",
+      "summary": "Tebow joins The Paul Finebaum Show in Knoxville to discuss how the No. 6 Vols and No. 11 Hawkeyes are two teams that have similar keys to success but execute in different ways.",
+      "url": "https://www.espn.com/video/clip/_/id/50820496/tim-tebow-analyzes-differences-tennessee-iowa-physical-styles",
+      "source": "ESPN",
+      "published_at": "2026-12-18T20:46:52Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "962c020c4e070e17",
+      "title": "Edwin Spillman describes how his upbringing shaped his football career",
+      "summary": "Spillman opens up about his childhood and adoption journey as he reveals how his early experiences around the football field laid the foundation for his career at Tennessee.",
+      "url": "https://www.espn.com/video/clip/_/id/50815971/edwin-spillman-describes-how-upbringing-shaped-football-career",
+      "source": "ESPN",
+      "published_at": "2026-12-18T19:22:32Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
       ],
       "breaking": false
     },
@@ -44,7 +135,7 @@
         "Tennessee",
         "Texas"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "165e44001df218e4",
@@ -105,19 +196,6 @@
       "url": "https://www.espn.com/espn/betting/story/_/id/50731846/2026-cfp-first-round-betting-lines-odds",
       "source": "ESPN",
       "published_at": "2026-12-18T13:27:11Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "962c020c4e070e17",
-      "title": "Edwin Spillman describes how his upbringing shaped his football career",
-      "summary": "Spillman opens up about his childhood and adoption journey as he reveals how his early experiences around the football field laid the foundation for his career at Tennessee.",
-      "url": "https://www.espn.com/video/clip/_/id/50815971/edwin-spillman-describes-how-upbringing-shaped-football-career",
-      "source": "ESPN",
-      "published_at": "2026-12-18T05:40:29Z",
       "sport": "football",
       "teams": [
         "Tennessee"
@@ -189,33 +267,6 @@
       "teams": [
         "LSU",
         "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8501e9e838a4a647",
-      "title": "Eastern Kentucky's GM Caleb Cox's wife Sharonda has historic perfect game in 'Survivor'",
-      "summary": "Sharonda and Caleb Cox both attended Kentucky Christian together before Caleb took a job at EKU and Tennessee.",
-      "url": "https://www.espn.com/nfl/story/_/id/50810643/sharonda-caleb-cox-survivor-51-eastern-kentucky",
-      "source": "ESPN",
-      "published_at": "2026-12-17T19:12:08Z",
-      "sport": "football",
-      "teams": [
-        "Kentucky",
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "050ebeba071acbf1",
-      "title": "Hugh Freeze passes on possible return at UL Monroe, sources say",
-      "summary": "Former Auburn coach Hugh Freeze has informed UL Monroe officials that he will not be taking the Warhawks' head coaching job, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50810375/sources-hugh-freeze-passes-possible-return-ul-monroe",
-      "source": "ESPN",
-      "published_at": "2026-12-17T17:38:13Z",
-      "sport": "football",
-      "teams": [
-        "Auburn"
       ],
       "breaking": false
     },
