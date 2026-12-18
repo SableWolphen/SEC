@@ -1,11 +1,103 @@
 {
-  "updated_at": "2026-12-18T13:56:55.262107Z",
-  "checked_at": "2026-12-18T13:56:55.262107Z",
+  "updated_at": "2026-12-18T18:58:00.032736Z",
+  "checked_at": "2026-12-18T18:58:00.032736Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "34fc4e8863f0925b",
+      "title": "Judge grants TRO, restores Mark Mitchell Jr.'s eligibility at Missouri",
+      "summary": "A judge has granted a new temporary restraining order to Missouri basketball player Mark Mitchell Jr., restoring his eligibility to play for the Tigers.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50819570/judge-grants-tro-restores-mitchell-missouri-eligibility",
+      "source": "ESPN",
+      "published_at": "2026-12-18T18:48:44Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "28157190ad26087a",
+      "title": "New DC Blake Baker embracing Ohio State's 'national championship' standard",
+      "summary": "Blake Baker, who had led one of the nation's top defenses at LSU this season, has officially been named defensive coordinator at Ohio State.",
+      "url": "https://www.espn.com/college-football/story/_/id/50818965/ohio-state-announces-blake-baker-new-defensive-coordinator",
+      "source": "ESPN",
+      "published_at": "2026-12-18T17:33:04Z",
+      "sport": "football",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c6ce0de95d2f60ae",
+      "title": "Connelly: Breaking down all four CFP first-round games",
+      "summary": "We cover all the angles for Indiana-BYU, Iowa-Tennessee, Boise State-Texas and Texas Tech-Miami.",
+      "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
+      "source": "ESPN",
+      "published_at": "2026-12-18T16:38:01Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee",
+        "Texas"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "165e44001df218e4",
+      "title": "Mississippi State CB Kelley Jones to enter NFL draft",
+      "summary": "Mississippi State CB Kelley Jones, a third-team All-America selection this season, is entering the NFL draft. He projects as a first-round pick by ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50818765/mississippi-state-cb-kelley-jones-enter-nfl-draft",
+      "source": "ESPN",
+      "published_at": "2026-12-18T16:12:32Z",
+      "sport": "football",
+      "teams": [
+        "Mississippi State"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "34e7a8884e69cdfb",
+      "title": "When is 'College GameDay' airing? CFP first-round schedule",
+      "summary": "\"College GameDay\" heads to Utah and Tennessee for the College Football Playoff's first round.",
+      "url": "https://www.espn.com/college-football/story/_/id/50818436/2026-college-gameday-cfp-first-round-schedule",
+      "source": "ESPN",
+      "published_at": "2026-12-18T15:37:01Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "fb9902aed33013b6",
+      "title": "Judge grants TRO to Texas Tech's Thomas Castellanos, clearing QB to play in CFP",
+      "summary": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+      "source": "ESPN",
+      "published_at": "2026-12-18T14:27:19Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0d14f88a2d277684",
+      "title": "Inside Missouri’s December gauntlet in men’s college basketball",
+      "summary": "The Missouri Tigers have had a challenging schedule, with more ranked teams a head. The question remains, can the Tigers grab a ranked win and turn it around?",
+      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-18/inside-missouris-december-gauntlet-mens-college-basketball",
+      "source": "NCAA",
+      "published_at": "2026-12-18T13:41:51Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
     {
       "id": "cd19e1171c6c7a94",
       "title": "Betting lines for the first round of the CFP: Hoosiers, Vols slim favorites",
@@ -16,33 +108,6 @@
       "sport": "football",
       "teams": [
         "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c6ce0de95d2f60ae",
-      "title": "Connelly: Breaking down all four CFP first-round games",
-      "summary": "We cover all the angles for Indiana-BYU, Tennessee-Iowa, Texas-Boise State and Texas Tech-Miami.",
-      "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
-      "source": "ESPN",
-      "published_at": "2026-12-18T13:09:47Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee",
-        "Texas"
-      ],
-      "breaking": true
-    },
-    {
-      "id": "fb9902aed33013b6",
-      "title": "Judge grants TRO to Texas Tech's Thomas Castellanos, clearing QB to play in CFP",
-      "summary": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
-      "source": "ESPN",
-      "published_at": "2026-12-18T05:43:23Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     },
@@ -151,108 +216,6 @@
       "sport": "football",
       "teams": [
         "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9170edde60167219",
-      "title": "Matt Stinchcomb discusses passing game opportunities for Texas in CFP",
-      "summary": "Stinchcomb advises the Longhorns to lean on their passing game against Boise State to open the College Football Playoffs as he analyzes the Broncos' pass defense.",
-      "url": "https://www.espn.com/video/clip/_/id/50806123/matt-stinchcomb-discusses-passing-game-opportunities-texas-cfp",
-      "source": "ESPN",
-      "published_at": "2026-12-17T14:01:38Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "bb237d94ba267199",
-      "title": "Breaking down film on No. 6 Tennessee's defense in the trenches",
-      "summary": "SEC Network's Matt Stinchcomb details how the Vols pressure offenses with help from Neyland Stadium ahead of their CFP matchup against No. 11 Iowa.",
-      "url": "https://www.espn.com/video/clip/_/id/50806109/breaking-film-no-6-tennessee-defense-trenches",
-      "source": "ESPN",
-      "published_at": "2026-12-17T04:42:46Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6d450945ac58d287",
-      "title": "Matt Stinchcomb drives us through the best of 2027 SEC football",
-      "summary": "Stinchcomb brings us on a road trip all the way through the 2027 SEC football season, making stops at the hottest games on the slate that you don't want to miss.",
-      "url": "https://www.espn.com/video/clip/_/id/50806003/matt-stinchcomb-drives-us-best-2027-sec-football",
-      "source": "ESPN",
-      "published_at": "2026-12-17T04:02:25Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "0ee3297c6c571f75",
-      "title": "South Alabama Jaguars vs. Fresno State Bulldogs: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50805999/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-17T04:01:25Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "83ed7edddc0377b3",
-      "title": "Ron Slay turns Vols' post game interview up a notch, talks CFP",
-      "summary": "Ron Slay turns Vols' post game interview up a notch, talks CFP After \"feeling the orange tingle in [his] veins\" from commentating at his alma mater, Slay takes us on a must-see animated \"Slay ride\" through his…",
-      "url": "https://www.espn.com/video/clip/_/id/50805904/ron-slay-turns-vols-post-game-interview-notch-talks-cfp",
-      "source": "ESPN",
-      "published_at": "2026-12-17T03:47:43Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "47f05c3cab22999a",
-      "title": "The projected hottest games of the 2027 SEC football season",
-      "summary": "The Paul Finebaum Show takes us through some SEC games you don't want to miss next season, starting with an early Labor Day battle between the Wolverines and the Longhorns.",
-      "url": "https://www.espn.com/video/clip/_/id/50803262/the-projected-hottest-games-2027-sec-football-season",
-      "source": "ESPN",
-      "published_at": "2026-12-16T23:27:36Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a592988434e4c1a3",
-      "title": "How does the CFP expansion affect team decisions late in the season?",
-      "summary": "Paul Finebaum explores the impact of the College Football Playoff expansion to 24 teams by asking SEC Network's Gene Chizik about how teams might approach games down the stretch.",
-      "url": "https://www.espn.com/video/clip/_/id/50803071/how-does-cfp-expansion-affect-team-decisions-late-season",
-      "source": "ESPN",
-      "published_at": "2026-12-16T23:05:42Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "e4a44439bf9a4d28",
-      "title": "Gene Chizik lauds Texas for boasting a tough slate with early tests",
-      "summary": "With a Week 2 matchup against Michigan plus a visit to Alabama before welcoming Georgia shortly after, Chizik credits the Longhorns for scheduling the heavy hitters.",
-      "url": "https://www.espn.com/video/clip/_/id/50802928/gene-chizik-lauds-texas-boasting-tough-slate-early-tests",
-      "source": "ESPN",
-      "published_at": "2026-12-16T22:54:34Z",
-      "sport": "football",
-      "teams": [
-        "Alabama",
-        "Georgia",
-        "Texas"
       ],
       "breaking": false
     },
