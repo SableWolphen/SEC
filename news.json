@@ -1,11 +1,208 @@
 {
-  "updated_at": "2026-12-18T00:40:29.488805Z",
-  "checked_at": "2026-12-18T00:40:29.488805Z",
+  "updated_at": "2026-12-18T06:40:46.055209Z",
+  "checked_at": "2026-12-18T06:40:46.055209Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "fb9902aed33013b6",
+      "title": "Judge grants TRO to Texas Tech's Thomas Castellanos, clearing QB to play in CFP",
+      "summary": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+      "source": "ESPN",
+      "published_at": "2026-12-18T05:43:23Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "962c020c4e070e17",
+      "title": "Edwin Spillman describes how his upbringing shaped his football career",
+      "summary": "Spillman opens up about his childhood and adoption journey as he reveals how his early experiences around the football field laid the foundation for his career at Tennessee.",
+      "url": "https://www.espn.com/video/clip/_/id/50815971/edwin-spillman-describes-how-upbringing-shaped-football-career",
+      "source": "ESPN",
+      "published_at": "2026-12-18T05:40:29Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a5e2915019c2dd0a",
+      "title": "A dive into Texas A&M basketball's identity search and upside",
+      "summary": "The SEC Now crew analyzes the Aggies' women's basketball journey to find their rhythm and highlights the men's basketball upside after a strong performance against Holy Cross.",
+      "url": "https://www.espn.com/video/clip/_/id/50815795/a-dive-texas-basketball-identity-search-upside",
+      "source": "ESPN",
+      "published_at": "2026-12-18T05:21:41Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "cc20809c8eba2e40",
+      "title": "Merry Stinchmas! What gifts does Matt Stinchcomb have for the SEC?",
+      "summary": "Stinchcomb puts on his santa hat and discusses what he'd pull out of his gift sack for different conference teams, starting with the conference champions, the Georgia Bulldogs.",
+      "url": "https://www.espn.com/video/clip/_/id/50815768/merry-stinchmas-gifts-does-matt-stinchcomb-sec",
+      "source": "ESPN",
+      "published_at": "2026-12-18T05:15:46Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9873654c9f6f1e80",
+      "title": "Analyzing Oklahoma men's offensive flow, women's bounce back",
+      "summary": "The SEC Now crew reviews the Sooners' men's basketball film, showing how they're heating up from behind the arc as they praise the women for positively responding to losses.",
+      "url": "https://www.espn.com/video/clip/_/id/50815741/analyzing-oklahoma-men-offensive-flow-women-bounce-back",
+      "source": "ESPN",
+      "published_at": "2026-12-18T05:05:18Z",
+      "sport": "basketball",
+      "teams": [
+        "Oklahoma"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "818fc2a4ef6dd9ed",
+      "title": "Evaluating which SEC playmakers will make the most noise during CFP",
+      "summary": "SEC Network's Matt Stinchcomb lists the most notable three players from Tennessee, Texas and Georgia as he discusses what makes them such an asset during the postseason.",
+      "url": "https://www.espn.com/video/clip/_/id/50815584/evaluating-which-sec-playmakers-make-most-noise-cfp",
+      "source": "ESPN",
+      "published_at": "2026-12-18T04:59:48Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Tennessee",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "dae10e13d7a75f45",
+      "title": "Jackson State Tigers vs. Oklahoma Sooners: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50815351/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-18T04:09:56Z",
+      "sport": "basketball",
+      "teams": [
+        "Oklahoma"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5c3e95985451600b",
+      "title": "Bethune-Cookman Wildcats vs. Iowa Hawkeyes: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50815345/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-18T04:07:25Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "55234ee2dff7d5c4",
+      "title": "Southwest Mustang vs. New Mexico State Aggies: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50815125/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-18T03:36:59Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "74401a2494b3744a",
+      "title": "Mackenzie Mgbako stresses selflessness, expectations for Aggies' bench",
+      "summary": "Mgbako says he prioritizes a win over a personal best as he emphasizes the importance of playing team ball and rebounding before setting standards for the No. 23 Texas A&M bench.",
+      "url": "https://www.espn.com/video/clip/_/id/50815017/mackenzie-mgbako-stresses-selflessness-expectations-aggies-bench",
+      "source": "ESPN",
+      "published_at": "2026-12-18T03:18:45Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "95300a6390504cbb",
+      "title": "Champion Christian College Tigers vs. Central Arkansas Bears: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50814994/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-18T03:15:05Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3bfb91d42e16d7b1",
+      "title": "Middle Tennessee Blue Raiders vs. UAB Blazers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50814636/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-18T02:38:55Z",
+      "sport": "basketball",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "bf92116937ac87d1",
+      "title": "Holy Cross Crusaders vs. Texas A&M Aggies: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50814455/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-18T02:11:27Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b62bb66df5ade786",
+      "title": "Paul Osaruyi, No. 33 hoops recruit for '27, picks Mississippi State",
+      "summary": "Four-star big man Paul Osaruyi, the No. 6 center in the country and No. 33 overall recruit in the 2027 SC Next 100, has committed to Mississippi State.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50813751/paul-osaruyi-no-33-recruit-27-picks-mississippi-st",
+      "source": "ESPN",
+      "published_at": "2026-12-18T01:26:56Z",
+      "sport": "basketball",
+      "teams": [
+        "Mississippi State"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4e42b9c45dcba120",
+      "title": "What does No. 13 Bama have to do well vs. Cincinnati?",
+      "summary": "Facing off against the Bearcats in the Gasparilla Bowl, SEC Now's Matt Stinchcomb details how depth will be important for the Crimson Tide along with other keys to get the win.",
+      "url": "https://www.espn.com/video/clip/_/id/50813451/what-does-no-13-bama-do-well-vs-cincinnati",
+      "source": "ESPN",
+      "published_at": "2026-12-18T00:36:18Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
     {
       "id": "7eb5c87b3ced908f",
       "title": "Mississippi State moves up the top 25 men's 2027 recruiting class rankings",
@@ -234,41 +431,6 @@
       "url": "https://www.espn.com/video/clip/_/id/50802577/how-earlier-marquee-matchups-help-ease-gauntlet-stretches",
       "source": "ESPN",
       "published_at": "2026-12-16T22:09:45Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "2cad1b5e4c425ecf",
-      "title": "Oklahoma CB Courtland Guillory suspected of DUI in single-car crash",
-      "summary": "Oklahoma CB Courtland Guillory was involved in a single-car crash Wednesday, and police are seeking DUI charges against him, according a report obtained by ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50801218/oklahoma-cb-guillory-suspected-dui-single-car-crash",
-      "source": "ESPN",
-      "published_at": "2026-12-16T20:06:32Z",
-      "sport": "football",
-      "teams": [
-        "Oklahoma"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "37c116955a7ceed2",
-      "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
-      "summary": "The SEC released its complete 2027 football schedule Wednesday, signaling the official end of what commissioner Greg Sankey called \"cupcake weekend\" in late November.",
-      "url": "https://www.espn.com/college-football/story/_/id/50801125/sec-signals-end-cupcake-weekend-2027-schedule-release",
-      "source": "ESPN",
-      "published_at": "2026-12-16T20:00:46Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "6f4481e359ca60c3",
-      "title": "2027 SEC football schedules: Team-by-team listings",
-      "summary": "Find out when every SEC game will be during the 2027 season.",
-      "url": "https://www.espn.com/college-football/story/_/id/50791017/2027-sec-football-schedules-team-team-listings",
-      "source": "ESPN",
-      "published_at": "2026-12-16T19:13:22Z",
       "sport": "football",
       "teams": [],
       "breaking": false
