@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:51:15.087483Z",
+  "updated_at": "2026-12-18T08:43:52.980889Z",
   "sports": {
     "basketball": {
       "season": 2027,
@@ -3533,10 +3533,10 @@
           "home_code": "245",
           "away_name": "Holy Cross Crusaders",
           "home_name": "Texas A&M Aggies",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 70,
+          "home_score": 86,
+          "winner_code": "245",
+          "game_status": "final",
           "source": "ESPN",
           "provisional": false
         },
@@ -3550,10 +3550,10 @@
           "home_code": "201",
           "away_name": "Jackson State Tigers",
           "home_name": "Oklahoma Sooners",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 58,
+          "home_score": 100,
+          "winner_code": "201",
+          "game_status": "final",
           "source": "ESPN",
           "provisional": false
         },
@@ -8256,22 +8256,22 @@
         "99": 32
       },
       "sec_team_game_counts": {
-        "145": 43,
+        "245": 42,
         "344": 43,
+        "61": 45,
+        "333": 43,
         "2633": 50,
+        "238": 44,
+        "201": 42,
+        "145": 43,
+        "2": 52,
+        "96": 44,
+        "57": 47,
+        "251": 46,
+        "8": 45,
         "99": 43,
         "142": 45,
-        "96": 44,
-        "238": 44,
-        "8": 45,
-        "333": 43,
-        "245": 42,
-        "251": 46,
-        "2": 52,
-        "61": 45,
-        "201": 42,
-        "2579": 44,
-        "57": 47
+        "2579": 44
       },
       "warning": null
     },
@@ -10913,22 +10913,22 @@
         "99": 28
       },
       "sec_team_game_counts": {
-        "145": 1,
+        "245": 0,
         "344": 0,
+        "61": 3,
+        "333": 0,
         "2633": 0,
+        "238": 0,
+        "201": 56,
+        "145": 1,
+        "2": 0,
+        "96": 55,
+        "57": 6,
+        "251": 0,
+        "8": 0,
         "99": 28,
         "142": 5,
-        "96": 55,
-        "238": 0,
-        "8": 0,
-        "333": 0,
-        "245": 0,
-        "251": 0,
-        "2": 0,
-        "61": 3,
-        "201": 56,
-        "2579": 0,
-        "57": 6
+        "2579": 0
       },
       "warning": null
     }
