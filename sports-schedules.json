@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:14:09.468110Z",
+  "updated_at": "2026-12-18T23:52:39.213766Z",
   "sports": {
     "basketball": {
       "season": 2027,
@@ -3570,7 +3570,7 @@
           "away_score": null,
           "home_score": null,
           "winner_code": null,
-          "game_status": "scheduled",
+          "game_status": "live",
           "source": "ESPN",
           "provisional": false
         },
@@ -3587,7 +3587,7 @@
           "away_score": null,
           "home_score": null,
           "winner_code": null,
-          "game_status": "scheduled",
+          "game_status": "live",
           "source": "ESPN",
           "provisional": false
         },
@@ -3604,7 +3604,7 @@
           "away_score": null,
           "home_score": null,
           "winner_code": null,
-          "game_status": "scheduled",
+          "game_status": "live",
           "source": "ESPN",
           "provisional": false
         },
@@ -8256,22 +8256,22 @@
         "99": 32
       },
       "sec_team_game_counts": {
-        "2579": 44,
+        "8": 45,
         "2633": 50,
+        "96": 44,
         "344": 43,
+        "99": 43,
+        "142": 45,
+        "245": 42,
+        "2579": 44,
         "201": 42,
         "61": 45,
-        "142": 45,
-        "2": 52,
-        "251": 46,
-        "245": 42,
-        "333": 43,
-        "8": 45,
-        "145": 43,
-        "238": 44,
         "57": 47,
-        "96": 44,
-        "99": 43
+        "251": 46,
+        "333": 43,
+        "238": 44,
+        "2": 52,
+        "145": 43
       },
       "warning": null
     },
@@ -8670,6 +8670,23 @@
           "provisional": true
         },
         {
+          "id": "baseball-2027-401945858",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 4,
+          "kickoff_at": "2027-02-26T19:00:00Z",
+          "away_code": "99",
+          "home_code": "81",
+          "away_name": "Nebraska Cornhuskers",
+          "home_name": "Notre Dame Fighting Irish",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "baseball-2027-401944517",
           "sport": "baseball",
           "season": 2027,
@@ -8806,6 +8823,23 @@
           "provisional": true
         },
         {
+          "id": "baseball-2027-401945624",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 5,
+          "kickoff_at": "2027-03-05T05:00:00Z",
+          "away_code": "145",
+          "home_code": "264",
+          "away_name": "Lafayette Leopards",
+          "home_name": "Kansas State Wildcats",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": true
+        },
+        {
           "id": "baseball-2027-401939485",
           "sport": "baseball",
           "season": 2027,
@@ -8857,6 +8891,23 @@
           "provisional": true
         },
         {
+          "id": "baseball-2027-401945625",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 5,
+          "kickoff_at": "2027-03-06T05:00:00Z",
+          "away_code": "145",
+          "home_code": "264",
+          "away_name": "Lafayette Leopards",
+          "home_name": "Kansas State Wildcats",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": true
+        },
+        {
           "id": "baseball-2027-401944520",
           "sport": "baseball",
           "season": 2027,
@@ -8891,6 +8942,23 @@
           "provisional": true
         },
         {
+          "id": "baseball-2027-401945626",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 5,
+          "kickoff_at": "2027-03-07T05:00:00Z",
+          "away_code": "145",
+          "home_code": "264",
+          "away_name": "Lafayette Leopards",
+          "home_name": "Kansas State Wildcats",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": true
+        },
+        {
           "id": "baseball-2027-401944521",
           "sport": "baseball",
           "season": 2027,
@@ -8917,6 +8985,23 @@
           "home_code": "96",
           "away_name": "Charlotte 49ers",
           "home_name": "North Carolina Tar Heels",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": true
+        },
+        {
+          "id": "baseball-2027-401945627",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 6,
+          "kickoff_at": "2027-03-09T05:00:00Z",
+          "away_code": "264",
+          "home_code": "99",
+          "away_name": "Kansas State Wildcats",
+          "home_name": "Nebraska Cornhuskers",
           "away_score": null,
           "home_score": null,
           "winner_code": null,
@@ -9333,6 +9418,23 @@
           "provisional": true
         },
         {
+          "id": "baseball-2027-401945631",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 8,
+          "kickoff_at": "2027-03-23T04:00:00Z",
+          "away_code": "99",
+          "home_code": "264",
+          "away_name": "Nebraska Cornhuskers",
+          "home_name": "Kansas State Wildcats",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": true
+        },
+        {
           "id": "baseball-2027-401941362",
           "sport": "baseball",
           "season": 2027,
@@ -9705,6 +9807,23 @@
           "game_status": "scheduled",
           "source": "ESPN",
           "provisional": false
+        },
+        {
+          "id": "baseball-2027-401945674",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 10,
+          "kickoff_at": "2027-04-06T04:00:00Z",
+          "away_code": "168",
+          "home_code": "99",
+          "away_name": "Kansas Jayhawks",
+          "home_name": "Nebraska Cornhuskers",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": true
         },
         {
           "id": "baseball-2027-401944538",
@@ -10232,6 +10351,23 @@
           "game_status": "scheduled",
           "source": "ESPN",
           "provisional": true
+        },
+        {
+          "id": "baseball-2027-401945682",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 13,
+          "kickoff_at": "2027-04-27T23:00:00Z",
+          "away_code": "99",
+          "home_code": "168",
+          "away_name": "Nebraska Cornhuskers",
+          "home_name": "Kansas Jayhawks",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "baseball-2027-401944551",
@@ -10903,32 +11039,32 @@
       "database_connected": false,
       "team_coverage": {
         "142": 5,
-        "145": 1,
+        "145": 5,
         "201": 56,
         "333": 0,
         "344": 0,
         "57": 6,
         "61": 3,
         "96": 55,
-        "99": 28
+        "99": 33
       },
       "sec_team_game_counts": {
-        "2579": 0,
+        "8": 0,
         "2633": 0,
+        "96": 55,
         "344": 0,
+        "99": 33,
+        "142": 5,
+        "245": 0,
+        "2579": 0,
         "201": 56,
         "61": 3,
-        "142": 5,
-        "2": 0,
-        "251": 0,
-        "245": 0,
-        "333": 0,
-        "8": 0,
-        "145": 1,
-        "238": 0,
         "57": 6,
-        "96": 55,
-        "99": 28
+        "251": 0,
+        "333": 0,
+        "238": 0,
+        "2": 0,
+        "145": 4
       },
       "warning": null
     }
