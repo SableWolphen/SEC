@@ -1,21 +1,49 @@
 {
-  "updated_at": "2026-12-17T21:16:38.250234Z",
-  "checked_at": "2026-12-17T21:16:38.250234Z",
+  "updated_at": "2026-12-18T00:40:29.488805Z",
+  "checked_at": "2026-12-18T00:40:29.488805Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "7eb5c87b3ced908f",
+      "title": "Mississippi State moves up the top 25 men's 2027 recruiting class rankings",
+      "summary": "Paul Osaruyi joins the Bulldogs' four-person class, which moves into the top 10 of the rankings.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50242145/2027-mens-basketball-recruiting-class-rankings",
+      "source": "ESPN",
+      "published_at": "2026-12-18T00:24:12Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia",
+        "Mississippi State"
+      ],
+      "breaking": false
+    },
+    {
       "id": "f16214dcb04c0c2b",
       "title": "Texas Tech QB Thomas Castellanos files lawsuit vs. NCAA, seeks CFP eligibility",
-      "summary": "Texas Tech QB Thomas Castellanos has filed a lawsuit in Texas against the NCAA in an effort to regain his eligibility in time for Saturday's CFP game vs. Miami.",
+      "summary": "Texas Tech QB Thomas Castellanos filed a lawsuit in Texas against the NCAA in an effort to regain his eligibility in time for Saturday's CFP game vs. Miami.",
       "url": "https://www.espn.com/college-football/story/_/id/50811492/texas-tech-qb-thomas-castellanos-files-civil-suit-vs-ncaa",
       "source": "ESPN",
-      "published_at": "2026-12-17T20:42:43Z",
+      "published_at": "2026-12-17T23:04:34Z",
       "sport": "football",
       "teams": [
         "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "04de86338e3c4b83",
+      "title": "Kiffin says Leavitt will be LSU's QB in bowl game, names OCs",
+      "summary": "Lane Kiffin said he has named LSU assistant Joe Cox and former Ole Miss assistant Joe Judge as co-offensive coordinators.",
+      "url": "https://www.espn.com/college-football/story/_/id/50812689/kiffin-says-leavitt-lsu-qb-bowl-game-names-ocs",
+      "source": "ESPN",
+      "published_at": "2026-12-17T22:48:39Z",
+      "sport": "football",
+      "teams": [
+        "LSU",
+        "Ole Miss"
       ],
       "breaking": false
     },
