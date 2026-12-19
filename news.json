@@ -1,11 +1,166 @@
 {
-  "updated_at": "2026-12-19T02:15:35.264075Z",
-  "checked_at": "2026-12-19T02:15:35.264075Z",
+  "updated_at": "2026-12-19T07:58:31.269369Z",
+  "checked_at": "2026-12-19T07:58:31.269369Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "1a20cd7ff28ef9be",
+      "title": "Keelon Russell, Alabama beat Cincinnati in Gasparilla Bowl",
+      "summary": "Keelon Russell passed for 263 yards and four touchdowns, Trae'shawn Brown ran for 112 yards and No. 13 Alabama beat Cincinnati 37-27 in the Gasparilla Bowl.",
+      "url": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl",
+      "source": "ESPN",
+      "published_at": "2026-12-19T05:09:09Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6f537d4ff486fec8",
+      "title": "BYU defeat defending champs, will face Georgia in the Peach Bowl",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50824221/byu-defeat-defending-champs-face-georgia-peach-bowl",
+      "source": "ESPN",
+      "published_at": "2026-12-19T05:06:58Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0830ecf512eec21d",
+      "title": "How can 1-seed Georgia regain its rhythm ahead of 8-seed BYU",
+      "summary": "SEC Network's Benjamin Watson and Chris Doering discuss how the Bulldogs must prepare and get back on track after coming off of a bye in order to dominate the Cougars.",
+      "url": "https://www.espn.com/video/clip/_/id/50824482/how-1-seed-georgia-regain-rhythm-ahead-8-seed-byu",
+      "source": "ESPN",
+      "published_at": "2026-12-19T04:57:36Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f11c5f5d48c40f2d",
+      "title": "Unanimous picks on who's going to win in the first round of the CFP",
+      "summary": "There are no arguments on Miami and the SEC representatives opening the College Football Playoff with wins; Chris Doering and Benjamin Watson explain why.",
+      "url": "https://www.espn.com/video/clip/_/id/50824483/unanimous-picks-going-win-first-round-cfp",
+      "source": "ESPN",
+      "published_at": "2026-12-19T04:56:44Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "d4d06348fa9cd937",
+      "title": "Anticipating 'Vol nation' presence, analyzing the matchup numbers",
+      "summary": "SEC Nation predicts a deep and excited Tennessee presence for the first round of the CFP as they dive into the defensive numbers compared to Iowa before analyzing offensive film.",
+      "url": "https://www.espn.com/video/clip/_/id/50824247/anticipating-vol-nation-presence-analyzing-matchup-numbers",
+      "source": "ESPN",
+      "published_at": "2026-12-19T04:33:20Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "84759af6b57b9080",
+      "title": "The importance of Texas' run game, defensive pressure for first round",
+      "summary": "The SEC Now crew advises the Longhorns to establish a run game and increase the pressure on the Boise State offense to open the College Football Playoff with a win.",
+      "url": "https://www.espn.com/video/clip/_/id/50824205/the-importance-texas-run-game-defensive-pressure-first-round",
+      "source": "ESPN",
+      "published_at": "2026-12-19T04:33:03Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "082f15742229ca17",
+      "title": "Steve Sarkisian says the SEC Championship game prepared Texas for CFP",
+      "summary": "Sarkisian recalls how the challenges of fighting for the SEC title taught the Longhorns what it's going to take to make a playoff run as he discusses preparing for Boise State.",
+      "url": "https://www.espn.com/video/clip/_/id/50824176/steve-sarkisian-says-sec-championship-game-prepared-texas-cfp",
+      "source": "ESPN",
+      "published_at": "2026-12-19T04:32:33Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6216ecda906b7ba9",
+      "title": "Weber State Wildcats vs. UC Santa Barbara Gauchos: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50824117/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T04:19:39Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c6ce0de95d2f60ae",
+      "title": "Connelly: Breaking down Saturday's CFP first-round games",
+      "summary": "We cover all the angles for Iowa-Tennessee, Boise State-Texas and Texas Tech-Miami.",
+      "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
+      "source": "ESPN",
+      "published_at": "2026-12-19T04:19:30Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee",
+        "Texas"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "b6a18e15d7ce2eb5",
+      "title": "Little Rock vs. Kansas State Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50823440/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T03:19:20Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1593d2f4c3a86a3a",
+      "title": "High Point Panthers vs. LSU Tigers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50823413/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T03:13:25Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2c168d7a1f81b863",
+      "title": "South Carolina State Bulldogs vs. Wichita State Shockers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50823147/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T02:37:04Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
     {
       "id": "ed16defb83612ae0",
       "title": "Louisiana-Monroe hires Missouri offensive coordinator Chip Lindsey as coach",
@@ -72,58 +227,6 @@
       "breaking": false
     },
     {
-      "id": "ebeafa67d5505084",
-      "title": "Grand Canyon Antelopes vs. Florida Gators: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50822498/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T01:42:31Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "059bad2d80d2e67c",
-      "title": "Toccoa Falls Eagles vs. Gardner-Webb Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50822320/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T01:26:52Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d7724289eb8fa9ef",
-      "title": "LSU guard Skyy Clark cleared to play after judge grants temporary injunction",
-      "summary": "LSU guard Skyy Clark was cleared to play Friday night against High Point after receiving a temporary injunction from a Louisiana judge days after an appeals court ruling declared him ineligible.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50822066/lsu-tigers-basketball-skyy-clark-cleared-play-judge-grants-temporary-injunction",
-      "source": "ESPN",
-      "published_at": "2026-12-19T01:23:50Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "34fc4e8863f0925b",
-      "title": "Missouri's Mark Mitchell Jr. (ankle) sits vs. Indiana after eligibility restored",
-      "summary": "Missouri basketball player Mark Mitchell Jr., who had his eligibility restored Friday, did not play against Indiana due to inflammation in his ankle.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50819570/judge-grants-tro-restores-mitchell-missouri-eligibility",
-      "source": "ESPN",
-      "published_at": "2026-12-19T01:13:35Z",
-      "sport": "basketball",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
       "id": "d6c487ff07e557d2",
       "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
       "summary": "A Texas appeals court denied an NCAA request for an emergency order, keeping Texas Tech QB Thomas Castellanos on track to play in the College Football Playoff.",
@@ -146,32 +249,6 @@
       "sport": "football",
       "teams": [
         "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1a20cd7ff28ef9be",
-      "title": "Keelon Russell, Alabama beat Cincinnati in Gasparilla Bowl",
-      "summary": "Keelon Russell passed for 263 yards and four touchdowns, Trae'shawn Brown ran for 112 yards and No. 13 Alabama beat Cincinnati 37-27 in the Gasparilla Bowl.",
-      "url": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl",
-      "source": "ESPN",
-      "published_at": "2026-12-19T00:23:19Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "017e342d4b331cd2",
-      "title": "Southern Indiana Screaming Eagles vs. Vanderbilt Commodores: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50821784/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T00:06:25Z",
-      "sport": "basketball",
-      "teams": [
-        "Vanderbilt"
       ],
       "breaking": false
     },
@@ -332,19 +409,6 @@
       "breaking": false
     },
     {
-      "id": "962c020c4e070e17",
-      "title": "Edwin Spillman describes how his upbringing shaped his football career",
-      "summary": "Spillman opens up about his childhood and adoption journey as he reveals how his early experiences around the football field laid the foundation for his career at Tennessee.",
-      "url": "https://www.espn.com/video/clip/_/id/50815971/edwin-spillman-describes-how-upbringing-shaped-football-career",
-      "source": "ESPN",
-      "published_at": "2026-12-18T19:22:32Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
       "id": "28157190ad26087a",
       "title": "New DC Blake Baker embracing Ohio State's 'national championship' standard",
       "summary": "Blake Baker, who had led one of the nation's top defenses at LSU this season, has officially been named defensive coordinator at Ohio State.",
@@ -358,46 +422,6 @@
       "breaking": false
     },
     {
-      "id": "c6ce0de95d2f60ae",
-      "title": "Connelly: Breaking down all four CFP first-round games",
-      "summary": "We cover all the angles for Indiana-BYU, Iowa-Tennessee, Boise State-Texas and Texas Tech-Miami.",
-      "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
-      "source": "ESPN",
-      "published_at": "2026-12-18T16:38:01Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "165e44001df218e4",
-      "title": "Mississippi State CB Kelley Jones to enter NFL draft",
-      "summary": "Mississippi State CB Kelley Jones, a third-team All-America selection this season, is entering the NFL draft. He projects as a first-round pick by ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50818765/mississippi-state-cb-kelley-jones-enter-nfl-draft",
-      "source": "ESPN",
-      "published_at": "2026-12-18T16:12:32Z",
-      "sport": "football",
-      "teams": [
-        "Mississippi State"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "34e7a8884e69cdfb",
-      "title": "When is 'College GameDay' airing? CFP first-round schedule",
-      "summary": "\"College GameDay\" heads to Utah and Tennessee for the College Football Playoff's first round.",
-      "url": "https://www.espn.com/college-football/story/_/id/50818436/2026-college-gameday-cfp-first-round-schedule",
-      "source": "ESPN",
-      "published_at": "2026-12-18T15:37:01Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
       "id": "0d14f88a2d277684",
       "title": "Inside Missouri’s December gauntlet in men’s college basketball",
       "summary": "The Missouri Tigers have had a challenging schedule, with more ranked teams a head. The question remains, can the Tigers grab a ranked win and turn it around?",
@@ -407,47 +431,6 @@
       "sport": "basketball",
       "teams": [
         "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "cd19e1171c6c7a94",
-      "title": "Betting lines for the first round of the CFP: Hoosiers, Vols slim favorites",
-      "summary": "Odds and FPI predictions for the first round of the CFP.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50731846/2026-cfp-first-round-betting-lines-odds",
-      "source": "ESPN",
-      "published_at": "2026-12-18T13:27:11Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "cc20809c8eba2e40",
-      "title": "Merry Stinchmas! What gifts does Matt Stinchcomb have for the SEC?",
-      "summary": "Stinchcomb puts on his santa hat and discusses what he'd pull out of his gift sack for different conference teams, starting with the conference champions, the Georgia Bulldogs.",
-      "url": "https://www.espn.com/video/clip/_/id/50815768/merry-stinchmas-gifts-does-matt-stinchcomb-sec",
-      "source": "ESPN",
-      "published_at": "2026-12-18T05:15:46Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "818fc2a4ef6dd9ed",
-      "title": "Evaluating which SEC playmakers will make the most noise during CFP",
-      "summary": "SEC Network's Matt Stinchcomb lists the most notable three players from Tennessee, Texas and Georgia as he discusses what makes them such an asset during the postseason.",
-      "url": "https://www.espn.com/video/clip/_/id/50815584/evaluating-which-sec-playmakers-make-most-noise-cfp",
-      "source": "ESPN",
-      "published_at": "2026-12-18T04:59:48Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Tennessee",
-        "Texas"
       ],
       "breaking": false
     },
