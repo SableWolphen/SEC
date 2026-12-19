@@ -1,11 +1,77 @@
 {
-  "updated_at": "2026-12-19T07:58:31.269369Z",
-  "checked_at": "2026-12-19T07:58:31.269369Z",
+  "updated_at": "2026-12-19T14:14:59.993409Z",
+  "checked_at": "2026-12-19T14:14:59.993409Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "a3d35c0b2fd46dbc",
+      "title": "Source: TCU finalizing hire of ex-Alabama OC Ryan Grubb",
+      "summary": "Former Alabama offensive coordinator Ryan Grubb has finalized a deal to join Jason Eck's staff in the same role at TCU, a source told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50826803/source-tcu-finalizing-hire-ex-alabama-oc-ryan-grubb",
+      "source": "ESPN",
+      "published_at": "2026-12-19T14:12:09Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "7a3251ea45f5c53c",
+      "title": "Shane Beamer discusses Texas vs. Boise State, managing rest vs. rust",
+      "summary": "Shane Beamer highlights the \"grind\" that is the nine-game SEC schedule that the Longhorns weathered this season and explains how to deal with extended rest.",
+      "url": "https://www.espn.com/video/clip/_/id/50826910/shane-beamer-discusses-texas-vs-boise-state-managing-rest-vs-rust",
+      "source": "ESPN",
+      "published_at": "2026-12-19T14:11:45Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "57867d657b91f6c6",
+      "title": "Shane Beamer identifies keys for Tennessee to get the win over Iowa",
+      "summary": "South Carolina's Beamer joins Marty & McGee from Knoxville to preview the Vols matchup against the Hawkeyes and explains what makes Tennessee so hard to beat.",
+      "url": "https://www.espn.com/video/clip/_/id/50826888/shane-beamer-identifies-keys-tennessee-get-win-iowa",
+      "source": "ESPN",
+      "published_at": "2026-12-19T14:10:24Z",
+      "sport": "football",
+      "teams": [
+        "South Carolina",
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d6c487ff07e557d2",
+      "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
+      "summary": "A Texas appeals court denied an NCAA request for an emergency order, keeping Texas Tech QB Thomas Castellanos on track to play in the College Football Playoff.",
+      "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+      "source": "ESPN",
+      "published_at": "2026-12-19T13:34:38Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ed16defb83612ae0",
+      "title": "Louisiana Monroe hires Missouri offensive coordinator Chip Lindsey as coach",
+      "summary": "Louisiana Monroe, which finished 2-10 this season, has hired Missouri offensive coordinator Chip Lindsey as its next head coach Friday, and the school will introduce him during a news conference Tuesday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50822558/louisiana-monroe-hires-chip-lindsey-new-coach",
+      "source": "ESPN",
+      "published_at": "2026-12-19T11:38:35Z",
+      "sport": "football",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": true
+    },
     {
       "id": "1a20cd7ff28ef9be",
       "title": "Keelon Russell, Alabama beat Cincinnati in Gasparilla Bowl",
@@ -120,97 +186,6 @@
         "Tennessee",
         "Texas"
       ],
-      "breaking": true
-    },
-    {
-      "id": "b6a18e15d7ce2eb5",
-      "title": "Little Rock vs. Kansas State Wildcats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50823440/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T03:19:20Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1593d2f4c3a86a3a",
-      "title": "High Point Panthers vs. LSU Tigers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50823413/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T03:13:25Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2c168d7a1f81b863",
-      "title": "South Carolina State Bulldogs vs. Wichita State Shockers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50823147/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T02:37:04Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ed16defb83612ae0",
-      "title": "Louisiana-Monroe hires Missouri offensive coordinator Chip Lindsey as coach",
-      "summary": "Louisiana-Monroe, which finished 2-10 this season, has hired Missouri offensive coordinator Chip Lindsey as its next head coach Friday, and the school will introduce him during a news conference Tuesday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50822558/louisiana-monroe-hires-chip-lindsey-new-coach",
-      "source": "ESPN",
-      "published_at": "2026-12-19T02:06:57Z",
-      "sport": "football",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": true
-    },
-    {
-      "id": "e8197844ad95811f",
-      "title": "South Dakota State Jackrabbits vs. Eastern Kentucky Colonels: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50822822/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T02:06:33Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "312913542832596b",
-      "title": "Delaware Valley Aggies vs. La Salle Explorers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50822817/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T02:06:10Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "515dd3d7abde7ec8",
-      "title": "Georgia St Panthers vs. Pittsburgh Panthers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50822811/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T02:05:40Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
       "breaking": false
     },
     {
@@ -223,19 +198,6 @@
       "sport": "football",
       "teams": [
         "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d6c487ff07e557d2",
-      "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
-      "summary": "A Texas appeals court denied an NCAA request for an emergency order, keeping Texas Tech QB Thomas Castellanos on track to play in the College Football Playoff.",
-      "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-      "source": "ESPN",
-      "published_at": "2026-12-19T00:58:16Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     },
@@ -405,19 +367,6 @@
       "sport": "football",
       "teams": [
         "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "28157190ad26087a",
-      "title": "New DC Blake Baker embracing Ohio State's 'national championship' standard",
-      "summary": "Blake Baker, who had led one of the nation's top defenses at LSU this season, has officially been named defensive coordinator at Ohio State.",
-      "url": "https://www.espn.com/college-football/story/_/id/50818965/ohio-state-announces-blake-baker-new-defensive-coordinator",
-      "source": "ESPN",
-      "published_at": "2026-12-18T17:33:04Z",
-      "sport": "football",
-      "teams": [
-        "LSU"
       ],
       "breaking": false
     },
