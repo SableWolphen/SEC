@@ -1,11 +1,156 @@
 {
-  "updated_at": "2026-12-19T18:29:08.121649Z",
-  "checked_at": "2026-12-19T18:29:08.121649Z",
+  "updated_at": "2026-12-19T22:13:24.135581Z",
+  "checked_at": "2026-12-19T22:13:24.135581Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "179276f25fb7ae7b",
+      "title": "Georgia Southern Eagles vs. Arkansas St Red Wolves: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50830796/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T22:06:00Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f651459f0b14fb19",
+      "title": "Iowa moves on in CFP after late drop dooms Tennessee",
+      "summary": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
+      "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
+      "source": "ESPN",
+      "published_at": "2026-12-19T22:00:04Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5c1e3f43458a10ab",
+      "title": "SEC Now crew analyzes how Tennessee's miscues doomed them",
+      "summary": "SEC Network's Matt Barrie, Tim Tebow, Roman Harper and Chase Daniel give their break down of how the Vols lost a heartbreaker to Iowa.",
+      "url": "https://www.espn.com/video/clip/_/id/50830411/sec-now-crew-analyzes-how-tennessee-miscues-doomed-them",
+      "source": "ESPN",
+      "published_at": "2026-12-19T21:40:12Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "7fda8aae71afa105",
+      "title": "Abilene Christian Wildcats vs. Stetson Hatters: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50830235/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T21:20:33Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "218b6fc69802f7a5",
+      "title": "Tarleton Texans vs. Florida Gulf Coast Eagles: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50830172/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T21:13:47Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "50c60fc76972c17b",
+      "title": "West Florida Argonauts vs. West Georgia Wolves: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50830160/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T21:12:35Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida",
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b53b719cd0397517",
+      "title": "Iowa wins CFP thriller on the road over Tennessee",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50830126/iowa-wins-cfp-thriller-road-tennessee",
+      "source": "ESPN",
+      "published_at": "2026-12-19T21:12:07Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2d9daf0aeb71522f",
+      "title": "Florida receiver Vernell Brown III to return to Gators in 2027",
+      "summary": "Florida wide receiver Vernell Brown III, who missed the final two months of the 2026 season because of a right knee injury, is returning to the Gators in 2027.",
+      "url": "https://www.espn.com/college-football/story/_/id/50829870/florida-receiver-vernell-brown-iii-return-gators-27",
+      "source": "ESPN",
+      "published_at": "2026-12-19T21:09:34Z",
+      "sport": "football",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1c9fab958b90217d",
+      "title": "2026 College Football Playoff first round: What's next for Tennessee?",
+      "summary": "Our college football experts take a look at what's next for Tennessee and Indiana.",
+      "url": "https://www.espn.com/college-football/story/_/id/50822557/2026-college-football-playoff-first-round-elimination-teams",
+      "source": "ESPN",
+      "published_at": "2026-12-19T20:51:51Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "8fc97ddc3652966b",
+      "title": "Tennessee Tech Golden Eagles vs. The Citadel Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50829595/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T20:19:41Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia",
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ed16defb83612ae0",
+      "title": "Louisiana Monroe hires Missouri offensive coordinator Chip Lindsey as coach",
+      "summary": "Louisiana Monroe, which finished 2-10 this season, has hired Missouri offensive coordinator Chip Lindsey as its next head coach.",
+      "url": "https://www.espn.com/college-football/story/_/id/50822558/louisiana-monroe-hires-chip-lindsey-new-coach",
+      "source": "ESPN",
+      "published_at": "2026-12-19T18:41:39Z",
+      "sport": "football",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": true
+    },
     {
       "id": "1a20cd7ff28ef9be",
       "title": "Keelon Russell, Alabama beat Cincinnati in Gasparilla Bowl",
@@ -147,19 +292,6 @@
       "breaking": false
     },
     {
-      "id": "ed16defb83612ae0",
-      "title": "Louisiana Monroe hires Missouri offensive coordinator Chip Lindsey as coach",
-      "summary": "Louisiana Monroe, which finished 2-10 this season, has hired Missouri offensive coordinator Chip Lindsey as its next head coach Friday, and the school will introduce him during a news conference Tuesday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50822558/louisiana-monroe-hires-chip-lindsey-new-coach",
-      "source": "ESPN",
-      "published_at": "2026-12-19T11:38:35Z",
-      "sport": "football",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
       "id": "6f537d4ff486fec8",
       "title": "BYU defeat defending champs, will face Georgia in the Peach Bowl",
       "summary": "",
@@ -232,19 +364,6 @@
       "sport": "football",
       "teams": [
         "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6216ecda906b7ba9",
-      "title": "Weber State Wildcats vs. UC Santa Barbara Gauchos: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50824117/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T04:19:39Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
       ],
       "breaking": false
     },
@@ -337,71 +456,6 @@
       "sport": "football",
       "teams": [
         "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8529d7543b204adc",
-      "title": "How Tennessee fans spread Christmas cheer ahead of matchup vs. Iowa",
-      "summary": "ESPN's Holly Rowe joins The Paul Finebaum Show to discuss how Vols Nation is giving back to the community and getting fans from both sides excited for the matchup vs. the Hawkeyes.",
-      "url": "https://www.espn.com/video/clip/_/id/50821544/how-tennessee-fans-spread-christmas-cheer-ahead-matchup-vs-iowa",
-      "source": "ESPN",
-      "published_at": "2026-12-18T23:26:51Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4003413851d2e2e3",
-      "title": "Plowman touts Vols' CFP opportunity, shares special moment for Bishop",
-      "summary": "Tennessee Chancellor Donde Plowman exudes excitement as she expects a packed Rocky Top presence for the CFP opening round and shares a touching graduation moment for DeSean Bishop.",
-      "url": "https://www.espn.com/video/clip/_/id/50821421/plowman-touts-vols-cfp-opportunity-shares-special-moment-bishop",
-      "source": "ESPN",
-      "published_at": "2026-12-18T22:59:43Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3d8060dc4b3717aa",
-      "title": "Dave Pasch dissects Texas' CFP first round matchup against Boise State",
-      "summary": "ESPN's Pasch discusses offensive opportunities for the Longhorns before providing an update on QB Arch Manning and sharing the expected mindset from the Broncos.",
-      "url": "https://www.espn.com/video/clip/_/id/50821364/dave-pasch-dissects-texas-cfp-first-round-matchup-boise-state",
-      "source": "ESPN",
-      "published_at": "2026-12-18T22:50:54Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "7e497a6589bb3a65",
-      "title": "Morgan Wallen, Ashton Kutcher set charity wager for Iowa-Tennessee",
-      "summary": "Wallen and Kutcher have pledged $150,000 each, plus another $50K from the loser, inspired by a friendly bet between children's hospitals in Knoxville and Iowa City.",
-      "url": "https://www.espn.com/college-football/story/_/id/50820801/morgan-wallen-ashton-kutcher-wager-iowa-tennessee",
-      "source": "ESPN",
-      "published_at": "2026-12-18T22:29:26Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b61a21951db65b4a",
-      "title": "Matt Barrie says Vols are facing their biggest game in program history",
-      "summary": "Barrie joins The Paul Finebaum Show from Knoxville to break down why this CFP matchup against Iowa could be the biggest game in program history because it could open the door for a deep run.",
-      "url": "https://www.espn.com/video/clip/_/id/50821032/matt-barrie-says-vols-facing-their-biggest-game-program-history",
-      "source": "ESPN",
-      "published_at": "2026-12-18T21:55:38Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
       ],
       "breaking": false
     },
