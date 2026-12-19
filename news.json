@@ -1,11 +1,271 @@
 {
-  "updated_at": "2026-12-18T22:50:47.324021Z",
-  "checked_at": "2026-12-18T22:50:47.324021Z",
+  "updated_at": "2026-12-19T02:15:35.264075Z",
+  "checked_at": "2026-12-19T02:15:35.264075Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "ed16defb83612ae0",
+      "title": "Louisiana-Monroe hires Missouri offensive coordinator Chip Lindsey as coach",
+      "summary": "Louisiana-Monroe, which finished 2-10 this season, has hired Missouri offensive coordinator Chip Lindsey as its next head coach Friday, and the school will introduce him during a news conference Tuesday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50822558/louisiana-monroe-hires-chip-lindsey-new-coach",
+      "source": "ESPN",
+      "published_at": "2026-12-19T02:06:57Z",
+      "sport": "football",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "e8197844ad95811f",
+      "title": "South Dakota State Jackrabbits vs. Eastern Kentucky Colonels: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50822822/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T02:06:33Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "312913542832596b",
+      "title": "Delaware Valley Aggies vs. La Salle Explorers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50822817/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T02:06:10Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "515dd3d7abde7ec8",
+      "title": "Georgia St Panthers vs. Pittsburgh Panthers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50822811/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T02:05:40Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "56bdbb978e215aa2",
+      "title": "Cincinnati Bearcats vs. Alabama Crimson Tide: Full Highlights",
+      "summary": "Cincinnati Bearcats vs. Alabama Crimson Tide: Full Highlights 9x16",
+      "url": "https://www.espn.com/video/clip/_/id/50821954/full-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T01:53:36Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ebeafa67d5505084",
+      "title": "Grand Canyon Antelopes vs. Florida Gators: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50822498/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T01:42:31Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "059bad2d80d2e67c",
+      "title": "Toccoa Falls Eagles vs. Gardner-Webb Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50822320/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T01:26:52Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d7724289eb8fa9ef",
+      "title": "LSU guard Skyy Clark cleared to play after judge grants temporary injunction",
+      "summary": "LSU guard Skyy Clark was cleared to play Friday night against High Point after receiving a temporary injunction from a Louisiana judge days after an appeals court ruling declared him ineligible.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50822066/lsu-tigers-basketball-skyy-clark-cleared-play-judge-grants-temporary-injunction",
+      "source": "ESPN",
+      "published_at": "2026-12-19T01:23:50Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "34fc4e8863f0925b",
+      "title": "Missouri's Mark Mitchell Jr. (ankle) sits vs. Indiana after eligibility restored",
+      "summary": "Missouri basketball player Mark Mitchell Jr., who had his eligibility restored Friday, did not play against Indiana due to inflammation in his ankle.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50819570/judge-grants-tro-restores-mitchell-missouri-eligibility",
+      "source": "ESPN",
+      "published_at": "2026-12-19T01:13:35Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d6c487ff07e557d2",
+      "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
+      "summary": "A Texas appeals court denied an NCAA request for an emergency order, keeping Texas Tech QB Thomas Castellanos on track to play in the College Football Playoff.",
+      "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+      "source": "ESPN",
+      "published_at": "2026-12-19T00:58:16Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4a58b0c4e91f081e",
+      "title": "Judah Akers expresses excitement for Tennessee's matchup vs. Iowa",
+      "summary": "Frontman of Judah & the Lion Akers joins The Paul Finebaum Show to describe his anticipation for the battle against the Hawkeyes and what it means to host the first round of the CFP at Rocky Top.",
+      "url": "https://www.espn.com/video/clip/_/id/50821916/judah-akers-expresses-excitement-tennessee-matchup-vs-iowa",
+      "source": "ESPN",
+      "published_at": "2026-12-19T00:24:08Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1a20cd7ff28ef9be",
+      "title": "Keelon Russell, Alabama beat Cincinnati in Gasparilla Bowl",
+      "summary": "Keelon Russell passed for 263 yards and four touchdowns, Trae'shawn Brown ran for 112 yards and No. 13 Alabama beat Cincinnati 37-27 in the Gasparilla Bowl.",
+      "url": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl",
+      "source": "ESPN",
+      "published_at": "2026-12-19T00:23:19Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "017e342d4b331cd2",
+      "title": "Southern Indiana Screaming Eagles vs. Vanderbilt Commodores: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50821784/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T00:06:25Z",
+      "sport": "basketball",
+      "teams": [
+        "Vanderbilt"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0a41d7d8f4ceed50",
+      "title": "Keelon Russell says Alabama is home after winning Gasparilla Bowl",
+      "summary": "Russell discusses what his teammates mean to him, how they believed in him all season and says next year's Crimson Tide will be \"dominant.\"",
+      "url": "https://www.espn.com/video/clip/_/id/50821725/keelon-russell-says-alabama-home-winning-gasparilla-bowl",
+      "source": "ESPN",
+      "published_at": "2026-12-18T23:55:54Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4303660b275950fd",
+      "title": "Kalen DeBoer shouts out upperclassmen and Tide fans after bowl win",
+      "summary": "DeBoer explains the value of Alabama's upperclassmen leadership after getting the win over Cincinnati in the Gasparilla Bowl.",
+      "url": "https://www.espn.com/video/clip/_/id/50821659/kalen-deboer-shouts-upperclassmen-tide-fans-bowl-win",
+      "source": "ESPN",
+      "published_at": "2026-12-18T23:54:28Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3c73163a2beb43de",
+      "title": "Fowler anticipates Tennessee's CFP atmosphere, spotlights MacIntyre",
+      "summary": "ESPN's Chris Fowler emphasizes the significance of the Vols' hosting a College Football Playoff game and predicts an electric atmosphere as he highlights QB George MacIntyre.",
+      "url": "https://www.espn.com/video/clip/_/id/50821647/fowler-anticipates-tennessee-cfp-atmosphere-spotlights-macintyre",
+      "source": "ESPN",
+      "published_at": "2026-12-18T23:45:32Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9f8f7ce1d7972d1c",
+      "title": "Evaluating Texas' keys to success ahead of matchup vs. Boise State",
+      "summary": "Chris Doering and Benjamin Watson join The Paul Finebaum Show to emphasize why the 5-seed Longhorns must be able to consistently run the ball to beat the 12-seed Broncos.",
+      "url": "https://www.espn.com/video/clip/_/id/50821643/evaluating-texas-keys-success-ahead-matchup-vs-boise-state",
+      "source": "ESPN",
+      "published_at": "2026-12-18T23:44:59Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "8529d7543b204adc",
+      "title": "How Tennessee fans spread Christmas cheer ahead of matchup vs. Iowa",
+      "summary": "ESPN's Holly Rowe joins The Paul Finebaum Show to discuss how Vols Nation is giving back to the community and getting fans from both sides excited for the matchup vs. the Hawkeyes.",
+      "url": "https://www.espn.com/video/clip/_/id/50821544/how-tennessee-fans-spread-christmas-cheer-ahead-matchup-vs-iowa",
+      "source": "ESPN",
+      "published_at": "2026-12-18T23:26:51Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4003413851d2e2e3",
+      "title": "Plowman touts Vols' CFP opportunity, shares special moment for Bishop",
+      "summary": "Tennessee Chancellor Donde Plowman exudes excitement as she expects a packed Rocky Top presence for the CFP opening round and shares a touching graduation moment for DeSean Bishop.",
+      "url": "https://www.espn.com/video/clip/_/id/50821421/plowman-touts-vols-cfp-opportunity-shares-special-moment-bishop",
+      "source": "ESPN",
+      "published_at": "2026-12-18T22:59:43Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3d8060dc4b3717aa",
+      "title": "Dave Pasch dissects Texas' CFP first round matchup against Boise State",
+      "summary": "ESPN's Pasch discusses offensive opportunities for the Longhorns before providing an update on QB Arch Manning and sharing the expected mindset from the Broncos.",
+      "url": "https://www.espn.com/video/clip/_/id/50821364/dave-pasch-dissects-texas-cfp-first-round-matchup-boise-state",
+      "source": "ESPN",
+      "published_at": "2026-12-18T22:50:54Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
     {
       "id": "7e497a6589bb3a65",
       "title": "Morgan Wallen, Ashton Kutcher set charity wager for Iowa-Tennessee",
@@ -16,19 +276,6 @@
       "sport": "football",
       "teams": [
         "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "34fc4e8863f0925b",
-      "title": "Missouri's Mark Mitchell (ankle) out vs. Indiana after eligibility restored",
-      "summary": "Missouri basketball player Mark Mitchell Jr., who had his eligibility restored Friday, will not play against Indiana due to inflammation in his ankle.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50819570/judge-grants-tro-restores-mitchell-missouri-eligibility",
-      "source": "ESPN",
-      "published_at": "2026-12-18T22:26:11Z",
-      "sport": "basketball",
-      "teams": [
-        "Missouri"
       ],
       "breaking": false
     },
@@ -52,19 +299,6 @@
       "url": "https://www.espn.com/video/clip/_/id/50820849/dari-nowkhah-gives-updates-austin-manning-longhorns",
       "source": "ESPN",
       "published_at": "2026-12-18T21:33:49Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d6c487ff07e557d2",
-      "title": "NCAA files emergency appeal to keep QB Thomas Castellanos off field vs. Miami",
-      "summary": "The NCAA is asking a Texas appeals court for an emergency order to prevent Texas Tech quarterback Thomas Castellanos from playing in this weekend's College Football Playoff.",
-      "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-      "source": "ESPN",
-      "published_at": "2026-12-18T21:28:13Z",
       "sport": "football",
       "teams": [
         "Texas"
@@ -164,19 +398,6 @@
       "breaking": false
     },
     {
-      "id": "fb9902aed33013b6",
-      "title": "Judge grants TRO to Texas Tech's Thomas Castellanos, clearing QB to play in CFP",
-      "summary": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
-      "source": "ESPN",
-      "published_at": "2026-12-18T14:27:19Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
       "id": "0d14f88a2d277684",
       "title": "Inside Missouri’s December gauntlet in men’s college basketball",
       "summary": "The Missouri Tigers have had a challenging schedule, with more ranked teams a head. The question remains, can the Tigers grab a ranked win and turn it around?",
@@ -227,46 +448,6 @@
         "Georgia",
         "Tennessee",
         "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4e42b9c45dcba120",
-      "title": "What does No. 13 Bama have to do well vs. Cincinnati?",
-      "summary": "Facing off against the Bearcats in the Gasparilla Bowl, SEC Now's Matt Stinchcomb details how depth will be important for the Crimson Tide along with other keys to get the win.",
-      "url": "https://www.espn.com/video/clip/_/id/50813451/what-does-no-13-bama-do-well-vs-cincinnati",
-      "source": "ESPN",
-      "published_at": "2026-12-18T00:36:18Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f16214dcb04c0c2b",
-      "title": "Texas Tech QB Thomas Castellanos files lawsuit vs. NCAA, seeks CFP eligibility",
-      "summary": "Texas Tech QB Thomas Castellanos filed a lawsuit in Texas against the NCAA in an effort to regain his eligibility in time for Saturday's CFP game vs. Miami.",
-      "url": "https://www.espn.com/college-football/story/_/id/50811492/texas-tech-qb-thomas-castellanos-files-civil-suit-vs-ncaa",
-      "source": "ESPN",
-      "published_at": "2026-12-17T23:04:34Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "04de86338e3c4b83",
-      "title": "Kiffin says Leavitt will be LSU's QB in bowl game, names OCs",
-      "summary": "Lane Kiffin said he has named LSU assistant Joe Cox and former Ole Miss assistant Joe Judge as co-offensive coordinators.",
-      "url": "https://www.espn.com/college-football/story/_/id/50812689/kiffin-says-leavitt-lsu-qb-bowl-game-names-ocs",
-      "source": "ESPN",
-      "published_at": "2026-12-17T22:48:39Z",
-      "sport": "football",
-      "teams": [
-        "LSU",
-        "Ole Miss"
       ],
       "breaking": false
     },
