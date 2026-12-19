@@ -1,11 +1,111 @@
 {
-  "updated_at": "2026-12-19T14:14:59.993409Z",
-  "checked_at": "2026-12-19T14:14:59.993409Z",
+  "updated_at": "2026-12-19T18:29:08.121649Z",
+  "checked_at": "2026-12-19T18:29:08.121649Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "1a20cd7ff28ef9be",
+      "title": "Keelon Russell, Alabama beat Cincinnati in Gasparilla Bowl",
+      "summary": "Keelon Russell passed for 263 yards and four touchdowns, Trae'shawn Brown ran for 112 yards, and No. 13 Alabama beat Cincinnati 37-27 in the Gasparilla Bowl.",
+      "url": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl",
+      "source": "ESPN",
+      "published_at": "2026-12-19T17:57:04Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "7f84836cb43398e3",
+      "title": "The heart and soul behind Tennessee's fight: William Inge",
+      "summary": "When a crisis alters the season for Inge, SEC Network's Marty Smith examines how Tennessee rallies for \"the heart and soul\" of the Volunteers' defense.",
+      "url": "https://www.espn.com/video/clip/_/id/50827875/william-inge",
+      "source": "ESPN",
+      "published_at": "2026-12-19T16:56:46Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a4fb9839c8ba8912",
+      "title": "Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas",
+      "summary": "With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if he went pro.",
+      "url": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
+      "source": "ESPN",
+      "published_at": "2026-12-19T16:46:13Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3d360366bd0c72b6",
+      "title": "Do not sleep on these SEC studs ready to take over the CFP",
+      "summary": "Shane Beamer, Tim Tebow, Roman Harper and Chase Daniel each select a player flying under the radar in the first round of the CFP who could make a significant impact.",
+      "url": "https://www.espn.com/video/clip/_/id/50827601/do-not-sleep-sec-studs-ready-take-cfp",
+      "source": "ESPN",
+      "published_at": "2026-12-19T16:25:36Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "6a01574e7bba7080",
+      "title": "Tennessee's Josh Heupel nails crossbar for $150K donation to charity",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50827384/tennessee-josh-heupel-nails-crossbar-150k-donation-charity",
+      "source": "ESPN",
+      "published_at": "2026-12-19T16:21:09Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5b695c237f6584c3",
+      "title": "Pat McAfee gifts young Tennessee fan CFP tickets on 'College GameDay'",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50827620/pat-mcafee-gifts-young-tennessee-fan-cfp-tickets-college-gameday",
+      "source": "ESPN",
+      "published_at": "2026-12-19T16:20:11Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "275446d0f9e2a311",
+      "title": "Greg Sankey explains the opportunity the SEC has in CFP",
+      "summary": "With three teams from the conference in the College Football Playoff, SEC Commissioner Greg Sankey joins SEC Nation and describes the opportunity the SEC has to compete.",
+      "url": "https://www.espn.com/video/clip/_/id/50827228/greg-sankey-explains-opportunity-sec-cfp",
+      "source": "ESPN",
+      "published_at": "2026-12-19T16:05:17Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "dae8b5075ce5c874",
+      "title": "Shane Beamer discusses navigating the college football landscape",
+      "summary": "With LaNorris Sellers returning for a fifth year at South Carolina, Beamer explains on Marty & McGee the importance of staying flexible as a head coach.",
+      "url": "https://www.espn.com/video/clip/_/id/50827043/shane-beamer-discusses-navigating-college-football-landscape",
+      "source": "ESPN",
+      "published_at": "2026-12-19T14:27:31Z",
+      "sport": "football",
+      "teams": [
+        "South Carolina"
+      ],
+      "breaking": false
+    },
     {
       "id": "a3d35c0b2fd46dbc",
       "title": "Source: TCU finalizing hire of ex-Alabama OC Ryan Grubb",
@@ -47,19 +147,6 @@
       "breaking": false
     },
     {
-      "id": "d6c487ff07e557d2",
-      "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
-      "summary": "A Texas appeals court denied an NCAA request for an emergency order, keeping Texas Tech QB Thomas Castellanos on track to play in the College Football Playoff.",
-      "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-      "source": "ESPN",
-      "published_at": "2026-12-19T13:34:38Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
       "id": "ed16defb83612ae0",
       "title": "Louisiana Monroe hires Missouri offensive coordinator Chip Lindsey as coach",
       "summary": "Louisiana Monroe, which finished 2-10 this season, has hired Missouri offensive coordinator Chip Lindsey as its next head coach Friday, and the school will introduce him during a news conference Tuesday.",
@@ -69,19 +156,6 @@
       "sport": "football",
       "teams": [
         "Missouri"
-      ],
-      "breaking": true
-    },
-    {
-      "id": "1a20cd7ff28ef9be",
-      "title": "Keelon Russell, Alabama beat Cincinnati in Gasparilla Bowl",
-      "summary": "Keelon Russell passed for 263 yards and four touchdowns, Trae'shawn Brown ran for 112 yards and No. 13 Alabama beat Cincinnati 37-27 in the Gasparilla Bowl.",
-      "url": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl",
-      "source": "ESPN",
-      "published_at": "2026-12-19T05:09:09Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
       ],
       "breaking": false
     },
@@ -325,45 +399,6 @@
       "url": "https://www.espn.com/video/clip/_/id/50821032/matt-barrie-says-vols-facing-their-biggest-game-program-history",
       "source": "ESPN",
       "published_at": "2026-12-18T21:55:38Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c251cf7066d4b2da",
-      "title": "Dari Nowkhah gives updates from Austin on Manning and Longhorns",
-      "summary": "SEC Network's Nowkhah joins The Paul Finebaum Show from Texas to discuss the atmosphere around the CFP matchup with Boise State and Arch Manning's future.",
-      "url": "https://www.espn.com/video/clip/_/id/50820849/dari-nowkhah-gives-updates-austin-manning-longhorns",
-      "source": "ESPN",
-      "published_at": "2026-12-18T21:33:49Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b274cbc467824efd",
-      "title": "How Vols' Heupel can scheme up a successful gameplan for MacIntyre",
-      "summary": "SEC Network's Chase Daniel and Roman Harper join The Paul Finebaum Show to break down how Josh Heupel will have to use quarterback George MacIntyre to attack the Iowa defense.",
-      "url": "https://www.espn.com/video/clip/_/id/50820765/how-vols-heupel-scheme-successful-gameplan-macintyre",
-      "source": "ESPN",
-      "published_at": "2026-12-18T21:21:42Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "17428b745ad1531a",
-      "title": "Tim Tebow analyzes differences in Tennessee and Iowa's physical styles",
-      "summary": "Tebow joins The Paul Finebaum Show in Knoxville to discuss how the No. 6 Vols and No. 11 Hawkeyes are two teams that have similar keys to success but execute in different ways.",
-      "url": "https://www.espn.com/video/clip/_/id/50820496/tim-tebow-analyzes-differences-tennessee-iowa-physical-styles",
-      "source": "ESPN",
-      "published_at": "2026-12-18T20:46:52Z",
       "sport": "football",
       "teams": [
         "Tennessee"
