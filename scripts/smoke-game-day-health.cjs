@@ -1,6 +1,6 @@
 "use strict";
 const assert=require("node:assert/strict"),fs=require("node:fs");
-const {evaluate,publicConfig}=require("./check-football-health.cjs");
+const {evaluate,publicConfig,unreachableReport}=require("./check-football-health.cjs");
 const reference=Date.parse("2026-10-10T18:00:00Z");
 const fresh=()=>Array.from({length:120},(_,i)=>({
  id:"2026-week-"+(i+1),away_code:"ALA",home_code:"TENN",
@@ -31,6 +31,12 @@ const cfg=publicConfig(file);assert.match(cfg.url,/supabase/);assert.match(cfg.k
 const flow=fs.readFileSync(".github/workflows/football-health.yml","utf8");
 assert.ok(flow.includes("issues: write"));assert.ok(flow.includes("gh issue create"));
 assert.ok(flow.includes("gh issue close"));assert.ok(flow.includes("*/15 * * * 4,5,6,0"));
+const down=unreachableReport("fetch failed");
+assert.equal(down.ok,false,"unreachable database is never reported healthy");
+assert.equal(down.reachable,false);assert.match(down.issues[0],/unreachable/);
+assert.notEqual(evaluate(fresh(),reference).reachable,false,"a reachable read is not marked unreachable");
+assert.ok(flow.includes("not posting again"),"paused database does not repeat the alert every run");
+assert.ok(flow.includes("steps.state.outputs.reachable != 'false'"),"paused database does not turn every run red");
 const script=fs.readFileSync("supabase/functions/sec-scores/index.ts","utf8");
 assert.ok(script.includes('if(name.includes("cancel"))return "canceled";'));
 assert.ok(script.includes('if(name.includes("postpon"))return "postponed";'));
