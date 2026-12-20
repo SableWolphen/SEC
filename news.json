@@ -1,34 +1,297 @@
 {
-  "updated_at": "2026-12-19T22:13:24.135581Z",
-  "checked_at": "2026-12-19T22:13:24.135581Z",
+  "updated_at": "2026-12-20T01:02:54.921247Z",
+  "checked_at": "2026-12-20T01:02:54.921247Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "179276f25fb7ae7b",
-      "title": "Georgia Southern Eagles vs. Arkansas St Red Wolves: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50830796/game-highlights",
+      "id": "31fe9d71df92558e",
+      "title": "Wingo praises Texas' offensive execution, Manning's toughness",
+      "summary": "Ryan Wingo points to the 5-seed Longhorn's offensive execution as the reason for an efficient passing game as he says QB Arch Manning is \"one of the toughest guys he knows.\"",
+      "url": "https://www.espn.com/video/clip/_/id/50832697/wingo-praises-texas-offensive-execution-manning-toughness",
       "source": "ESPN",
-      "published_at": "2026-12-19T22:06:00Z",
+      "published_at": "2026-12-20T01:01:20Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "22ac59d749dd8f79",
+      "title": "Michigan State Spartans vs Gonzaga Bulldog: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50832690/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T01:01:15Z",
       "sport": "basketball",
       "teams": [
-        "Arkansas"
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e2ad93c7a22a7910",
+      "title": "Steve Sarkisian recounts first round significance, looks to Rose Bowl",
+      "summary": "Though Sarkisian was not pleased with Texas' second half, he relished the chance to develop the Longhorns' depth and play in a great atmosphere as he shifts focus to the Rose Bowl.",
+      "url": "https://www.espn.com/video/clip/_/id/50832653/steve-sarkisian-recounts-first-round-significance-looks-rose-bowl",
+      "source": "ESPN",
+      "published_at": "2026-12-20T01:00:31Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "39cb2f772a953b20",
+      "title": "Kentucky keeps 'building,' tops North Carolina at MSG for fifth straight win",
+      "summary": "Malachi Moreno left the floor to a standing ovation at Madison Square Garden on Saturday night after he helped Kentucky author an impressive 105-74 victory over North Carolina at Madison Square Garden in New…",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50832333/malachi-moreno-leads-kentucky-rout-north-carolina-msg",
+      "source": "ESPN",
+      "published_at": "2026-12-20T00:53:15Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "544c2a83905d83bc",
+      "title": "Gonzaga Bulldogs vs. Michigan State Spartans: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50832539/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T00:45:55Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c0e8570acef76794",
+      "title": "Manning, Wingo lead Texas to first-round CFP win over Boise St.",
+      "summary": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on Saturday in the first round of the College Football Playoff.",
+      "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-wingo-lead-texas-first-round-cfp-win-boise-st",
+      "source": "ESPN",
+      "published_at": "2026-12-20T00:44:47Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
       ],
       "breaking": false
     },
     {
       "id": "f651459f0b14fb19",
-      "title": "Iowa moves on in CFP after late drop dooms Tennessee",
+      "title": "Iowa moves on in CFP after emotional, thrilling win over Tennessee",
       "summary": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
       "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
       "source": "ESPN",
-      "published_at": "2026-12-19T22:00:04Z",
+      "published_at": "2026-12-20T00:38:45Z",
       "sport": "football",
       "teams": [
         "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "eb188998f12e34bb",
+      "title": "Southeast Missouri State Redhawks vs. Lipscomb Bisons: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50832400/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T00:30:33Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "856defda32895307",
+      "title": "Vols back WR Staley after crucial drop in CFP loss to Iowa",
+      "summary": "Vols players and coaches came to the defense of receiver Braylon Staley, who dropped a go-ahead touchdown pass with one minute left in Iowa's 25-24 win over Tennessee.",
+      "url": "https://www.espn.com/college-football/story/_/id/50831842/vols-back-wr-staley-crucial-drop-cfp-loss-iowa",
+      "source": "ESPN",
+      "published_at": "2026-12-20T00:26:00Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9308a557e324110d",
+      "title": "Texas cruises past Boise State to advance and play Wake Forest",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50832352/texas-cruises-boise-state-advance-play-wake-forest",
+      "source": "ESPN",
+      "published_at": "2026-12-20T00:25:17Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "335aa07b1fa6582d",
+      "title": "Wofford Terriers vs. Samford Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50832317/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T00:16:01Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "39801c4d57e53d73",
+      "title": "Morehead State Eagles vs. UNC Asheville Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50832111/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T23:55:09Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "788b238b9f589a4d",
+      "title": "Lamar Cardinals vs. Texas A&M-CC Islanders: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50832063/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T23:51:28Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "33fc7019e0a5adff",
+      "title": "Alabama A&M Bulldogs vs. Tennessee State Tigers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50831902/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T23:35:35Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
+        "Georgia",
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6fc09cc4e929c837",
+      "title": "LSU New Orleans Privateers vs. Houston Christian: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50831832/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T23:31:56Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "cc9cf3bb2cb2dd78",
+      "title": "Iowa trolls Tennessee after College Football Playoff win in Knoxville",
+      "summary": "The Hawkeyes got a win on the field Saturday, and got their licks in on social media afterward to boot.",
+      "url": "https://www.espn.com/college-football/story/_/id/50831190/iowa-tennessee-college-football-playoff-troll",
+      "source": "ESPN",
+      "published_at": "2026-12-19T23:24:20Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f71a8b791892d65d",
+      "title": "Wisconsin Badgers vs. Auburn Tigers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50831678/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T23:20:21Z",
+      "sport": "basketball",
+      "teams": [
+        "Auburn"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0355bdce0aa5040a",
+      "title": "Boise State quarterback Maddux Madsen injured in first half against Texas",
+      "summary": "Boise State quarterback Maddux Madsen, a fifth-year senior who threw for 2,847 yards and 21 touchdowns this year, suffered an apparent head injury in the Broncos' College Football Playoff game at Texas on Saturday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50831216/boise-state-quarterback-maddux-madsen-injured-texas",
+      "source": "ESPN",
+      "published_at": "2026-12-19T23:20:11Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "e4e6bdabb4dc785c",
+      "title": "Queens NC Royals vs. North Alabama Lions: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50831654/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T23:19:50Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b285643c2eefc3a7",
+      "title": "Josh Hubbard elaborates on Mississippi State's efficiency vs. VCU",
+      "summary": "Hubbard reflects on his 34-point performance as he discusses how the Bulldogs remained resilient throughout both halves to hold off the Rams and seal the win.",
+      "url": "https://www.espn.com/video/clip/_/id/50831642/josh-hubbard-elaborates-mississippi-state-efficiency-vs-vcu",
+      "source": "ESPN",
+      "published_at": "2026-12-19T23:18:42Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia",
+        "Mississippi State"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "651a75296aae1fee",
+      "title": "Appalachian St Mountaineers vs. Louisiana Tech Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50831604/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T23:14:22Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c4fc823d70750f78",
+      "title": "St. Joseph's Brooklyn Bears vs. Yale Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50831374/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-19T22:55:41Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
       ],
       "breaking": false
     },
@@ -42,46 +305,6 @@
       "sport": "football",
       "teams": [
         "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "7fda8aae71afa105",
-      "title": "Abilene Christian Wildcats vs. Stetson Hatters: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50830235/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T21:20:33Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "218b6fc69802f7a5",
-      "title": "Tarleton Texans vs. Florida Gulf Coast Eagles: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50830172/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T21:13:47Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "50c60fc76972c17b",
-      "title": "West Florida Argonauts vs. West Georgia Wolves: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50830160/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T21:12:35Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida",
-        "Georgia"
       ],
       "breaking": false
     },
@@ -112,33 +335,6 @@
       "breaking": false
     },
     {
-      "id": "1c9fab958b90217d",
-      "title": "2026 College Football Playoff first round: What's next for Tennessee?",
-      "summary": "Our college football experts take a look at what's next for Tennessee and Indiana.",
-      "url": "https://www.espn.com/college-football/story/_/id/50822557/2026-college-football-playoff-first-round-elimination-teams",
-      "source": "ESPN",
-      "published_at": "2026-12-19T20:51:51Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8fc97ddc3652966b",
-      "title": "Tennessee Tech Golden Eagles vs. The Citadel Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50829595/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T20:19:41Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia",
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
       "id": "ed16defb83612ae0",
       "title": "Louisiana Monroe hires Missouri offensive coordinator Chip Lindsey as coach",
       "summary": "Louisiana Monroe, which finished 2-10 this season, has hired Missouri offensive coordinator Chip Lindsey as its next head coach.",
@@ -148,19 +344,6 @@
       "sport": "football",
       "teams": [
         "Missouri"
-      ],
-      "breaking": true
-    },
-    {
-      "id": "1a20cd7ff28ef9be",
-      "title": "Keelon Russell, Alabama beat Cincinnati in Gasparilla Bowl",
-      "summary": "Keelon Russell passed for 263 yards and four touchdowns, Trae'shawn Brown ran for 112 yards, and No. 13 Alabama beat Cincinnati 37-27 in the Gasparilla Bowl.",
-      "url": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl",
-      "source": "ESPN",
-      "published_at": "2026-12-19T17:57:04Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
       ],
       "breaking": false
     },
@@ -391,71 +574,6 @@
       "sport": "football",
       "teams": [
         "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4a58b0c4e91f081e",
-      "title": "Judah Akers expresses excitement for Tennessee's matchup vs. Iowa",
-      "summary": "Frontman of Judah & the Lion Akers joins The Paul Finebaum Show to describe his anticipation for the battle against the Hawkeyes and what it means to host the first round of the CFP at Rocky Top.",
-      "url": "https://www.espn.com/video/clip/_/id/50821916/judah-akers-expresses-excitement-tennessee-matchup-vs-iowa",
-      "source": "ESPN",
-      "published_at": "2026-12-19T00:24:08Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0a41d7d8f4ceed50",
-      "title": "Keelon Russell says Alabama is home after winning Gasparilla Bowl",
-      "summary": "Russell discusses what his teammates mean to him, how they believed in him all season and says next year's Crimson Tide will be \"dominant.\"",
-      "url": "https://www.espn.com/video/clip/_/id/50821725/keelon-russell-says-alabama-home-winning-gasparilla-bowl",
-      "source": "ESPN",
-      "published_at": "2026-12-18T23:55:54Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4303660b275950fd",
-      "title": "Kalen DeBoer shouts out upperclassmen and Tide fans after bowl win",
-      "summary": "DeBoer explains the value of Alabama's upperclassmen leadership after getting the win over Cincinnati in the Gasparilla Bowl.",
-      "url": "https://www.espn.com/video/clip/_/id/50821659/kalen-deboer-shouts-upperclassmen-tide-fans-bowl-win",
-      "source": "ESPN",
-      "published_at": "2026-12-18T23:54:28Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3c73163a2beb43de",
-      "title": "Fowler anticipates Tennessee's CFP atmosphere, spotlights MacIntyre",
-      "summary": "ESPN's Chris Fowler emphasizes the significance of the Vols' hosting a College Football Playoff game and predicts an electric atmosphere as he highlights QB George MacIntyre.",
-      "url": "https://www.espn.com/video/clip/_/id/50821647/fowler-anticipates-tennessee-cfp-atmosphere-spotlights-macintyre",
-      "source": "ESPN",
-      "published_at": "2026-12-18T23:45:32Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9f8f7ce1d7972d1c",
-      "title": "Evaluating Texas' keys to success ahead of matchup vs. Boise State",
-      "summary": "Chris Doering and Benjamin Watson join The Paul Finebaum Show to emphasize why the 5-seed Longhorns must be able to consistently run the ball to beat the 12-seed Broncos.",
-      "url": "https://www.espn.com/video/clip/_/id/50821643/evaluating-texas-keys-success-ahead-matchup-vs-boise-state",
-      "source": "ESPN",
-      "published_at": "2026-12-18T23:44:59Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     },
