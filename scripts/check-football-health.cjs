@@ -44,19 +44,44 @@ function publicConfig(content){
  if(!url||!key)throw Error("Only the existing public browser configuration is supported");
  return {url:url[1],key:key[1]};
 }
+// When the database itself can't be reached (for example the Supabase project is
+// paused), no game can be judged. Report that once as its own state, so the
+// workflow can keep a single open alert instead of repeating it every run.
+function unreachableReport(reason){
+ return {ok:false,reachable:false,
+   issues:["Football score database unreachable: "+String(reason||"no response").slice(0,120)],
+   checked:0};
+}
+function writeStatus(report){
+ fs.writeFileSync(path.resolve(process.env.GITHUB_WORKSPACE||".","football-health-status.json"),
+   JSON.stringify({...report,checked_at:new Date().toISOString()},null,2)+"\n");
+}
 async function run(){
  const {url,key}=publicConfig(fs.readFileSync(path.resolve(__dirname,"../config.js"),"utf8"));
  const cols="id,kickoff_at,game_status,away_code,home_code,away_score,home_score,winner,score_updated_at";
  const query=new URLSearchParams({select:cols,order:"kickoff_at.asc",limit:"500"});
- const response=await fetch(url+"/rest/v1/sec_games?"+query.toString(),{
-   headers:{apikey:key,Accept:"application/json"},
-   signal:AbortSignal.timeout(20000)
- });
- if(!response.ok)throw Error("Public football score read unavailable (HTTP "+response.status+")");
+ let response;
+ try{
+  response=await fetch(url+"/rest/v1/sec_games?"+query.toString(),{
+    headers:{apikey:key,Accept:"application/json"},
+    signal:AbortSignal.timeout(20000)
+  });
+ }catch(err){
+  const report=unreachableReport(err&&err.message);
+  writeStatus(report);console.log(JSON.stringify(report,null,2));
+  process.exitCode=1;return;
+ }
+ if(!response.ok){
+  // 5xx (including Supabase's paused-project answers) means the service is down,
+  // not that a game is wrong. A 4xx is a real setup problem and stays loud.
+  const report=response.status>=500?unreachableReport("HTTP "+response.status):
+    {ok:false,issues:["Public football score read refused (HTTP "+response.status+")"],checked:0};
+  writeStatus(report);console.log(JSON.stringify(report,null,2));
+  process.exitCode=1;return;
+ }
  const data=await response.json();
  const report=evaluate(data);
- fs.writeFileSync(path.resolve(process.env.GITHUB_WORKSPACE||".","football-health-status.json"),
-   JSON.stringify({...report,checked_at:new Date().toISOString()},null,2)+"\n");
+ writeStatus(report);
  console.log(JSON.stringify(report,null,2));
  if(!report.ok)process.exitCode=1;
 }
@@ -64,4 +89,4 @@ if(require.main===module)run().catch(err=>{
  console.error("Football game-day data check failed:",err.message);
  process.exitCode=1;
 });
-module.exports={evaluate,publicConfig};
+module.exports={evaluate,publicConfig,unreachableReport};

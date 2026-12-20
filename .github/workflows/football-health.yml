@@ -23,16 +23,41 @@ jobs:
         id: verify
         continue-on-error: true
         run: node scripts/check-football-health.cjs
+      - name: Tell an unreachable database apart from a bad score
+        id: state
+        if: always()
+        run: |
+          if [ -f football-health-status.json ] && node -e 'process.exit(require("./football-health-status.json").reachable===false?0:1)'; then
+            echo "reachable=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "reachable=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Report problems to one reusable GitHub issue
         if: steps.verify.outcome == 'failure' || steps.verify.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
           CHECK_RESULT: ${{ steps.verify.outcome }}
+          REACHABLE: ${{ steps.state.outputs.reachable }}
         run: |
           set -euo pipefail
           TITLE="SEC football score feed alert"
           ISSUE="$(gh issue list -R "$GITHUB_REPOSITORY" --state open --limit 100 --json number,title --jq '.[] | select(.title == "SEC football score feed alert") | .number' | head -n 1)"
-          if [ "$CHECK_RESULT" = "failure" ]; then
+          if [ "$CHECK_RESULT" = "failure" ] && [ "$REACHABLE" = "false" ]; then
+            # The database is down or paused on purpose. Open one alert, then stay
+            # quiet until it is reachable again (the success path closes it).
+            if [ -z "$ISSUE" ]; then
+              {
+                echo "The SEC football score database could not be reached, so no games were checked."
+                echo
+                echo "If the Supabase project is paused on purpose, this alert stays open quietly and closes by itself once the database is back."
+                echo
+                echo "Run: https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+              } > /tmp/sec-health-issue.md
+              gh issue create -R "$GITHUB_REPOSITORY" --title "$TITLE" --body-file /tmp/sec-health-issue.md
+            else
+              echo "Database unreachable and alert #$ISSUE is already open; not posting again."
+            fi
+          elif [ "$CHECK_RESULT" = "failure" ]; then
             {
               echo "Automatic SEC football score health check found an issue."
               echo
@@ -58,5 +83,5 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
       - name: Fail when a score issue was detected
-        if: steps.verify.outcome == 'failure'
+        if: steps.verify.outcome == 'failure' && steps.state.outputs.reachable != 'false'
         run: exit 1
