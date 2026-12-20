@@ -1,11 +1,103 @@
 {
-  "updated_at": "2026-12-20T18:29:34.532678Z",
-  "checked_at": "2026-12-20T18:29:34.532678Z",
+  "updated_at": "2026-12-20T22:28:11.031162Z",
+  "checked_at": "2026-12-20T22:28:11.031162Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "a8d1957332e9cb3b",
+      "title": "Marcus Millender on Georgia's second-half momentum shift vs. Gardner-Webb",
+      "summary": "Millender recaps his 20-point performance and efficient shooting as he discusses how the Bulldogs were able to shift gears in the second half to defeat the Runnin' Bulldogs.",
+      "url": "https://www.espn.com/video/clip/_/id/50841338/marcus-millender-georgia-second-half-momentum-shift-vs-gardner-webb",
+      "source": "ESPN",
+      "published_at": "2026-12-20T22:01:42Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "cdacd5e86b7f83d2",
+      "title": "Gardner-Webb Bulldogs vs. Georgia Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50840559/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T21:02:32Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "8d832259989f5ecf",
+      "title": "Delaware Blue Hens vs. Bryant Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50840303/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T20:45:23Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "18cf1339ec5cd0ca",
+      "title": "Northwestern Wildcats vs. Oklahoma State Cowboys: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50839677/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T20:10:07Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "78524a171373e190",
+      "title": "Manhattan Jaspers vs. New Hampshire Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50839606/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T20:02:17Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e2ad93c7a22a7910",
+      "title": "Steve Sarkisian recounts first-round significance, looks to Rose Bowl",
+      "summary": "Though Sarkisian was not pleased with Texas' second half, he relished the chance to develop the Longhorns' depth and play in a great atmosphere as he shifts focus to the Rose Bowl.",
+      "url": "https://www.espn.com/video/clip/_/id/50832653/steve-sarkisian-recounts-first-round-significance-looks-rose-bowl",
+      "source": "ESPN",
+      "published_at": "2026-12-20T19:39:02Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "099ea9bbbcc93351",
+      "title": "Looking ahead to the action in store for New Year's Day Bowl games",
+      "summary": "The SEC Football Final crew explain their excitement for the bowl games that will highlight New Year's Day as Georgia and Texas are set to represent the SEC.",
+      "url": "https://www.espn.com/video/clip/_/id/50834147/looking-ahead-action-store-new-year-day-bowl-games",
+      "source": "ESPN",
+      "published_at": "2026-12-20T19:38:09Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
     {
       "id": "1d924c2f4c6ef3e2",
       "title": "Georgia, Notre Dame, Texas, Miami favored in CFP quarterfinals",
@@ -99,20 +191,6 @@
       "breaking": false
     },
     {
-      "id": "d71c2910fbe61881",
-      "title": "Looking ahead to the action in store for New Years Day Bowl games",
-      "summary": "The SEC Football Final crew explain their excitement for the bowl games that will highlight New Years Day as Georgia and Texas are set to represent the SEC.",
-      "url": "https://www.espn.com/video/clip/_/id/50834147/looking-ahead-action-store-new-years-day-bowl-games",
-      "source": "ESPN",
-      "published_at": "2026-12-20T03:22:44Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
       "id": "5b49a30317214d02",
       "title": "Steve Sarkisian highlights need to reset ahead of postseason",
       "summary": "Sarkisian recalls allowing a reset break for the No. 5 Longhorns after the SEC Championship game to fuel a level approach to the CFP as he reflects on the first round positives.",
@@ -174,19 +252,6 @@
       "sport": "football",
       "teams": [
         "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e2ad93c7a22a7910",
-      "title": "Steve Sarkisian recounts first round significance, looks to Rose Bowl",
-      "summary": "Though Sarkisian was not pleased with Texas' second half, he relished the chance to develop the Longhorns' depth and play in a great atmosphere as he shifts focus to the Rose Bowl.",
-      "url": "https://www.espn.com/video/clip/_/id/50832653/steve-sarkisian-recounts-first-round-significance-looks-rose-bowl",
-      "source": "ESPN",
-      "published_at": "2026-12-20T01:08:03Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     },
