@@ -1,11 +1,38 @@
 {
-  "updated_at": "2026-12-20T13:26:00.933819Z",
-  "checked_at": "2026-12-20T13:26:00.933819Z",
+  "updated_at": "2026-12-20T18:29:34.532678Z",
+  "checked_at": "2026-12-20T18:29:34.532678Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "1d924c2f4c6ef3e2",
+      "title": "Georgia, Notre Dame, Texas, Miami favored in CFP quarterfinals",
+      "summary": "Georgia and Notre Dame are favored in CFP quarterfinals along with lower-seeded Texas and Miami, which won first-round matchups Saturday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50838316/georgia-notre-dame-texas-miami-favored-cfp-quarters",
+      "source": "ESPN",
+      "published_at": "2026-12-20T18:00:46Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1eaa1b9d44ebbfe3",
+      "title": "Quinn Ewers: College football career, stats, highlights, records",
+      "summary": "Here's what you need to know about quarterback Quinn Ewers' college career at Ohio State and Texas.",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-20/quinn-ewers-college-football-career-stats-highlights-records",
+      "source": "NCAA",
+      "published_at": "2026-12-20T16:01:38Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
     {
       "id": "f651459f0b14fb19",
       "title": "Iowa moves on in CFP after emotional, thrilling win over Tennessee",
@@ -300,70 +327,6 @@
       "published_at": "2026-12-19T16:20:11Z",
       "sport": "football",
       "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "275446d0f9e2a311",
-      "title": "Greg Sankey explains the opportunity the SEC has in CFP",
-      "summary": "With three teams from the conference in the College Football Playoff, SEC Commissioner Greg Sankey joins SEC Nation and describes the opportunity the SEC has to compete.",
-      "url": "https://www.espn.com/video/clip/_/id/50827228/greg-sankey-explains-opportunity-sec-cfp",
-      "source": "ESPN",
-      "published_at": "2026-12-19T16:05:17Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "dae8b5075ce5c874",
-      "title": "Shane Beamer discusses navigating the college football landscape",
-      "summary": "With LaNorris Sellers returning for a fifth year at South Carolina, Beamer explains on Marty & McGee the importance of staying flexible as a head coach.",
-      "url": "https://www.espn.com/video/clip/_/id/50827043/shane-beamer-discusses-navigating-college-football-landscape",
-      "source": "ESPN",
-      "published_at": "2026-12-19T14:27:31Z",
-      "sport": "football",
-      "teams": [
-        "South Carolina"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a3d35c0b2fd46dbc",
-      "title": "Source: TCU finalizing hire of ex-Alabama OC Ryan Grubb",
-      "summary": "Former Alabama offensive coordinator Ryan Grubb has finalized a deal to join Jason Eck's staff in the same role at TCU, a source told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50826803/source-tcu-finalizing-hire-ex-alabama-oc-ryan-grubb",
-      "source": "ESPN",
-      "published_at": "2026-12-19T14:12:09Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "7a3251ea45f5c53c",
-      "title": "Shane Beamer discusses Texas vs. Boise State, managing rest vs. rust",
-      "summary": "Shane Beamer highlights the \"grind\" that is the nine-game SEC schedule that the Longhorns weathered this season and explains how to deal with extended rest.",
-      "url": "https://www.espn.com/video/clip/_/id/50826910/shane-beamer-discusses-texas-vs-boise-state-managing-rest-vs-rust",
-      "source": "ESPN",
-      "published_at": "2026-12-19T14:11:45Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "57867d657b91f6c6",
-      "title": "Shane Beamer identifies keys for Tennessee to get the win over Iowa",
-      "summary": "South Carolina's Beamer joins Marty & McGee from Knoxville to preview the Vols matchup against the Hawkeyes and explains what makes Tennessee so hard to beat.",
-      "url": "https://www.espn.com/video/clip/_/id/50826888/shane-beamer-identifies-keys-tennessee-get-win-iowa",
-      "source": "ESPN",
-      "published_at": "2026-12-19T14:10:24Z",
-      "sport": "football",
-      "teams": [
-        "South Carolina",
         "Tennessee"
       ],
       "breaking": false
