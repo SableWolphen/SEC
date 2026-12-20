@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:48:03.270522Z",
+  "updated_at": "2026-12-20T23:49:14.476341Z",
   "sports": {
     "basketball": {
       "season": 2027,
@@ -3737,10 +3737,10 @@
           "home_code": "61",
           "away_name": "Gardner-Webb Runnin' Bulldogs",
           "home_name": "Georgia Bulldogs",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 50,
+          "home_score": 71,
+          "winner_code": "61",
+          "game_status": "final",
           "source": "ESPN",
           "provisional": false
         },
@@ -3754,10 +3754,10 @@
           "home_code": "2633",
           "away_name": "Marist Red Foxes",
           "home_name": "Tennessee Volunteers",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 33,
+          "home_score": 62,
+          "winner_code": "2633",
+          "game_status": "final",
           "source": "ESPN",
           "provisional": false
         },
@@ -8256,22 +8256,22 @@
         "99": 32
       },
       "sec_team_game_counts": {
-        "142": 45,
-        "2": 52,
-        "57": 47,
-        "61": 45,
-        "96": 44,
-        "251": 46,
-        "99": 43,
-        "145": 43,
-        "2633": 50,
-        "333": 43,
         "245": 42,
+        "96": 44,
+        "344": 43,
+        "251": 46,
+        "57": 47,
+        "333": 43,
         "8": 45,
-        "201": 42,
-        "238": 44,
+        "2": 52,
         "2579": 44,
-        "344": 43
+        "201": 42,
+        "142": 45,
+        "2633": 50,
+        "61": 45,
+        "238": 44,
+        "99": 43,
+        "145": 43
       },
       "warning": null
     },
@@ -11695,22 +11695,22 @@
         "99": 54
       },
       "sec_team_game_counts": {
-        "142": 13,
-        "2": 0,
-        "57": 12,
-        "61": 6,
-        "96": 55,
-        "251": 0,
-        "99": 54,
-        "145": 4,
-        "2633": 0,
-        "333": 0,
         "245": 0,
+        "96": 55,
+        "344": 0,
+        "251": 0,
+        "57": 12,
+        "333": 0,
         "8": 0,
-        "201": 56,
-        "238": 0,
+        "2": 0,
         "2579": 0,
-        "344": 0
+        "201": 56,
+        "142": 13,
+        "2633": 0,
+        "61": 6,
+        "238": 0,
+        "99": 54,
+        "145": 4
       },
       "warning": null
     }
