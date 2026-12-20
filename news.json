@@ -1,11 +1,221 @@
 {
-  "updated_at": "2026-12-20T01:02:54.921247Z",
-  "checked_at": "2026-12-20T01:02:54.921247Z",
+  "updated_at": "2026-12-20T06:27:11.052861Z",
+  "checked_at": "2026-12-20T06:27:11.052861Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "b53b719cd0397517",
+      "title": "Iowa wins CFP thriller on the road over Tennessee",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50830126/iowa-wins-cfp-thriller-road-tennessee",
+      "source": "ESPN",
+      "published_at": "2026-12-20T04:01:05Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9308a557e324110d",
+      "title": "Texas cruises past Boise State to advance and play Wake Forest",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50832352/texas-cruises-boise-state-advance-play-wake-forest",
+      "source": "ESPN",
+      "published_at": "2026-12-20T04:00:06Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0902b94cd79b7fdd",
+      "title": "Sarkisian: Manning's toughness personified in win over Boise",
+      "summary": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on Saturday in the first round of the College Football Playoff.",
+      "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+      "source": "ESPN",
+      "published_at": "2026-12-20T03:37:41Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6a8c143f239fd93a",
+      "title": "McGee Essay: Georgia Bulldogs home cooking",
+      "summary": "SEC Network's Ryan McGee accentuates the top-seeded Bulldogs dominance in Georgia as they prepare for the Chick Fil A Peach Bowl.",
+      "url": "https://www.espn.com/video/clip/_/id/50834183/georgia-bulldogs-home-cooking",
+      "source": "ESPN",
+      "published_at": "2026-12-20T03:22:58Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d71c2910fbe61881",
+      "title": "Looking ahead to the action in store for New Years Day Bowl games",
+      "summary": "The SEC Football Final crew explain their excitement for the bowl games that will highlight New Years Day as Georgia and Texas are set to represent the SEC.",
+      "url": "https://www.espn.com/video/clip/_/id/50834147/looking-ahead-action-store-new-years-day-bowl-games",
+      "source": "ESPN",
+      "published_at": "2026-12-20T03:22:44Z",
+      "sport": "football",
+      "teams": [
+        "Georgia",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5b49a30317214d02",
+      "title": "Steve Sarkisian highlights need to reset ahead of postseason",
+      "summary": "Sarkisian recalls allowing a reset break for the No. 5 Longhorns after the SEC Championship game to fuel a level approach to the CFP as he reflects on the first round positives.",
+      "url": "https://www.espn.com/video/clip/_/id/50834145/steve-sarkisian-highlights-need-reset-ahead-postseason",
+      "source": "ESPN",
+      "published_at": "2026-12-20T03:22:25Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "87a9c42dd66d176b",
+      "title": "Spotlighting Ryan Wingo and the No. 5 Texas defensive performance",
+      "summary": "The SEC Football Final crew highlights Wingo's impact within the Longhorns' offense against Boise State as well as their defensive adjustments to secure the win.",
+      "url": "https://www.espn.com/video/clip/_/id/50834133/spotlighting-ryan-wingo-no-5-texas-defensive-performance",
+      "source": "ESPN",
+      "published_at": "2026-12-20T03:22:05Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "76d017338fcba071",
+      "title": "Justin Cryer reveals the No. 5 Longhorns' mindset in postseason",
+      "summary": "Cryer joins SEC Football Final to share Texas' perspective in their postseason journey, discussing their defensive mentality and preparation approach for what's ahead.",
+      "url": "https://www.espn.com/video/clip/_/id/50834093/justin-cryer-reveals-no-5-longhorns-mindset-postseason",
+      "source": "ESPN",
+      "published_at": "2026-12-20T03:21:32Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "88a9abb540e5fdec",
+      "title": "NC State Wolfpack vs. Ole Miss Rebels: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50833688/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T02:23:10Z",
+      "sport": "basketball",
+      "teams": [
+        "Ole Miss"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0f593c31b30dbd56",
+      "title": "Texas' caption jabs at Boise State after College Football Playoff win",
+      "summary": "The Longhorns deployed some alliteration to the visiting Broncos after a 44-18 win.",
+      "url": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
+      "source": "ESPN",
+      "published_at": "2026-12-20T02:16:28Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5afe62e8668c2b3e",
+      "title": "Arkansas Razorbacks vs. Arizona Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50833370/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T01:56:28Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas",
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f651459f0b14fb19",
+      "title": "Iowa moves on in CFP after emotional, thrilling win over Tennessee",
+      "summary": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
+      "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
+      "source": "ESPN",
+      "published_at": "2026-12-20T01:15:03Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ddc1a1d147d0b818",
+      "title": "North Florida Ospreys vs. UT Arlington Mavericks: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50832864/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T01:10:38Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c5076cd046d9a6d8",
+      "title": "SE Louisiana Lions vs. East Texas A&M Lions: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50832849/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T01:09:32Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f9aecf3594a8da11",
+      "title": "A recap of Tennessee's performance in CFP first round loss to Iowa",
+      "summary": "The SEC Nation crew discusses the obstacles that blocked the 6-seed Vols from finishing a much anticipated College Football Playoff first round with a win.",
+      "url": "https://www.espn.com/video/clip/_/id/50832813/a-recap-tennessee-performance-cfp-first-round-loss-iowa",
+      "source": "ESPN",
+      "published_at": "2026-12-20T01:08:17Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e2ad93c7a22a7910",
+      "title": "Steve Sarkisian recounts first round significance, looks to Rose Bowl",
+      "summary": "Though Sarkisian was not pleased with Texas' second half, he relished the chance to develop the Longhorns' depth and play in a great atmosphere as he shifts focus to the Rose Bowl.",
+      "url": "https://www.espn.com/video/clip/_/id/50832653/steve-sarkisian-recounts-first-round-significance-looks-rose-bowl",
+      "source": "ESPN",
+      "published_at": "2026-12-20T01:08:03Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
     {
       "id": "31fe9d71df92558e",
       "title": "Wingo praises Texas' offensive execution, Manning's toughness",
@@ -29,19 +239,6 @@
       "sport": "basketball",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e2ad93c7a22a7910",
-      "title": "Steve Sarkisian recounts first round significance, looks to Rose Bowl",
-      "summary": "Though Sarkisian was not pleased with Texas' second half, he relished the chance to develop the Longhorns' depth and play in a great atmosphere as he shifts focus to the Rose Bowl.",
-      "url": "https://www.espn.com/video/clip/_/id/50832653/steve-sarkisian-recounts-first-round-significance-looks-rose-bowl",
-      "source": "ESPN",
-      "published_at": "2026-12-20T01:00:31Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     },
@@ -72,32 +269,6 @@
       "breaking": false
     },
     {
-      "id": "c0e8570acef76794",
-      "title": "Manning, Wingo lead Texas to first-round CFP win over Boise St.",
-      "summary": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on Saturday in the first round of the College Football Playoff.",
-      "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-wingo-lead-texas-first-round-cfp-win-boise-st",
-      "source": "ESPN",
-      "published_at": "2026-12-20T00:44:47Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f651459f0b14fb19",
-      "title": "Iowa moves on in CFP after emotional, thrilling win over Tennessee",
-      "summary": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
-      "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
-      "source": "ESPN",
-      "published_at": "2026-12-20T00:38:45Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
       "id": "eb188998f12e34bb",
       "title": "Southeast Missouri State Redhawks vs. Lipscomb Bisons: Game Highlights",
       "summary": "",
@@ -124,19 +295,6 @@
       "breaking": false
     },
     {
-      "id": "9308a557e324110d",
-      "title": "Texas cruises past Boise State to advance and play Wake Forest",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50832352/texas-cruises-boise-state-advance-play-wake-forest",
-      "source": "ESPN",
-      "published_at": "2026-12-20T00:25:17Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
       "id": "335aa07b1fa6582d",
       "title": "Wofford Terriers vs. Samford Bulldogs: Game Highlights",
       "summary": "",
@@ -146,60 +304,6 @@
       "sport": "basketball",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "39801c4d57e53d73",
-      "title": "Morehead State Eagles vs. UNC Asheville Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50832111/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T23:55:09Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "788b238b9f589a4d",
-      "title": "Lamar Cardinals vs. Texas A&M-CC Islanders: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50832063/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T23:51:28Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "33fc7019e0a5adff",
-      "title": "Alabama A&M Bulldogs vs. Tennessee State Tigers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50831902/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T23:35:35Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
-        "Georgia",
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6fc09cc4e929c837",
-      "title": "LSU New Orleans Privateers vs. Houston Christian: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50831832/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T23:31:56Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
       ],
       "breaking": false
     },
@@ -217,19 +321,6 @@
       "breaking": false
     },
     {
-      "id": "f71a8b791892d65d",
-      "title": "Wisconsin Badgers vs. Auburn Tigers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50831678/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T23:20:21Z",
-      "sport": "basketball",
-      "teams": [
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
       "id": "0355bdce0aa5040a",
       "title": "Boise State quarterback Maddux Madsen injured in first half against Texas",
       "summary": "Boise State quarterback Maddux Madsen, a fifth-year senior who threw for 2,847 yards and 21 touchdowns this year, suffered an apparent head injury in the Broncos' College Football Playoff game at Texas on Saturday.",
@@ -239,59 +330,6 @@
       "sport": "football",
       "teams": [
         "Texas"
-      ],
-      "breaking": true
-    },
-    {
-      "id": "e4e6bdabb4dc785c",
-      "title": "Queens NC Royals vs. North Alabama Lions: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50831654/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T23:19:50Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b285643c2eefc3a7",
-      "title": "Josh Hubbard elaborates on Mississippi State's efficiency vs. VCU",
-      "summary": "Hubbard reflects on his 34-point performance as he discusses how the Bulldogs remained resilient throughout both halves to hold off the Rams and seal the win.",
-      "url": "https://www.espn.com/video/clip/_/id/50831642/josh-hubbard-elaborates-mississippi-state-efficiency-vs-vcu",
-      "source": "ESPN",
-      "published_at": "2026-12-19T23:18:42Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia",
-        "Mississippi State"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "651a75296aae1fee",
-      "title": "Appalachian St Mountaineers vs. Louisiana Tech Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50831604/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T23:14:22Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c4fc823d70750f78",
-      "title": "St. Joseph's Brooklyn Bears vs. Yale Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50831374/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T22:55:41Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
       ],
       "breaking": false
     },
@@ -309,19 +347,6 @@
       "breaking": false
     },
     {
-      "id": "b53b719cd0397517",
-      "title": "Iowa wins CFP thriller on the road over Tennessee",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50830126/iowa-wins-cfp-thriller-road-tennessee",
-      "source": "ESPN",
-      "published_at": "2026-12-19T21:12:07Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
       "id": "2d9daf0aeb71522f",
       "title": "Florida receiver Vernell Brown III to return to Gators in 2027",
       "summary": "Florida wide receiver Vernell Brown III, who missed the final two months of the 2026 season because of a right knee injury, is returning to the Gators in 2027.",
@@ -331,19 +356,6 @@
       "sport": "football",
       "teams": [
         "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ed16defb83612ae0",
-      "title": "Louisiana Monroe hires Missouri offensive coordinator Chip Lindsey as coach",
-      "summary": "Louisiana Monroe, which finished 2-10 this season, has hired Missouri offensive coordinator Chip Lindsey as its next head coach.",
-      "url": "https://www.espn.com/college-football/story/_/id/50822558/louisiana-monroe-hires-chip-lindsey-new-coach",
-      "source": "ESPN",
-      "published_at": "2026-12-19T18:41:39Z",
-      "sport": "football",
-      "teams": [
-        "Missouri"
       ],
       "breaking": false
     },
@@ -471,109 +483,6 @@
       "teams": [
         "South Carolina",
         "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6f537d4ff486fec8",
-      "title": "BYU defeat defending champs, will face Georgia in the Peach Bowl",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50824221/byu-defeat-defending-champs-face-georgia-peach-bowl",
-      "source": "ESPN",
-      "published_at": "2026-12-19T05:06:58Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0830ecf512eec21d",
-      "title": "How can 1-seed Georgia regain its rhythm ahead of 8-seed BYU",
-      "summary": "SEC Network's Benjamin Watson and Chris Doering discuss how the Bulldogs must prepare and get back on track after coming off of a bye in order to dominate the Cougars.",
-      "url": "https://www.espn.com/video/clip/_/id/50824482/how-1-seed-georgia-regain-rhythm-ahead-8-seed-byu",
-      "source": "ESPN",
-      "published_at": "2026-12-19T04:57:36Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f11c5f5d48c40f2d",
-      "title": "Unanimous picks on who's going to win in the first round of the CFP",
-      "summary": "There are no arguments on Miami and the SEC representatives opening the College Football Playoff with wins; Chris Doering and Benjamin Watson explain why.",
-      "url": "https://www.espn.com/video/clip/_/id/50824483/unanimous-picks-going-win-first-round-cfp",
-      "source": "ESPN",
-      "published_at": "2026-12-19T04:56:44Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "d4d06348fa9cd937",
-      "title": "Anticipating 'Vol nation' presence, analyzing the matchup numbers",
-      "summary": "SEC Nation predicts a deep and excited Tennessee presence for the first round of the CFP as they dive into the defensive numbers compared to Iowa before analyzing offensive film.",
-      "url": "https://www.espn.com/video/clip/_/id/50824247/anticipating-vol-nation-presence-analyzing-matchup-numbers",
-      "source": "ESPN",
-      "published_at": "2026-12-19T04:33:20Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "84759af6b57b9080",
-      "title": "The importance of Texas' run game, defensive pressure for first round",
-      "summary": "The SEC Now crew advises the Longhorns to establish a run game and increase the pressure on the Boise State offense to open the College Football Playoff with a win.",
-      "url": "https://www.espn.com/video/clip/_/id/50824205/the-importance-texas-run-game-defensive-pressure-first-round",
-      "source": "ESPN",
-      "published_at": "2026-12-19T04:33:03Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "082f15742229ca17",
-      "title": "Steve Sarkisian says the SEC Championship game prepared Texas for CFP",
-      "summary": "Sarkisian recalls how the challenges of fighting for the SEC title taught the Longhorns what it's going to take to make a playoff run as he discusses preparing for Boise State.",
-      "url": "https://www.espn.com/video/clip/_/id/50824176/steve-sarkisian-says-sec-championship-game-prepared-texas-cfp",
-      "source": "ESPN",
-      "published_at": "2026-12-19T04:32:33Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c6ce0de95d2f60ae",
-      "title": "Connelly: Breaking down Saturday's CFP first-round games",
-      "summary": "We cover all the angles for Iowa-Tennessee, Boise State-Texas and Texas Tech-Miami.",
-      "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
-      "source": "ESPN",
-      "published_at": "2026-12-19T04:19:30Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "56bdbb978e215aa2",
-      "title": "Cincinnati Bearcats vs. Alabama Crimson Tide: Full Highlights",
-      "summary": "Cincinnati Bearcats vs. Alabama Crimson Tide: Full Highlights 9x16",
-      "url": "https://www.espn.com/video/clip/_/id/50821954/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-19T01:53:36Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
       ],
       "breaking": false
     },
