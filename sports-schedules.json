@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:36:40.434367Z",
+  "updated_at": "2026-12-21T22:12:32.511945Z",
   "sports": {
     "basketball": {
       "season": 2027,
@@ -3788,10 +3788,10 @@
           "home_code": "245",
           "away_name": "North Florida Ospreys",
           "home_name": "Texas A&M Aggies",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 73,
+          "home_score": 95,
+          "winner_code": "245",
+          "game_status": "final",
           "source": "ESPN",
           "provisional": false
         },
@@ -3808,7 +3808,7 @@
           "away_score": null,
           "home_score": null,
           "winner_code": null,
-          "game_status": "scheduled",
+          "game_status": "live",
           "source": "ESPN",
           "provisional": false
         },
@@ -8256,22 +8256,22 @@
         "99": 32
       },
       "sec_team_game_counts": {
-        "238": 44,
-        "344": 43,
-        "333": 43,
-        "8": 45,
-        "99": 43,
-        "57": 47,
-        "96": 44,
-        "201": 42,
-        "245": 42,
         "142": 45,
-        "145": 43,
-        "2633": 50,
-        "2579": 44,
+        "201": 42,
+        "238": 44,
         "2": 52,
+        "96": 44,
+        "333": 43,
+        "61": 45,
+        "2579": 44,
         "251": 46,
-        "61": 45
+        "2633": 50,
+        "57": 47,
+        "99": 43,
+        "344": 43,
+        "145": 43,
+        "245": 42,
+        "8": 45
       },
       "warning": null
     },
@@ -11763,22 +11763,22 @@
         "99": 54
       },
       "sec_team_game_counts": {
-        "238": 0,
-        "344": 0,
-        "333": 0,
-        "8": 0,
-        "99": 54,
-        "57": 12,
-        "96": 55,
-        "201": 56,
-        "245": 0,
         "142": 13,
-        "145": 8,
-        "2633": 0,
-        "2579": 0,
+        "201": 56,
+        "238": 0,
         "2": 0,
+        "96": 55,
+        "333": 0,
+        "61": 6,
+        "2579": 0,
         "251": 0,
-        "61": 6
+        "2633": 0,
+        "57": 12,
+        "99": 54,
+        "344": 0,
+        "145": 8,
+        "245": 0,
+        "8": 0
       },
       "warning": null
     }
