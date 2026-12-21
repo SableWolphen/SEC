@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:49:14.476341Z",
+  "updated_at": "2026-12-21T09:36:40.434367Z",
   "sports": {
     "basketball": {
       "season": 2027,
@@ -3771,10 +3771,10 @@
           "home_code": "142",
           "away_name": "Illinois Fighting Illini",
           "home_name": "Missouri Tigers",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
+          "away_score": 103,
+          "home_score": 91,
+          "winner_code": "356",
+          "game_status": "final",
           "source": "ESPN",
           "provisional": false
         },
@@ -8256,22 +8256,22 @@
         "99": 32
       },
       "sec_team_game_counts": {
-        "245": 42,
-        "96": 44,
+        "238": 44,
         "344": 43,
-        "251": 46,
-        "57": 47,
         "333": 43,
         "8": 45,
-        "2": 52,
-        "2579": 44,
-        "201": 42,
-        "142": 45,
-        "2633": 50,
-        "61": 45,
-        "238": 44,
         "99": 43,
-        "145": 43
+        "57": 47,
+        "96": 44,
+        "201": 42,
+        "245": 42,
+        "142": 45,
+        "145": 43,
+        "2633": 50,
+        "2579": 44,
+        "2": 52,
+        "251": 46,
+        "61": 45
       },
       "warning": null
     },
@@ -8738,6 +8738,23 @@
           "provisional": false
         },
         {
+          "id": "baseball-2027-401948440",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 4,
+          "kickoff_at": "2027-02-26T22:30:00Z",
+          "away_code": "145",
+          "home_code": "337",
+          "away_name": "Lafayette Leopards",
+          "home_name": "Davidson Wildcats",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "baseball-2027-401944517",
           "sport": "baseball",
           "season": 2027,
@@ -8804,6 +8821,23 @@
           "game_status": "scheduled",
           "source": "ESPN",
           "provisional": true
+        },
+        {
+          "id": "baseball-2027-401948441",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 4,
+          "kickoff_at": "2027-02-27T18:30:00Z",
+          "away_code": "145",
+          "home_code": "337",
+          "away_name": "Lafayette Leopards",
+          "home_name": "Davidson Wildcats",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "baseball-2027-401944518",
@@ -8891,6 +8925,23 @@
           "provisional": false
         },
         {
+          "id": "baseball-2027-401948442",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 4,
+          "kickoff_at": "2027-02-28T18:00:00Z",
+          "away_code": "145",
+          "home_code": "337",
+          "away_name": "Lafayette Leopards",
+          "home_name": "Davidson Wildcats",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "baseball-2027-401946095",
           "sport": "baseball",
           "season": 2027,
@@ -8940,6 +8991,23 @@
           "game_status": "scheduled",
           "source": "ESPN",
           "provisional": true
+        },
+        {
+          "id": "baseball-2027-401947898",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 5,
+          "kickoff_at": "2027-03-02T20:00:00Z",
+          "away_code": "145",
+          "home_code": "292",
+          "away_name": "Lafayette Leopards",
+          "home_name": "Binghamton Bearcats",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "baseball-2027-401946018",
@@ -9575,7 +9643,7 @@
           "sport": "baseball",
           "season": 2027,
           "week": 7,
-          "kickoff_at": "2027-03-16T22:00:00Z",
+          "kickoff_at": "2027-03-16T23:00:00Z",
           "away_code": "129816",
           "home_code": "57",
           "away_name": "West Florida Argonauts",
@@ -9813,7 +9881,7 @@
           "sport": "baseball",
           "season": 2027,
           "week": 8,
-          "kickoff_at": "2027-03-23T22:00:00Z",
+          "kickoff_at": "2027-03-23T23:00:00Z",
           "away_code": "129816",
           "home_code": "57",
           "away_name": "West Florida Argonauts",
@@ -11105,7 +11173,7 @@
           "sport": "baseball",
           "season": 2027,
           "week": 14,
-          "kickoff_at": "2027-05-04T22:05:00Z",
+          "kickoff_at": "2027-05-04T23:05:00Z",
           "away_code": "57",
           "home_code": "129816",
           "away_name": "South Alabama Jaguars",
@@ -11685,7 +11753,7 @@
       "database_connected": false,
       "team_coverage": {
         "142": 13,
-        "145": 5,
+        "145": 9,
         "201": 56,
         "333": 0,
         "344": 0,
@@ -11695,22 +11763,22 @@
         "99": 54
       },
       "sec_team_game_counts": {
-        "245": 0,
-        "96": 55,
+        "238": 0,
         "344": 0,
-        "251": 0,
-        "57": 12,
         "333": 0,
         "8": 0,
-        "2": 0,
-        "2579": 0,
-        "201": 56,
-        "142": 13,
-        "2633": 0,
-        "61": 6,
-        "238": 0,
         "99": 54,
-        "145": 4
+        "57": 12,
+        "96": 55,
+        "201": 56,
+        "245": 0,
+        "142": 13,
+        "145": 8,
+        "2633": 0,
+        "2579": 0,
+        "2": 0,
+        "251": 0,
+        "61": 6
       },
       "warning": null
     }
