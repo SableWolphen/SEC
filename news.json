@@ -1,31 +1,18 @@
 {
-  "updated_at": "2026-12-21T09:00:07.481902Z",
-  "checked_at": "2026-12-21T09:00:07.481902Z",
+  "updated_at": "2026-12-21T19:04:13.366080Z",
+  "checked_at": "2026-12-21T19:04:13.366080Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "b045571a4414c41f",
-      "title": "Illinois Fighting Illini vs. Missouri Tigers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50844873/game-highlights",
+      "id": "d7ea338c2a4051a0",
+      "title": "Kentucky becomes the 1st program ranked 1,000 weeks in AP men's basketball poll",
+      "summary": "Kentucky became the first program to be ranked for 1,000 total weeks in the AP Top 25 men's college basketball poll, when the Wildcats reentered at No. 25.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50849635/kentucky-becomes-first-program-1000-weeks-ranked-ap-top-25-men-basketball-poll",
       "source": "ESPN",
-      "published_at": "2026-12-21T03:15:34Z",
-      "sport": "basketball",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d816812f54d2c1d8",
-      "title": "Bethune-Cookman Wildcats vs. North Texas Mean Green: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50842403/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-20T23:21:56Z",
+      "published_at": "2026-12-21T19:00:34Z",
       "sport": "basketball",
       "teams": [
         "Kentucky"
@@ -33,67 +20,55 @@
       "breaking": false
     },
     {
-      "id": "cef9274459a4f34b",
-      "title": "Marist Red Foxes vs. Tennessee Volunteers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50842399/game-highlights",
+      "id": "77e94f9a7ff8ae11",
+      "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 7",
+      "summary": "Kentucky is ranked once again after beating Louisville and North Carolina. Illinois, Texas, Houston remain top-3.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50848650/ap-mens-top-25-poll-reaction-week-7",
       "source": "ESPN",
-      "published_at": "2026-12-20T23:21:35Z",
+      "published_at": "2026-12-21T18:57:01Z",
       "sport": "basketball",
       "teams": [
-        "Tennessee"
+        "Kentucky",
+        "Texas"
       ],
-      "breaking": false
+      "breaking": true
     },
     {
-      "id": "7238212708767fa6",
-      "title": "Northern Kentucky Norse vs. Harvard Crimson: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50842167/game-highlights",
+      "id": "147d6176ebc5642d",
+      "title": "Georgia makes CFP adjustments before BYU matchup",
+      "summary": "After losing in its first College Football Playoff game in each of the previous two seasons, No.",
+      "url": "https://www.espn.com/college-football/story/_/id/50849680/georgia-makes-cfp-adjustments-byu-matchup",
       "source": "ESPN",
-      "published_at": "2026-12-20T23:07:59Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "88530e5145624e27",
-      "title": "Tennessee Southern Firehawks vs. Middle Tennessee Blue Raiders: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50841505/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-20T22:15:52Z",
-      "sport": "basketball",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a8d1957332e9cb3b",
-      "title": "Marcus Millender on Georgia's second-half momentum shift vs. Gardner-Webb",
-      "summary": "Millender recaps his 20-point performance and efficient shooting as he discusses how the Bulldogs were able to shift gears in the second half to defeat the Runnin' Bulldogs.",
-      "url": "https://www.espn.com/video/clip/_/id/50841338/marcus-millender-georgia-second-half-momentum-shift-vs-gardner-webb",
-      "source": "ESPN",
-      "published_at": "2026-12-20T22:01:42Z",
-      "sport": "basketball",
+      "published_at": "2026-12-21T18:15:09Z",
+      "sport": "football",
       "teams": [
         "Georgia"
       ],
       "breaking": false
     },
     {
-      "id": "cdacd5e86b7f83d2",
-      "title": "Gardner-Webb Bulldogs vs. Georgia Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50840559/game-highlights",
+      "id": "9b2a8bff149271a3",
+      "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
+      "summary": "Odds and FPI predictions for the quarterfinal round of the CFP.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
       "source": "ESPN",
-      "published_at": "2026-12-20T21:02:32Z",
-      "sport": "basketball",
+      "published_at": "2026-12-21T17:03:05Z",
+      "sport": "football",
       "teams": [
         "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "09d9c21e9243aed5",
+      "title": "Alabama, Purdue rejoin Andy Katz's latest Power 44 rankings",
+      "summary": "The top five holds, and six newcomers join Andy Katz's latest Power 44. Check out the rankings from Katz's newest rendition.",
+      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-21/alabama-purdue-rejoin-andy-katzs-latest-power-44-rankings",
+      "source": "NCAA",
+      "published_at": "2026-12-21T12:47:27Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama"
       ],
       "breaking": false
     },
@@ -347,69 +322,6 @@
       "breaking": false
     },
     {
-      "id": "2d9daf0aeb71522f",
-      "title": "Florida receiver Vernell Brown III to return to Gators in 2027",
-      "summary": "Florida wide receiver Vernell Brown III, who missed the final two months of the 2026 season because of a right knee injury, is returning to the Gators in 2027.",
-      "url": "https://www.espn.com/college-football/story/_/id/50829870/florida-receiver-vernell-brown-iii-return-gators-27",
-      "source": "ESPN",
-      "published_at": "2026-12-19T21:09:34Z",
-      "sport": "football",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "7f84836cb43398e3",
-      "title": "The heart and soul behind Tennessee's fight: William Inge",
-      "summary": "When a crisis alters the season for Inge, SEC Network's Marty Smith examines how Tennessee rallies for \"the heart and soul\" of the Volunteers' defense.",
-      "url": "https://www.espn.com/video/clip/_/id/50827875/william-inge",
-      "source": "ESPN",
-      "published_at": "2026-12-19T16:56:46Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a4fb9839c8ba8912",
-      "title": "Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas",
-      "summary": "With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if he went pro.",
-      "url": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
-      "source": "ESPN",
-      "published_at": "2026-12-19T16:46:13Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3d360366bd0c72b6",
-      "title": "Do not sleep on these SEC studs ready to take over the CFP",
-      "summary": "Shane Beamer, Tim Tebow, Roman Harper and Chase Daniel each select a player flying under the radar in the first round of the CFP who could make a significant impact.",
-      "url": "https://www.espn.com/video/clip/_/id/50827601/do-not-sleep-sec-studs-ready-take-cfp",
-      "source": "ESPN",
-      "published_at": "2026-12-19T16:25:36Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "5b695c237f6584c3",
-      "title": "Pat McAfee gifts young Tennessee fan CFP tickets on 'College GameDay'",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50827620/pat-mcafee-gifts-young-tennessee-fan-cfp-tickets-college-gameday",
-      "source": "ESPN",
-      "published_at": "2026-12-19T16:20:11Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
       "id": "0d14f88a2d277684",
       "title": "Inside Missouri’s December gauntlet in men’s college basketball",
       "summary": "The Missouri Tigers have had a challenging schedule, with more ranked teams a head. The question remains, can the Tigers grab a ranked win and turn it around?",
@@ -447,19 +359,6 @@
       "sport": "basketball",
       "teams": [
         "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0a66f826fc6966a1",
-      "title": "Purdue's blow out win over Tennessee continues matchup — and season — of unpredictability",
-      "summary": "Struggling Purdue blows out defensive stalwart Tennessee in another installment of a rivalry — and season — that continues to surprise.",
-      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-12/purdues-blow-out-win-over-tennessee-continues-matchup-and-season",
-      "source": "NCAA",
-      "published_at": "2026-12-12T14:44:50Z",
-      "sport": "basketball",
-      "teams": [
-        "Tennessee"
       ],
       "breaking": false
     }
