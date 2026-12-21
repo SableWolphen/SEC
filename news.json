@@ -1,11 +1,24 @@
 {
-  "updated_at": "2026-12-21T02:12:31.551150Z",
-  "checked_at": "2026-12-21T02:12:31.551150Z",
+  "updated_at": "2026-12-21T09:00:07.481902Z",
+  "checked_at": "2026-12-21T09:00:07.481902Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "b045571a4414c41f",
+      "title": "Illinois Fighting Illini vs. Missouri Tigers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50844873/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-21T03:15:34Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
     {
       "id": "d816812f54d2c1d8",
       "title": "Bethune-Cookman Wildcats vs. North Texas Mean Green: Game Highlights",
@@ -81,45 +94,6 @@
       "sport": "basketball",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8d832259989f5ecf",
-      "title": "Delaware Blue Hens vs. Bryant Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50840303/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-20T20:45:23Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "18cf1339ec5cd0ca",
-      "title": "Northwestern Wildcats vs. Oklahoma State Cowboys: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50839677/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-20T20:10:07Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "78524a171373e190",
-      "title": "Manhattan Jaspers vs. New Hampshire Wildcats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50839606/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-20T20:02:17Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
       ],
       "breaking": false
     },
