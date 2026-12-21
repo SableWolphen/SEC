@@ -1,11 +1,63 @@
 {
-  "updated_at": "2026-12-20T22:28:11.031162Z",
-  "checked_at": "2026-12-20T22:28:11.031162Z",
+  "updated_at": "2026-12-21T02:12:31.551150Z",
+  "checked_at": "2026-12-21T02:12:31.551150Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "d816812f54d2c1d8",
+      "title": "Bethune-Cookman Wildcats vs. North Texas Mean Green: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50842403/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T23:21:56Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "cef9274459a4f34b",
+      "title": "Marist Red Foxes vs. Tennessee Volunteers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50842399/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T23:21:35Z",
+      "sport": "basketball",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "7238212708767fa6",
+      "title": "Northern Kentucky Norse vs. Harvard Crimson: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50842167/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T23:07:59Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "88530e5145624e27",
+      "title": "Tennessee Southern Firehawks vs. Middle Tennessee Blue Raiders: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50841505/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-20T22:15:52Z",
+      "sport": "basketball",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
     {
       "id": "a8d1957332e9cb3b",
       "title": "Marcus Millender on Georgia's second-half momentum shift vs. Gardner-Webb",
@@ -368,19 +420,6 @@
       "published_at": "2026-12-19T16:25:36Z",
       "sport": "football",
       "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "6a01574e7bba7080",
-      "title": "Tennessee's Josh Heupel nails crossbar for $150K donation to charity",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50827384/tennessee-josh-heupel-nails-crossbar-150k-donation-charity",
-      "source": "ESPN",
-      "published_at": "2026-12-19T16:21:09Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
       "breaking": false
     },
     {
