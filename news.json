@@ -1,21 +1,139 @@
 {
-  "updated_at": "2026-12-22T01:29:54.239899Z",
-  "checked_at": "2026-12-22T01:29:54.239899Z",
+  "updated_at": "2026-12-22T08:59:58.875979Z",
+  "checked_at": "2026-12-22T08:59:58.875979Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "224248871fbd7220",
-      "title": "Milwaukee Panthers vs. Vanderbilt Commodores: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50852698/game-highlights",
+      "id": "d5acf202ae5a2b94",
+      "title": "Todd Golden wants No. 8 Florida to define its own season",
+      "summary": "Golden joins SEC Now to explain why the Gators need to sharpen their defense, build an identity of their own and set their sights beyond outside expectations as they chase a national title.",
+      "url": "https://www.espn.com/video/clip/_/id/50856086/todd-golden-wants-no-8-florida-define-own-season",
       "source": "ESPN",
-      "published_at": "2026-12-22T00:15:12Z",
+      "published_at": "2026-12-22T08:56:27Z",
       "sport": "basketball",
       "teams": [
-        "Vanderbilt"
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "03c1b25574a5765b",
+      "title": "Northern Illinois Huskies vs. Arizona Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50854849/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T04:32:07Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "fb2cdaa8dfb5800d",
+      "title": "The Citadel Bulldogs vs. North Carolina Tar Heels: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50854571/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T04:01:12Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "16e3afd3adbd6b2f",
+      "title": "Nelson American Indian Warriors vs. New Mexico State Aggies: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50854343/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T03:37:40Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "db6058ef40abd0e6",
+      "title": "Stephen F. Austin Lumberjacks vs. Texas A&M-CC Islanders: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50854327/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T03:34:37Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b9cfd1fde22eb5c2",
+      "title": "Prairie View A&M Panthers vs. Texas Longhorns: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50854131/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T03:11:24Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "fdb84d38a5dac981",
+      "title": "Lindenwood Lions vs. Kansas State Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50854079/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T03:06:08Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b8986d5c53dc4fd2",
+      "title": "McNeese Cowboys vs. East Texas A&M Lions: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50853894/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T02:36:46Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d6fdbbfc4d9ab63a",
+      "title": "South Carolina State Bulldogs vs. West Virginia Mountaineers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50853829/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T02:25:06Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "45309221159bfad7",
+      "title": "West Florida Argonauts vs. North Alabama Lions: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50853814/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T02:23:25Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
+        "Florida"
       ],
       "breaking": false
     },
@@ -29,46 +147,6 @@
       "sport": "football",
       "teams": [
         "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4e3953736e9df3f3",
-      "title": "UNC Asheville Bulldogs vs. UAB Blazers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50851593/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-21T22:04:55Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9e8c05fdfc9a7550",
-      "title": "UIC Flames vs. Missouri State Bears: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50851579/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-21T22:02:41Z",
-      "sport": "basketball",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "699af469e35e9210",
-      "title": "North Florida Ospreys vs. Texas A&M Aggies: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50851220/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-21T21:17:59Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida",
-        "Texas A&M"
       ],
       "breaking": false
     },
@@ -125,19 +203,6 @@
       "breaking": false
     },
     {
-      "id": "70264de507b786e2",
-      "title": "Kentucky Christian Knights vs. Morehead State Eagles: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50850592/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-21T19:57:37Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
       "id": "0cfa37abfee7749e",
       "title": "Appalachian State beats Middle Tennessee at the Myrtle Beach Bowl",
       "summary": "",
@@ -159,57 +224,6 @@
       "published_at": "2026-12-21T19:38:50Z",
       "sport": "football",
       "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "03f3ff1991008e56",
-      "title": "Top five 'Naughty and Nice' sports moments over the past week",
-      "summary": "SEC Network's Chris Doering and Peter Burns get into the holiday spirit with a \"Naughty and Nice\" list of moments over the past week from locked out fans to homefield advantages.",
-      "url": "https://www.espn.com/video/clip/_/id/50850367/top-five-naughty-nice-sports-moments-week",
-      "source": "ESPN",
-      "published_at": "2026-12-21T19:38:50Z",
-      "sport": "basketball",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "d7ea338c2a4051a0",
-      "title": "Kentucky becomes the 1st program ranked 1,000 weeks in AP men's basketball poll",
-      "summary": "Kentucky became the first program to be ranked for 1,000 total weeks in the AP Top 25 men's college basketball poll, when the Wildcats reentered at No. 25.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50849635/kentucky-becomes-first-program-1000-weeks-ranked-ap-top-25-men-basketball-poll",
-      "source": "ESPN",
-      "published_at": "2026-12-21T19:19:22Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6437feed65707988",
-      "title": "LSU New Orleans Privateers vs. Incarnate Word Cardinals: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50850220/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-21T19:11:04Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "77e94f9a7ff8ae11",
-      "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 7",
-      "summary": "Kentucky is ranked once again after beating Louisville and North Carolina. Illinois, Texas, Houston remain top-3.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50848650/ap-mens-top-25-poll-reaction-week-7",
-      "source": "ESPN",
-      "published_at": "2026-12-21T19:10:40Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky",
-        "Texas"
-      ],
       "breaking": false
     },
     {
@@ -312,19 +326,6 @@
       "url": "https://www.espn.com/video/clip/_/id/50834133/spotlighting-ryan-wingo-no-5-texas-defensive-performance",
       "source": "ESPN",
       "published_at": "2026-12-20T03:22:05Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "76d017338fcba071",
-      "title": "Justin Cryer reveals the No. 5 Longhorns' mindset in postseason",
-      "summary": "Cryer joins SEC Football Final to share Texas' perspective in their postseason journey, discussing their defensive mentality and preparation approach for what's ahead.",
-      "url": "https://www.espn.com/video/clip/_/id/50834093/justin-cryer-reveals-no-5-longhorns-mindset-postseason",
-      "source": "ESPN",
-      "published_at": "2026-12-20T03:21:32Z",
       "sport": "football",
       "teams": [
         "Texas"
