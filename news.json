@@ -1,11 +1,35 @@
 {
-  "updated_at": "2026-12-22T08:59:58.875979Z",
-  "checked_at": "2026-12-22T08:59:58.875979Z",
+  "updated_at": "2026-12-22T16:51:54.850861Z",
+  "checked_at": "2026-12-22T16:51:54.850861Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "f49b01cb6e24b9b1",
+      "title": "Rueben Chinyelu keeps No. 8 Florida's repeat bid in perspective",
+      "summary": "Chinyelu joins SEC Now to explain how Todd Golden's trust helps the Gators take charge on the court and why a repeat starts with treating every opponent the same.",
+      "url": "https://www.espn.com/video/clip/_/id/50856202/rueben-chinyelu-keeps-no-8-florida-repeat-bid-perspective",
+      "source": "ESPN",
+      "published_at": "2026-12-22T09:24:23Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4f32f674d7978453",
+      "title": "'Tis the Season: The SEC crystal ball is out",
+      "summary": "SEC Network's Daymeon Fishback and Nell Fortner size up the SEC title race, call their shots for Player and Coach of the Year and predict how many teams go dancing.",
+      "url": "https://www.espn.com/video/clip/_/id/50856192/sec-crystal-ball-out",
+      "source": "ESPN",
+      "published_at": "2026-12-22T09:14:25Z",
+      "sport": "basketball",
+      "teams": [],
+      "breaking": false
+    },
     {
       "id": "d5acf202ae5a2b94",
       "title": "Todd Golden wants No. 8 Florida to define its own season",
@@ -94,46 +118,6 @@
       "sport": "basketball",
       "teams": [
         "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b8986d5c53dc4fd2",
-      "title": "McNeese Cowboys vs. East Texas A&M Lions: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50853894/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-22T02:36:46Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d6fdbbfc4d9ab63a",
-      "title": "South Carolina State Bulldogs vs. West Virginia Mountaineers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50853829/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-22T02:25:06Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "45309221159bfad7",
-      "title": "West Florida Argonauts vs. North Alabama Lions: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50853814/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-22T02:23:25Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
-        "Florida"
       ],
       "breaking": false
     },
@@ -253,20 +237,6 @@
       "breaking": false
     },
     {
-      "id": "099ea9bbbcc93351",
-      "title": "Looking ahead to the action in store for New Year's Day Bowl games",
-      "summary": "The SEC Football Final crew explain their excitement for the bowl games that will highlight New Year's Day as Georgia and Texas are set to represent the SEC.",
-      "url": "https://www.espn.com/video/clip/_/id/50834147/looking-ahead-action-store-new-year-day-bowl-games",
-      "source": "ESPN",
-      "published_at": "2026-12-20T19:38:09Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
       "id": "1d924c2f4c6ef3e2",
       "title": "Georgia, Notre Dame, Texas, Miami favored in CFP quarterfinals",
       "summary": "Georgia and Notre Dame are favored in CFP quarterfinals along with lower-seeded Texas and Miami, which won first-round matchups Saturday.",
@@ -287,45 +257,6 @@
       "url": "https://www.ncaa.com/news/football/article/2026-12-20/quinn-ewers-college-football-career-stats-highlights-records",
       "source": "NCAA",
       "published_at": "2026-12-20T16:01:38Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "6a8c143f239fd93a",
-      "title": "McGee Essay: Georgia Bulldogs home cooking",
-      "summary": "SEC Network's Ryan McGee accentuates the top-seeded Bulldogs dominance in Georgia as they prepare for the Chick Fil A Peach Bowl.",
-      "url": "https://www.espn.com/video/clip/_/id/50834183/georgia-bulldogs-home-cooking",
-      "source": "ESPN",
-      "published_at": "2026-12-20T03:22:58Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "5b49a30317214d02",
-      "title": "Steve Sarkisian highlights need to reset ahead of postseason",
-      "summary": "Sarkisian recalls allowing a reset break for the No. 5 Longhorns after the SEC Championship game to fuel a level approach to the CFP as he reflects on the first round positives.",
-      "url": "https://www.espn.com/video/clip/_/id/50834145/steve-sarkisian-highlights-need-reset-ahead-postseason",
-      "source": "ESPN",
-      "published_at": "2026-12-20T03:22:25Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "87a9c42dd66d176b",
-      "title": "Spotlighting Ryan Wingo and the No. 5 Texas defensive performance",
-      "summary": "The SEC Football Final crew highlights Wingo's impact within the Longhorns' offense against Boise State as well as their defensive adjustments to secure the win.",
-      "url": "https://www.espn.com/video/clip/_/id/50834133/spotlighting-ryan-wingo-no-5-texas-defensive-performance",
-      "source": "ESPN",
-      "published_at": "2026-12-20T03:22:05Z",
       "sport": "football",
       "teams": [
         "Texas"
