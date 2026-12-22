@@ -1,11 +1,142 @@
 {
-  "updated_at": "2026-12-22T16:51:54.850861Z",
-  "checked_at": "2026-12-22T16:51:54.850861Z",
+  "updated_at": "2026-12-22T22:02:41.766504Z",
+  "checked_at": "2026-12-22T22:02:41.766504Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "92e7d51206b02841",
+      "title": "UT Martin Skyhawks vs. Davidson Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50861589/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T21:17:39Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f5d9d12d1b5df83f",
+      "title": "Malachi Moreno pinpoints moment red-hot Kentucky started believing",
+      "summary": "Moreno discusses how the Wildcats have been competing at a higher level every day, spurring their recent success after posting a huge 22-point, 19-rebound double-double in a win over Sacred Heart.",
+      "url": "https://www.espn.com/video/clip/_/id/50861175/malachi-moreno-pinpoints-moment-red-hot-kentucky-started-believing",
+      "source": "ESPN",
+      "published_at": "2026-12-22T20:44:30Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "46ee98d470ba964e",
+      "title": "Alabama A&M Bulldogs vs. NC State Wolfpack: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50860944/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T20:13:35Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b7d501df4ee256a2",
+      "title": "Sacred Heart Pioneers vs. Kentucky Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50860924/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T20:10:37Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "cf82f11443019518",
+      "title": "College of Coastal Georgia Mariner vs. Georgia St Panthers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50860852/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T20:00:23Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a35179c8c96fe8d2",
+      "title": "Fairfield Stags vs. New Hampshire Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50860820/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T19:55:20Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6fd6125128a7bea9",
+      "title": "Saint Mary-Of-The-Woods College Pomeroys vs. Southeast Missouri State Redhawks: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50860258/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T18:58:05Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c879785a6d7a511b",
+      "title": "Texas A&M's Mario Craver latest Aggie to enter portal after 4-8 season",
+      "summary": "Following a 4-8 season, Texas A&M's leading receiver Mario Craver will enter the transfer portal, his agents told ESPN on Tuesday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50859119/agents-texas-top-receiver-mario-craver-enter-portal",
+      "source": "ESPN",
+      "published_at": "2026-12-22T17:24:03Z",
+      "sport": "football",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3d967604bb070b11",
+      "title": "Missouri promotes QB coach Garrett Riley to offensive coordinator",
+      "summary": "Missouri is promoting quarterback coach Garrett Riley to offensive coordinator, the school announced on Tuesday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50859146/missouri-promotes-garrett-riley-offensive-coordinator",
+      "source": "ESPN",
+      "published_at": "2026-12-22T17:10:26Z",
+      "sport": "football",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b726615c90c39ee1",
+      "title": "2027 March Madness bracket predictions: Top seed lines projected on December 22",
+      "summary": "Top-seeded Illinois, Houston, Texas, and Arizona headline Andy Katz's 2027 March Madness men's basketball bracket projections from December 22, 2026.",
+      "url": "https://www.ncaa.com/video/basketball-men/2026-12-22/2027-march-madness-bracket-predictions-top-seed-lines-projected-december-22",
+      "source": "NCAA",
+      "published_at": "2026-12-22T17:05:18Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
     {
       "id": "f49b01cb6e24b9b1",
       "title": "Rueben Chinyelu keeps No. 8 Florida's repeat bid in perspective",
@@ -66,58 +197,6 @@
       "sport": "basketball",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "16e3afd3adbd6b2f",
-      "title": "Nelson American Indian Warriors vs. New Mexico State Aggies: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50854343/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-22T03:37:40Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "db6058ef40abd0e6",
-      "title": "Stephen F. Austin Lumberjacks vs. Texas A&M-CC Islanders: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50854327/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-22T03:34:37Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b9cfd1fde22eb5c2",
-      "title": "Prairie View A&M Panthers vs. Texas Longhorns: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50854131/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-22T03:11:24Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "fdb84d38a5dac981",
-      "title": "Lindenwood Lions vs. Kansas State Wildcats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50854079/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-22T03:06:08Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
       ],
       "breaking": false
     },
@@ -220,6 +299,19 @@
       "sport": "football",
       "teams": [
         "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "7d0db6f833e9515d",
+      "title": "2027 March Madness men's bracket predictions: Andy Katz's first projections of the season",
+      "summary": "Check out Andy Katz's first bracket predictions of the season with Illinois, Houston, Texas and Arizona getting the No. 1 seeds.",
+      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-21/2027-march-madness-mens-bracket-predictions-andy-katzs-first-projections-season",
+      "source": "NCAA",
+      "published_at": "2026-12-21T14:10:12Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas"
       ],
       "breaking": false
     },
