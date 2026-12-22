@@ -1,21 +1,200 @@
 {
-  "updated_at": "2026-12-21T19:04:13.366080Z",
-  "checked_at": "2026-12-21T19:04:13.366080Z",
+  "updated_at": "2026-12-22T01:29:54.239899Z",
+  "checked_at": "2026-12-22T01:29:54.239899Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "224248871fbd7220",
+      "title": "Milwaukee Panthers vs. Vanderbilt Commodores: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50852698/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-22T00:15:12Z",
+      "sport": "basketball",
+      "teams": [
+        "Vanderbilt"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1ce16864cfae1eaa",
+      "title": "Top safety prospect Ty 'Buck' Benefield declares for NFL draft",
+      "summary": "LSU safety Ty \"Buck\" Benefield told ESPN on Monday that he is forgoing his eligibility to be part of the NFL draft in the spring of 2027.",
+      "url": "https://www.espn.com/nfl/story/_/id/50851834/top-safety-prospect-benefield-declares-nfl-draft",
+      "source": "ESPN",
+      "published_at": "2026-12-21T22:40:39Z",
+      "sport": "football",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4e3953736e9df3f3",
+      "title": "UNC Asheville Bulldogs vs. UAB Blazers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50851593/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-21T22:04:55Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9e8c05fdfc9a7550",
+      "title": "UIC Flames vs. Missouri State Bears: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50851579/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-21T22:02:41Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "699af469e35e9210",
+      "title": "North Florida Ospreys vs. Texas A&M Aggies: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50851220/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-21T21:17:59Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida",
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3229986c1d2e7ae0",
+      "title": "Matching SEC teams to your favorite Christmas movies",
+      "summary": "The SEC This Morning crew flexes their sports and holiday knowledge by connecting SEC teams with Christmas movies, starting with pairing LSU with the holiday classic, Home Alone.",
+      "url": "https://www.espn.com/video/clip/_/id/50850794/matching-sec-teams-your-favorite-christmas-movies",
+      "source": "ESPN",
+      "published_at": "2026-12-21T20:20:40Z",
+      "sport": "football",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3056c5e43a0b3969",
+      "title": "Ferris State QB Wyatt Bower to enter portal after 2 titles",
+      "summary": "Ferris State quarterback Wyatt Bower plans to enter the transfer portal after going 27-0 and winning two Division II titles following the transfer of Trinidad Chambliss to Ole Miss.",
+      "url": "https://www.espn.com/college-football/story/_/id/50850532/ferris-state-qb-wyatt-bower-enter-portal-2-titles",
+      "source": "ESPN",
+      "published_at": "2026-12-21T20:17:04Z",
+      "sport": "football",
+      "teams": [
+        "Ole Miss"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2ac96e645ed36c12",
+      "title": "Kalani Sitake embraces BYU being the underdog vs. Georgia",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50850460/kalani-sitake-embraces-byu-being-underdog-vs-georgia",
+      "source": "ESPN",
+      "published_at": "2026-12-21T20:16:34Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "147d6176ebc5642d",
+      "title": "Georgia makes CFP adjustments before BYU matchup",
+      "summary": "After losing in its first College Football Playoff game in each of the previous two seasons, No.",
+      "url": "https://www.espn.com/college-football/story/_/id/50849680/georgia-makes-cfp-adjustments-byu-matchup",
+      "source": "ESPN",
+      "published_at": "2026-12-21T19:59:23Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "70264de507b786e2",
+      "title": "Kentucky Christian Knights vs. Morehead State Eagles: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50850592/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-21T19:57:37Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0cfa37abfee7749e",
+      "title": "Appalachian State beats Middle Tennessee at the Myrtle Beach Bowl",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50850306/appalachian-state-beats-middle-tennessee-myrtle-beach-bowl",
+      "source": "ESPN",
+      "published_at": "2026-12-21T19:47:43Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "03f3ff1991008e56",
+      "title": "Top five 'Naughty and Nice' sports moments over the past week",
+      "summary": "SEC Network's Chris Doering and Peter Burns get into the holiday spirit with a \"Naughty and Nice\" list of moments over the past week from locked out fans to homefield advantages.",
+      "url": "https://www.espn.com/video/clip/_/id/50850367/top-five-naughty-nice-sports-moments-week",
+      "source": "ESPN",
+      "published_at": "2026-12-21T19:38:50Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "03f3ff1991008e56",
+      "title": "Top five 'Naughty and Nice' sports moments over the past week",
+      "summary": "SEC Network's Chris Doering and Peter Burns get into the holiday spirit with a \"Naughty and Nice\" list of moments over the past week from locked out fans to homefield advantages.",
+      "url": "https://www.espn.com/video/clip/_/id/50850367/top-five-naughty-nice-sports-moments-week",
+      "source": "ESPN",
+      "published_at": "2026-12-21T19:38:50Z",
+      "sport": "basketball",
+      "teams": [],
+      "breaking": false
+    },
+    {
       "id": "d7ea338c2a4051a0",
       "title": "Kentucky becomes the 1st program ranked 1,000 weeks in AP men's basketball poll",
       "summary": "Kentucky became the first program to be ranked for 1,000 total weeks in the AP Top 25 men's college basketball poll, when the Wildcats reentered at No. 25.",
       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50849635/kentucky-becomes-first-program-1000-weeks-ranked-ap-top-25-men-basketball-poll",
       "source": "ESPN",
-      "published_at": "2026-12-21T19:00:34Z",
+      "published_at": "2026-12-21T19:19:22Z",
       "sport": "basketball",
       "teams": [
         "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6437feed65707988",
+      "title": "LSU New Orleans Privateers vs. Incarnate Word Cardinals: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50850220/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-21T19:11:04Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
       ],
       "breaking": false
     },
@@ -25,24 +204,11 @@
       "summary": "Kentucky is ranked once again after beating Louisville and North Carolina. Illinois, Texas, Houston remain top-3.",
       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50848650/ap-mens-top-25-poll-reaction-week-7",
       "source": "ESPN",
-      "published_at": "2026-12-21T18:57:01Z",
+      "published_at": "2026-12-21T19:10:40Z",
       "sport": "basketball",
       "teams": [
         "Kentucky",
         "Texas"
-      ],
-      "breaking": true
-    },
-    {
-      "id": "147d6176ebc5642d",
-      "title": "Georgia makes CFP adjustments before BYU matchup",
-      "summary": "After losing in its first College Football Playoff game in each of the previous two seasons, No.",
-      "url": "https://www.espn.com/college-football/story/_/id/50849680/georgia-makes-cfp-adjustments-byu-matchup",
-      "source": "ESPN",
-      "published_at": "2026-12-21T18:15:09Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
       ],
       "breaking": false
     },
@@ -69,19 +235,6 @@
       "sport": "basketball",
       "teams": [
         "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e2ad93c7a22a7910",
-      "title": "Steve Sarkisian recounts first-round significance, looks to Rose Bowl",
-      "summary": "Though Sarkisian was not pleased with Texas' second half, he relished the chance to develop the Longhorns' depth and play in a great atmosphere as he shifts focus to the Rose Bowl.",
-      "url": "https://www.espn.com/video/clip/_/id/50832653/steve-sarkisian-recounts-first-round-significance-looks-rose-bowl",
-      "source": "ESPN",
-      "published_at": "2026-12-20T19:39:02Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     },
@@ -120,58 +273,6 @@
       "url": "https://www.ncaa.com/news/football/article/2026-12-20/quinn-ewers-college-football-career-stats-highlights-records",
       "source": "NCAA",
       "published_at": "2026-12-20T16:01:38Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f651459f0b14fb19",
-      "title": "Iowa moves on in CFP after emotional, thrilling win over Tennessee",
-      "summary": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
-      "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
-      "source": "ESPN",
-      "published_at": "2026-12-20T12:55:15Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0902b94cd79b7fdd",
-      "title": "Steve Sarkisian: Arch Manning's toughness personified in win over Boise State",
-      "summary": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on Saturday in the first round of the College Football Playoff.",
-      "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
-      "source": "ESPN",
-      "published_at": "2026-12-20T12:54:34Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b53b719cd0397517",
-      "title": "Iowa wins CFP thriller on the road over Tennessee",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50830126/iowa-wins-cfp-thriller-road-tennessee",
-      "source": "ESPN",
-      "published_at": "2026-12-20T04:01:05Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9308a557e324110d",
-      "title": "Texas cruises past Boise State to advance and play Wake Forest",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50832352/texas-cruises-boise-state-advance-play-wake-forest",
-      "source": "ESPN",
-      "published_at": "2026-12-20T04:00:06Z",
       "sport": "football",
       "teams": [
         "Texas"
@@ -227,97 +328,6 @@
       "sport": "football",
       "teams": [
         "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0f593c31b30dbd56",
-      "title": "Texas' caption jabs at Boise State after College Football Playoff win",
-      "summary": "The Longhorns deployed some alliteration to the visiting Broncos after a 44-18 win.",
-      "url": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
-      "source": "ESPN",
-      "published_at": "2026-12-20T02:16:28Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f9aecf3594a8da11",
-      "title": "A recap of Tennessee's performance in CFP first round loss to Iowa",
-      "summary": "The SEC Nation crew discusses the obstacles that blocked the 6-seed Vols from finishing a much anticipated College Football Playoff first round with a win.",
-      "url": "https://www.espn.com/video/clip/_/id/50832813/a-recap-tennessee-performance-cfp-first-round-loss-iowa",
-      "source": "ESPN",
-      "published_at": "2026-12-20T01:08:17Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "31fe9d71df92558e",
-      "title": "Wingo praises Texas' offensive execution, Manning's toughness",
-      "summary": "Ryan Wingo points to the 5-seed Longhorn's offensive execution as the reason for an efficient passing game as he says QB Arch Manning is \"one of the toughest guys he knows.\"",
-      "url": "https://www.espn.com/video/clip/_/id/50832697/wingo-praises-texas-offensive-execution-manning-toughness",
-      "source": "ESPN",
-      "published_at": "2026-12-20T01:01:20Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "856defda32895307",
-      "title": "Vols back WR Staley after crucial drop in CFP loss to Iowa",
-      "summary": "Vols players and coaches came to the defense of receiver Braylon Staley, who dropped a go-ahead touchdown pass with one minute left in Iowa's 25-24 win over Tennessee.",
-      "url": "https://www.espn.com/college-football/story/_/id/50831842/vols-back-wr-staley-crucial-drop-cfp-loss-iowa",
-      "source": "ESPN",
-      "published_at": "2026-12-20T00:26:00Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "cc9cf3bb2cb2dd78",
-      "title": "Iowa trolls Tennessee after College Football Playoff win in Knoxville",
-      "summary": "The Hawkeyes got a win on the field Saturday, and got their licks in on social media afterward to boot.",
-      "url": "https://www.espn.com/college-football/story/_/id/50831190/iowa-tennessee-college-football-playoff-troll",
-      "source": "ESPN",
-      "published_at": "2026-12-19T23:24:20Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0355bdce0aa5040a",
-      "title": "Boise State quarterback Maddux Madsen injured in first half against Texas",
-      "summary": "Boise State quarterback Maddux Madsen, a fifth-year senior who threw for 2,847 yards and 21 touchdowns this year, suffered an apparent head injury in the Broncos' College Football Playoff game at Texas on Saturday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50831216/boise-state-quarterback-maddux-madsen-injured-texas",
-      "source": "ESPN",
-      "published_at": "2026-12-19T23:20:11Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "5c1e3f43458a10ab",
-      "title": "SEC Now crew analyzes how Tennessee's miscues doomed them",
-      "summary": "SEC Network's Matt Barrie, Tim Tebow, Roman Harper and Chase Daniel give their break down of how the Vols lost a heartbreaker to Iowa.",
-      "url": "https://www.espn.com/video/clip/_/id/50830411/sec-now-crew-analyzes-how-tennessee-miscues-doomed-them",
-      "source": "ESPN",
-      "published_at": "2026-12-19T21:40:12Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
       ],
       "breaking": false
     },
