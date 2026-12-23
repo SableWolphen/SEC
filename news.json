@@ -1,71 +1,31 @@
 {
-  "updated_at": "2026-12-22T22:02:41.766504Z",
-  "checked_at": "2026-12-22T22:02:41.766504Z",
+  "updated_at": "2026-12-23T02:27:35.867883Z",
+  "checked_at": "2026-12-23T02:27:35.867883Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "92e7d51206b02841",
-      "title": "UT Martin Skyhawks vs. Davidson Wildcats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50861589/game-highlights",
+      "id": "2f9dc10a7bb42abc",
+      "title": "Sources: Wake Forest to hire Fresno State's Benedetto as defensive coordinator",
+      "summary": "Wake Forest and new coach Matt Entz are expected to hire Fresno State's Nick Benedetto as the school's new defensive coordinator, sources told ESPN's Pete Thamel Tuesday night, a move that will reunite the two…",
+      "url": "https://www.espn.com/college-football/story/_/id/50863368/wake-forest-add-benedetto-defensive-coordinator",
       "source": "ESPN",
-      "published_at": "2026-12-22T21:17:39Z",
-      "sport": "basketball",
+      "published_at": "2026-12-23T02:24:36Z",
+      "sport": "football",
       "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f5d9d12d1b5df83f",
-      "title": "Malachi Moreno pinpoints moment red-hot Kentucky started believing",
-      "summary": "Moreno discusses how the Wildcats have been competing at a higher level every day, spurring their recent success after posting a huge 22-point, 19-rebound double-double in a win over Sacred Heart.",
-      "url": "https://www.espn.com/video/clip/_/id/50861175/malachi-moreno-pinpoints-moment-red-hot-kentucky-started-believing",
-      "source": "ESPN",
-      "published_at": "2026-12-22T20:44:30Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "46ee98d470ba964e",
-      "title": "Alabama A&M Bulldogs vs. NC State Wolfpack: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50860944/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-22T20:13:35Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
         "Georgia"
       ],
       "breaking": false
     },
     {
-      "id": "b7d501df4ee256a2",
-      "title": "Sacred Heart Pioneers vs. Kentucky Wildcats: Game Highlights",
+      "id": "aea0bafab525415c",
+      "title": "Bryant Bulldogs vs. George Mason Patriots: Game Highlights",
       "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50860924/game-highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50863605/game-highlights",
       "source": "ESPN",
-      "published_at": "2026-12-22T20:10:37Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "cf82f11443019518",
-      "title": "College of Coastal Georgia Mariner vs. Georgia St Panthers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50860852/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-22T20:00:23Z",
+      "published_at": "2026-12-23T02:21:13Z",
       "sport": "basketball",
       "teams": [
         "Georgia"
@@ -73,28 +33,93 @@
       "breaking": false
     },
     {
-      "id": "a35179c8c96fe8d2",
-      "title": "Fairfield Stags vs. New Hampshire Wildcats: Game Highlights",
+      "id": "1fdbcd9e0b6fdefe",
+      "title": "Central Michigan Chippewas vs. Arkansas Razorbacks: Game Highlights",
       "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50860820/game-highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50863583/game-highlights",
       "source": "ESPN",
-      "published_at": "2026-12-22T19:55:20Z",
+      "published_at": "2026-12-23T02:15:46Z",
       "sport": "basketball",
       "teams": [
-        "Kentucky"
+        "Arkansas"
       ],
       "breaking": false
     },
     {
-      "id": "6fd6125128a7bea9",
-      "title": "Saint Mary-Of-The-Woods College Pomeroys vs. Southeast Missouri State Redhawks: Game Highlights",
+      "id": "7f65e8f38a8f621e",
+      "title": "Furman Paladins vs. East Tennessee State Buccaneers: Game Highlights",
       "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50860258/game-highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50863578/game-highlights",
       "source": "ESPN",
-      "published_at": "2026-12-22T18:58:05Z",
+      "published_at": "2026-12-23T02:15:29Z",
       "sport": "basketball",
       "teams": [
-        "Missouri"
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a7d4e1703e6e1747",
+      "title": "Southern Illinois Salukis vs. Drake Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50863479/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-23T02:03:57Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "09c29a90e3890ce9",
+      "title": "Louisiana Ragin' Cajuns vs. LSU Tigers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50863170/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-23T01:15:16Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f287ac53069d4544",
+      "title": "North Carolina A&T Aggies vs. Charlotte 49ers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50863138/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-23T01:06:40Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "37ab110ac7dd69bb",
+      "title": "Analyzing how Wake Forest's offense may attack Texas' defense",
+      "summary": "ESPN's Greg McElroy joins SEC Now to explain how the Demon Deacons will try and shake off the rust and get into rhythm early against the nasty Longhorn's defense.",
+      "url": "https://www.espn.com/video/clip/_/id/50862483/analyzing-how-wake-forest-offense-attack-texas-defense",
+      "source": "ESPN",
+      "published_at": "2026-12-22T23:34:27Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1108f59cfb23230c",
+      "title": "Rich Rodriguez brings Butch Jones back to West Virginia as associate head coach",
+      "summary": "West Virginia has hired Butch Jones, who coached the Mountaineers' wide receivers in 2005 and 2006 before leading programs at Arkansas State, Tennessee, Cincinnati and Central Michigan, as an associate head…",
+      "url": "https://www.espn.com/college-football/story/_/id/50862274/butch-jones-returns-west-virginia-associate-head-coach",
+      "source": "ESPN",
+      "published_at": "2026-12-22T23:07:31Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
       ],
       "breaking": false
     },
@@ -104,7 +129,7 @@
       "summary": "Following a 4-8 season, Texas A&M's leading receiver Mario Craver will enter the transfer portal, his agents told ESPN on Tuesday.",
       "url": "https://www.espn.com/college-football/story/_/id/50859119/agents-texas-top-receiver-mario-craver-enter-portal",
       "source": "ESPN",
-      "published_at": "2026-12-22T17:24:03Z",
+      "published_at": "2026-12-22T22:27:16Z",
       "sport": "football",
       "teams": [
         "Texas A&M"
@@ -134,69 +159,6 @@
       "sport": "basketball",
       "teams": [
         "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f49b01cb6e24b9b1",
-      "title": "Rueben Chinyelu keeps No. 8 Florida's repeat bid in perspective",
-      "summary": "Chinyelu joins SEC Now to explain how Todd Golden's trust helps the Gators take charge on the court and why a repeat starts with treating every opponent the same.",
-      "url": "https://www.espn.com/video/clip/_/id/50856202/rueben-chinyelu-keeps-no-8-florida-repeat-bid-perspective",
-      "source": "ESPN",
-      "published_at": "2026-12-22T09:24:23Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4f32f674d7978453",
-      "title": "'Tis the Season: The SEC crystal ball is out",
-      "summary": "SEC Network's Daymeon Fishback and Nell Fortner size up the SEC title race, call their shots for Player and Coach of the Year and predict how many teams go dancing.",
-      "url": "https://www.espn.com/video/clip/_/id/50856192/sec-crystal-ball-out",
-      "source": "ESPN",
-      "published_at": "2026-12-22T09:14:25Z",
-      "sport": "basketball",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "d5acf202ae5a2b94",
-      "title": "Todd Golden wants No. 8 Florida to define its own season",
-      "summary": "Golden joins SEC Now to explain why the Gators need to sharpen their defense, build an identity of their own and set their sights beyond outside expectations as they chase a national title.",
-      "url": "https://www.espn.com/video/clip/_/id/50856086/todd-golden-wants-no-8-florida-define-own-season",
-      "source": "ESPN",
-      "published_at": "2026-12-22T08:56:27Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "03c1b25574a5765b",
-      "title": "Northern Illinois Huskies vs. Arizona Wildcats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50854849/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-22T04:32:07Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "fb2cdaa8dfb5800d",
-      "title": "The Citadel Bulldogs vs. North Carolina Tar Heels: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50854571/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-22T04:01:12Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
       ],
       "breaking": false
     },
