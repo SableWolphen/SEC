@@ -1,44 +1,79 @@
 {
-  "updated_at": "2026-12-23T02:27:35.867883Z",
-  "checked_at": "2026-12-23T02:27:35.867883Z",
+  "updated_at": "2026-12-23T10:13:14.446264Z",
+  "checked_at": "2026-12-23T10:13:14.446264Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "2f9dc10a7bb42abc",
-      "title": "Sources: Wake Forest to hire Fresno State's Benedetto as defensive coordinator",
-      "summary": "Wake Forest and new coach Matt Entz are expected to hire Fresno State's Nick Benedetto as the school's new defensive coordinator, sources told ESPN's Pete Thamel Tuesday night, a move that will reunite the two…",
-      "url": "https://www.espn.com/college-football/story/_/id/50863368/wake-forest-add-benedetto-defensive-coordinator",
-      "source": "ESPN",
-      "published_at": "2026-12-23T02:24:36Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "aea0bafab525415c",
-      "title": "Bryant Bulldogs vs. George Mason Patriots: Game Highlights",
+      "id": "0e67c1b5526dec97",
+      "title": "UC Davis Aggies vs. Seattle U Redhawks: Game Highlights",
       "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50863605/game-highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50864913/game-highlights",
       "source": "ESPN",
-      "published_at": "2026-12-23T02:21:13Z",
+      "published_at": "2026-12-23T05:11:07Z",
       "sport": "basketball",
       "teams": [
-        "Georgia"
+        "Texas A&M"
       ],
       "breaking": false
     },
     {
-      "id": "1fdbcd9e0b6fdefe",
-      "title": "Central Michigan Chippewas vs. Arkansas Razorbacks: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50863583/game-highlights",
+      "id": "2c8f948b4d1217a9",
+      "title": "You've heard of Saint Nick, well now introducing Jolly Old Saint Fish!",
+      "summary": "The SEC Now crew gets festive as SEC Network's Daymeon Fishback becomes \"Saint Fish\" to reveal a few gifts he has for the conference, starting with UGA's third-straight NCAA berth.",
+      "url": "https://www.espn.com/video/clip/_/id/50864607/heard-saint-nick-well-now-introducing-jolly-old-saint-fish",
       "source": "ESPN",
-      "published_at": "2026-12-23T02:15:46Z",
+      "published_at": "2026-12-23T04:16:49Z",
+      "sport": "football",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "2c8f948b4d1217a9",
+      "title": "You've heard of Saint Nick, well now introducing Jolly Old Saint Fish!",
+      "summary": "The SEC Now crew gets festive as SEC Network's Daymeon Fishback becomes \"Saint Fish\" to reveal a few gifts he has for the conference, starting with UGA's third-straight NCAA berth.",
+      "url": "https://www.espn.com/video/clip/_/id/50864607/heard-saint-nick-well-now-introducing-jolly-old-saint-fish",
+      "source": "ESPN",
+      "published_at": "2026-12-23T04:16:49Z",
+      "sport": "basketball",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "a6a688d9cb613cc7",
+      "title": "Bryson Tiller details home motivation, SEC zeal, Mizzou brotherhood",
+      "summary": "Tiller shares the Tigers' drive to defend home court vs Chicago State as he discusses areas of improvement, what he is most excited for in SEC play and the Missouri comradery.",
+      "url": "https://www.espn.com/video/clip/_/id/50864573/bryson-tiller-details-home-motivation-sec-zeal-mizzou-brotherhood",
+      "source": "ESPN",
+      "published_at": "2026-12-23T04:16:21Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "44d59976b8d3c5b1",
+      "title": "Oklahoma Sooners vs. SMU Mustangs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50864301/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-23T03:38:05Z",
+      "sport": "basketball",
+      "teams": [
+        "Oklahoma"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "82b7c2fdfa23480c",
+      "title": "Crowley's Ridge College Pioneers vs. Arkansas St Red Wolves: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50864297/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-23T03:37:26Z",
       "sport": "basketball",
       "teams": [
         "Arkansas"
@@ -46,12 +81,38 @@
       "breaking": false
     },
     {
-      "id": "7f65e8f38a8f621e",
-      "title": "Furman Paladins vs. East Tennessee State Buccaneers: Game Highlights",
+      "id": "e85390f9ba2f6d4e",
+      "title": "Lehigh Mountain Hawks vs. Auburn Tigers: Game Highlights",
       "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50863578/game-highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50864230/game-highlights",
       "source": "ESPN",
-      "published_at": "2026-12-23T02:15:29Z",
+      "published_at": "2026-12-23T03:29:42Z",
+      "sport": "basketball",
+      "teams": [
+        "Auburn"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "4c08613e7912ab66",
+      "title": "Chicago State Cougars vs. Missouri Tigers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50864111/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-23T03:15:14Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "eb673ab3b1994b3c",
+      "title": "Mercer Bears vs. Tennessee Tech Golden Eagles: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50863990/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-23T03:01:45Z",
       "sport": "basketball",
       "teams": [
         "Tennessee"
@@ -59,41 +120,15 @@
       "breaking": false
     },
     {
-      "id": "a7d4e1703e6e1747",
-      "title": "Southern Illinois Salukis vs. Drake Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50863479/game-highlights",
+      "id": "2f9dc10a7bb42abc",
+      "title": "Sources: Wake Forest to hire Fresno State's Benedetto as defensive coordinator",
+      "summary": "Wake Forest and new coach Matt Entz are expected to hire Fresno State's Nick Benedetto as the school's new defensive coordinator, sources told ESPN's Pete Thamel Tuesday night, a move that will reunite the two…",
+      "url": "https://www.espn.com/college-football/story/_/id/50863368/wake-forest-add-benedetto-defensive-coordinator",
       "source": "ESPN",
-      "published_at": "2026-12-23T02:03:57Z",
-      "sport": "basketball",
+      "published_at": "2026-12-23T02:26:53Z",
+      "sport": "football",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "09c29a90e3890ce9",
-      "title": "Louisiana Ragin' Cajuns vs. LSU Tigers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50863170/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-23T01:15:16Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f287ac53069d4544",
-      "title": "North Carolina A&T Aggies vs. Charlotte 49ers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50863138/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-23T01:06:40Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
       ],
       "breaking": false
     },
@@ -291,20 +326,6 @@
       "breaking": false
     },
     {
-      "id": "1d924c2f4c6ef3e2",
-      "title": "Georgia, Notre Dame, Texas, Miami favored in CFP quarterfinals",
-      "summary": "Georgia and Notre Dame are favored in CFP quarterfinals along with lower-seeded Texas and Miami, which won first-round matchups Saturday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50838316/georgia-notre-dame-texas-miami-favored-cfp-quarters",
-      "source": "ESPN",
-      "published_at": "2026-12-20T18:00:46Z",
-      "sport": "football",
-      "teams": [
-        "Georgia",
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
       "id": "1eaa1b9d44ebbfe3",
       "title": "Quinn Ewers: College football career, stats, highlights, records",
       "summary": "Here's what you need to know about quarterback Quinn Ewers' college career at Ohio State and Texas.",
@@ -342,19 +363,6 @@
         "LSU",
         "Texas",
         "Vanderbilt"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ec5e0d4e6ff84556",
-      "title": "No. 14 LSU stuns No. 1 Houston, hands Cougars first loss of season",
-      "summary": "No. 14 LSU delivered an early-season upset, taking down No. 1 Houston 76-63 to remain undefeated.",
-      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-13/no-14-lsu-stuns-no-1-houston-hands-cougars-first-loss-season",
-      "source": "NCAA",
-      "published_at": "2026-12-14T03:54:31Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
       ],
       "breaking": false
     }
