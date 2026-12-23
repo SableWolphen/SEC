@@ -1,11 +1,50 @@
 {
-  "updated_at": "2026-12-23T10:13:14.446264Z",
-  "checked_at": "2026-12-23T10:13:14.446264Z",
+  "updated_at": "2026-12-23T17:23:37.953484Z",
+  "checked_at": "2026-12-23T17:23:37.953484Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "d3b945d36544a943",
+      "title": "Source: UTSA hiring ex-Oklahoma offensive coordinator Ben Arbuckle",
+      "summary": "UTSA is set to hire former Oklahoma offensive coordinator Ben Arbuckle for the same role, sources told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50867361/utsa-hiring-ex-oklahoma-oc-ben-arbuckle",
+      "source": "ESPN",
+      "published_at": "2026-12-23T17:04:36Z",
+      "sport": "football",
+      "teams": [
+        "Oklahoma"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "af09d43ab0549375",
+      "title": "G.J. Kinne gets new deal to remain Texas State head coach, sources say",
+      "summary": "G.J. Kinne, who had been a target of Ole Miss's offensive coordinator search, will remain at Texas State as head coach with a new contract, sources told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50867085/gj-kinne-gets-new-deal-texas-state-hc-sources-say",
+      "source": "ESPN",
+      "published_at": "2026-12-23T15:56:03Z",
+      "sport": "football",
+      "teams": [
+        "Ole Miss"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3d967604bb070b11",
+      "title": "Missouri promotes QB coach Garrett Riley to offensive coordinator",
+      "summary": "Missouri is promoting quarterback coach Garrett Riley to offensive coordinator, the school announced on Tuesday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50859146/missouri-promotes-garrett-riley-offensive-coordinator",
+      "source": "ESPN",
+      "published_at": "2026-12-23T14:23:36Z",
+      "sport": "football",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
     {
       "id": "0e67c1b5526dec97",
       "title": "UC Davis Aggies vs. Seattle U Redhawks: Game Highlights",
@@ -172,19 +211,6 @@
       "breaking": false
     },
     {
-      "id": "3d967604bb070b11",
-      "title": "Missouri promotes QB coach Garrett Riley to offensive coordinator",
-      "summary": "Missouri is promoting quarterback coach Garrett Riley to offensive coordinator, the school announced on Tuesday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50859146/missouri-promotes-garrett-riley-offensive-coordinator",
-      "source": "ESPN",
-      "published_at": "2026-12-22T17:10:26Z",
-      "sport": "football",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
       "id": "b726615c90c39ee1",
       "title": "2027 March Madness bracket predictions: Top seed lines projected on December 22",
       "summary": "Top-seeded Illinois, Houston, Texas, and Arizona headline Andy Katz's 2027 March Madness men's basketball bracket projections from December 22, 2026.",
@@ -250,19 +276,6 @@
       "breaking": false
     },
     {
-      "id": "147d6176ebc5642d",
-      "title": "Georgia makes CFP adjustments before BYU matchup",
-      "summary": "After losing in its first College Football Playoff game in each of the previous two seasons, No.",
-      "url": "https://www.espn.com/college-football/story/_/id/50849680/georgia-makes-cfp-adjustments-byu-matchup",
-      "source": "ESPN",
-      "published_at": "2026-12-21T19:59:23Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
       "id": "0cfa37abfee7749e",
       "title": "Appalachian State beats Middle Tennessee at the Myrtle Beach Bowl",
       "summary": "",
@@ -284,19 +297,6 @@
       "published_at": "2026-12-21T19:38:50Z",
       "sport": "football",
       "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "9b2a8bff149271a3",
-      "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-      "summary": "Odds and FPI predictions for the quarterfinal round of the CFP.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
-      "source": "ESPN",
-      "published_at": "2026-12-21T17:03:05Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
       "breaking": false
     },
     {
