@@ -1,18 +1,44 @@
 {
-  "updated_at": "2026-12-23T17:23:37.953484Z",
-  "checked_at": "2026-12-23T17:23:37.953484Z",
+  "updated_at": "2026-12-23T23:03:51.214994Z",
+  "checked_at": "2026-12-23T23:03:51.214994Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "50d6ea4e24cebd12",
+      "title": "Texas A&M hiring UConn athletic director David Benedict as new AD",
+      "summary": "Texas A&M is hiring UConn athletic director David Benedict as the school's new athletic director.",
+      "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict",
+      "source": "ESPN",
+      "published_at": "2026-12-23T22:08:47Z",
+      "sport": "football",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "50d6ea4e24cebd12",
+      "title": "Texas A&M hiring UConn athletic director David Benedict as new AD",
+      "summary": "Texas A&M is hiring UConn athletic director David Benedict as the school's new athletic director.",
+      "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict",
+      "source": "ESPN",
+      "published_at": "2026-12-23T22:08:47Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
       "id": "d3b945d36544a943",
       "title": "Source: UTSA hiring ex-Oklahoma offensive coordinator Ben Arbuckle",
       "summary": "UTSA is set to hire former Oklahoma offensive coordinator Ben Arbuckle for the same role, sources told ESPN.",
       "url": "https://www.espn.com/college-football/story/_/id/50867361/utsa-hiring-ex-oklahoma-oc-ben-arbuckle",
       "source": "ESPN",
-      "published_at": "2026-12-23T17:04:36Z",
+      "published_at": "2026-12-23T17:50:04Z",
       "sport": "football",
       "teams": [
         "Oklahoma"
@@ -146,19 +172,6 @@
       "breaking": false
     },
     {
-      "id": "eb673ab3b1994b3c",
-      "title": "Mercer Bears vs. Tennessee Tech Golden Eagles: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50863990/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-23T03:01:45Z",
-      "sport": "basketball",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
       "id": "2f9dc10a7bb42abc",
       "title": "Sources: Wake Forest to hire Fresno State's Benedetto as defensive coordinator",
       "summary": "Wake Forest and new coach Matt Entz are expected to hire Fresno State's Nick Benedetto as the school's new defensive coordinator, sources told ESPN's Pete Thamel Tuesday night, a move that will reunite the two…",
@@ -237,69 +250,6 @@
       "breaking": false
     },
     {
-      "id": "3229986c1d2e7ae0",
-      "title": "Matching SEC teams to your favorite Christmas movies",
-      "summary": "The SEC This Morning crew flexes their sports and holiday knowledge by connecting SEC teams with Christmas movies, starting with pairing LSU with the holiday classic, Home Alone.",
-      "url": "https://www.espn.com/video/clip/_/id/50850794/matching-sec-teams-your-favorite-christmas-movies",
-      "source": "ESPN",
-      "published_at": "2026-12-21T20:20:40Z",
-      "sport": "football",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3056c5e43a0b3969",
-      "title": "Ferris State QB Wyatt Bower to enter portal after 2 titles",
-      "summary": "Ferris State quarterback Wyatt Bower plans to enter the transfer portal after going 27-0 and winning two Division II titles following the transfer of Trinidad Chambliss to Ole Miss.",
-      "url": "https://www.espn.com/college-football/story/_/id/50850532/ferris-state-qb-wyatt-bower-enter-portal-2-titles",
-      "source": "ESPN",
-      "published_at": "2026-12-21T20:17:04Z",
-      "sport": "football",
-      "teams": [
-        "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2ac96e645ed36c12",
-      "title": "Kalani Sitake embraces BYU being the underdog vs. Georgia",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50850460/kalani-sitake-embraces-byu-being-underdog-vs-georgia",
-      "source": "ESPN",
-      "published_at": "2026-12-21T20:16:34Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0cfa37abfee7749e",
-      "title": "Appalachian State beats Middle Tennessee at the Myrtle Beach Bowl",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50850306/appalachian-state-beats-middle-tennessee-myrtle-beach-bowl",
-      "source": "ESPN",
-      "published_at": "2026-12-21T19:47:43Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "03f3ff1991008e56",
-      "title": "Top five 'Naughty and Nice' sports moments over the past week",
-      "summary": "SEC Network's Chris Doering and Peter Burns get into the holiday spirit with a \"Naughty and Nice\" list of moments over the past week from locked out fans to homefield advantages.",
-      "url": "https://www.espn.com/video/clip/_/id/50850367/top-five-naughty-nice-sports-moments-week",
-      "source": "ESPN",
-      "published_at": "2026-12-21T19:38:50Z",
-      "sport": "football",
-      "teams": [],
-      "breaking": false
-    },
-    {
       "id": "7d0db6f833e9515d",
       "title": "2027 March Madness men's bracket predictions: Andy Katz's first projections of the season",
       "summary": "Check out Andy Katz's first bracket predictions of the season with Illinois, Houston, Texas and Arizona getting the No. 1 seeds.",
@@ -348,21 +298,6 @@
       "sport": "basketball",
       "teams": [
         "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "126e92ccdecdb269",
-      "title": "Hot Half-Dozen: 6 undefeated teams remain in men's basketball",
-      "summary": "The college basketball regular season is a third over and defeat has yet to find the Spotless Six: High Point, Indiana, LSU, Oregon State, Texas and Vanderbilt.",
-      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-14/hot-half-dozen-6-undefeated-teams-remain-mens-basketball",
-      "source": "NCAA",
-      "published_at": "2026-12-14T20:45:16Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU",
-        "Texas",
-        "Vanderbilt"
       ],
       "breaking": false
     }
