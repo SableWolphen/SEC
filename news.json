@@ -1,11 +1,37 @@
 {
-  "updated_at": "2026-12-24T10:42:07.792205Z",
-  "checked_at": "2026-12-24T10:42:07.792205Z",
+  "updated_at": "2026-12-24T17:47:19.911891Z",
+  "checked_at": "2026-12-24T17:47:19.911891Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "9b2a8bff149271a3",
+      "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
+      "summary": "Odds and FPI predictions for the quarterfinal round of the CFP.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
+      "source": "ESPN",
+      "published_at": "2026-12-24T16:10:59Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "69c45d5ea9e79628",
+      "title": "Men's Power Rankings: Kentucky returns, Illinois remains at the top",
+      "summary": "The Wildcats are back in the Power Rankings after a pre-holiday break hot streak.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867410/mens-college-basketball-power-rankings-kentucky",
+      "source": "ESPN",
+      "published_at": "2026-12-24T12:36:30Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
     {
       "id": "28e67806b862bd41",
       "title": "Louisiana Ragin' Cajuns vs. Jacksonville State Gamecocks: Full Highlights",
@@ -129,19 +155,6 @@
       "sport": "basketball",
       "teams": [
         "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "44d59976b8d3c5b1",
-      "title": "Oklahoma Sooners vs. SMU Mustangs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50864301/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-23T03:38:05Z",
-      "sport": "basketball",
-      "teams": [
-        "Oklahoma"
       ],
       "breaking": false
     },
