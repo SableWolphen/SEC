@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T03:10:38.419933Z",
-  "checked_at": "2026-12-25T03:10:38.419933Z",
+  "updated_at": "2026-12-25T10:40:52.364463Z",
+  "checked_at": "2026-12-25T10:40:52.364463Z",
   "sources": [
     "NCAA",
     "ESPN"
@@ -17,7 +17,7 @@
       "teams": [
         "Alabama"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "9b2a8bff149271a3",
