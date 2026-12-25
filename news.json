@@ -1,11 +1,24 @@
 {
-  "updated_at": "2026-12-24T22:59:34.868166Z",
-  "checked_at": "2026-12-24T22:59:34.868166Z",
+  "updated_at": "2026-12-25T03:10:38.419933Z",
+  "checked_at": "2026-12-25T03:10:38.419933Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "7b179303122902ab",
+      "title": "Sources: CB Dijon Lee Jr. to enter transfer portal after two seasons at Alabama",
+      "summary": "Former five-star sophomore cornerback Dijon Lee Jr. is planning to enter the transfer portal, sources told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50875719/cb-dijon-lee-jr-enter-transfer-portal-two-seasons-alabama",
+      "source": "ESPN",
+      "published_at": "2026-12-25T00:40:37Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": true
+    },
     {
       "id": "9b2a8bff149271a3",
       "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
@@ -98,19 +111,6 @@
       "breaking": false
     },
     {
-      "id": "3d967604bb070b11",
-      "title": "Missouri promotes QB coach Garrett Riley to offensive coordinator",
-      "summary": "Missouri is promoting quarterback coach Garrett Riley to offensive coordinator, the school announced on Tuesday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50859146/missouri-promotes-garrett-riley-offensive-coordinator",
-      "source": "ESPN",
-      "published_at": "2026-12-23T14:23:36Z",
-      "sport": "football",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
       "id": "0e67c1b5526dec97",
       "title": "UC Davis Aggies vs. Seattle U Redhawks: Game Highlights",
       "summary": "",
@@ -194,19 +194,6 @@
       "sport": "football",
       "teams": [
         "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c879785a6d7a511b",
-      "title": "Texas A&M's Mario Craver latest Aggie to enter portal after 4-8 season",
-      "summary": "Following a 4-8 season, Texas A&M's leading receiver Mario Craver will enter the transfer portal, his agents told ESPN on Tuesday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50859119/agents-texas-top-receiver-mario-craver-enter-portal",
-      "source": "ESPN",
-      "published_at": "2026-12-22T22:27:16Z",
-      "sport": "football",
-      "teams": [
-        "Texas A&M"
       ],
       "breaking": false
     },
