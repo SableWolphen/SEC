@@ -1,11 +1,24 @@
 {
-  "updated_at": "2026-12-26T16:27:33.833796Z",
-  "checked_at": "2026-12-26T16:27:33.833796Z",
+  "updated_at": "2026-12-26T20:56:09.124747Z",
+  "checked_at": "2026-12-26T20:56:09.124747Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "1cf211645dc869a2",
+      "title": "Virginia Cavaliers vs. Northwestern Wildcats: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50886133/full-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-26T20:27:01Z",
+      "sport": "football",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
     {
       "id": "b14b32050f3e2d13",
       "title": "Georgia starting safety Rasean Dinkins arrested on misdemeanor speeding charges",
@@ -168,19 +181,6 @@
       "sport": "basketball",
       "teams": [
         "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2f9dc10a7bb42abc",
-      "title": "Sources: Wake Forest to hire Fresno State's Benedetto as defensive coordinator",
-      "summary": "Wake Forest and new coach Matt Entz are expected to hire Fresno State's Nick Benedetto as the school's new defensive coordinator, sources told ESPN's Pete Thamel Tuesday night, a move that will reunite the two…",
-      "url": "https://www.espn.com/college-football/story/_/id/50863368/wake-forest-add-benedetto-defensive-coordinator",
-      "source": "ESPN",
-      "published_at": "2026-12-23T02:26:53Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
       ],
       "breaking": false
     },
