@@ -1,11 +1,24 @@
 {
-  "updated_at": "2026-12-26T10:08:46.918282Z",
-  "checked_at": "2026-12-26T10:08:46.918282Z",
+  "updated_at": "2026-12-26T16:27:33.833796Z",
+  "checked_at": "2026-12-26T16:27:33.833796Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "b14b32050f3e2d13",
+      "title": "Georgia starting safety Rasean Dinkins arrested on misdemeanor speeding charges",
+      "summary": "Georgia starting safety Rasean Dinkins was arrested on misdemeanor speeding charges on Friday, according to online jail records.",
+      "url": "https://www.espn.com/college-football/story/_/id/50884444/georgia-rasean-dinkins-arrested-misdemeanor-speeding-charges",
+      "source": "ESPN",
+      "published_at": "2026-12-26T15:46:01Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
     {
       "id": "7b179303122902ab",
       "title": "Sources: CB Dijon Lee Jr. to enter transfer portal after two seasons at Alabama",
@@ -168,32 +181,6 @@
       "sport": "football",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "37ab110ac7dd69bb",
-      "title": "Analyzing how Wake Forest's offense may attack Texas' defense",
-      "summary": "ESPN's Greg McElroy joins SEC Now to explain how the Demon Deacons will try and shake off the rust and get into rhythm early against the nasty Longhorn's defense.",
-      "url": "https://www.espn.com/video/clip/_/id/50862483/analyzing-how-wake-forest-offense-attack-texas-defense",
-      "source": "ESPN",
-      "published_at": "2026-12-22T23:34:27Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1108f59cfb23230c",
-      "title": "Rich Rodriguez brings Butch Jones back to West Virginia as associate head coach",
-      "summary": "West Virginia has hired Butch Jones, who coached the Mountaineers' wide receivers in 2005 and 2006 before leading programs at Arkansas State, Tennessee, Cincinnati and Central Michigan, as an associate head…",
-      "url": "https://www.espn.com/college-football/story/_/id/50862274/butch-jones-returns-west-virginia-associate-head-coach",
-      "source": "ESPN",
-      "published_at": "2026-12-22T23:07:31Z",
-      "sport": "football",
-      "teams": [
-        "Tennessee"
       ],
       "breaking": false
     },
