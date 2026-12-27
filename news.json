@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T20:56:09.124747Z",
-  "checked_at": "2026-12-26T20:56:09.124747Z",
+  "updated_at": "2026-12-27T00:52:42.286005Z",
+  "checked_at": "2026-12-27T00:52:42.286005Z",
   "sources": [
     "NCAA",
     "ESPN"
@@ -147,17 +147,6 @@
       "teams": [
         "Texas A&M"
       ],
-      "breaking": false
-    },
-    {
-      "id": "2c8f948b4d1217a9",
-      "title": "You've heard of Saint Nick, well now introducing Jolly Old Saint Fish!",
-      "summary": "The SEC Now crew gets festive as SEC Network's Daymeon Fishback becomes \"Saint Fish\" to reveal a few gifts he has for the conference, starting with UGA's third-straight NCAA berth.",
-      "url": "https://www.espn.com/video/clip/_/id/50864607/heard-saint-nick-well-now-introducing-jolly-old-saint-fish",
-      "source": "ESPN",
-      "published_at": "2026-12-23T04:16:49Z",
-      "sport": "football",
-      "teams": [],
       "breaking": false
     },
     {
