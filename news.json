@@ -1,11 +1,50 @@
 {
-  "updated_at": "2026-12-27T19:50:16.302233Z",
-  "checked_at": "2026-12-27T19:50:16.302233Z",
+  "updated_at": "2026-12-27T23:58:17.806038Z",
+  "checked_at": "2026-12-27T23:58:17.806038Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "37dee557695617b9",
+      "title": "Missouri Baptist Spartans vs. Saint Louis Billikens: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50894869/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-27T22:08:27Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "838fd2488762dc4d",
+      "title": "Sources: Mark Stoops to take over as Missouri DC as Batoon leaves for Stanford",
+      "summary": "Mark Stoops has agreed to a deal to become the new defensive coordinator at Missouri, sources said, after Corey Batoon accepted the job as Stanford's DC.",
+      "url": "https://www.espn.com/college-football/story/_/id/50893297/mark-stoops-missouri-dc-corey-batoon-stanford",
+      "source": "ESPN",
+      "published_at": "2026-12-27T21:35:32Z",
+      "sport": "football",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "40f62a6ee5c7f37c",
+      "title": "Source: Ole Miss' Austin Thomas changes mind, won't be taking UNC GM job",
+      "summary": "Ole Miss general manager Austin Thomas has changed his mind and has decided not to take the North Carolina football GM job, a source confirmed to ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50893710/ole-miss-austin-thomas-taking-unc-gm-job",
+      "source": "ESPN",
+      "published_at": "2026-12-27T20:50:34Z",
+      "sport": "football",
+      "teams": [
+        "Ole Miss"
+      ],
+      "breaking": false
+    },
     {
       "id": "1cf211645dc869a2",
       "title": "Virginia Cavaliers vs. Northwestern Wildcats: Full Highlights",
@@ -107,19 +146,6 @@
       "sport": "basketball",
       "teams": [
         "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d3b945d36544a943",
-      "title": "Source: UTSA hiring ex-Oklahoma offensive coordinator Ben Arbuckle",
-      "summary": "UTSA is set to hire former Oklahoma offensive coordinator Ben Arbuckle for the same role, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50867361/utsa-hiring-ex-oklahoma-oc-ben-arbuckle",
-      "source": "ESPN",
-      "published_at": "2026-12-23T17:50:04Z",
-      "sport": "football",
-      "teams": [
-        "Oklahoma"
       ],
       "breaking": false
     },
