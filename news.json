@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T07:18:54.310008Z",
-  "checked_at": "2026-12-27T07:18:54.310008Z",
+  "updated_at": "2026-12-27T14:40:27.466659Z",
+  "checked_at": "2026-12-27T14:40:27.466659Z",
   "sources": [
     "NCAA",
     "ESPN"
@@ -150,30 +150,6 @@
       "breaking": false
     },
     {
-      "id": "2c8f948b4d1217a9",
-      "title": "You've heard of Saint Nick, well now introducing Jolly Old Saint Fish!",
-      "summary": "The SEC Now crew gets festive as SEC Network's Daymeon Fishback becomes \"Saint Fish\" to reveal a few gifts he has for the conference, starting with UGA's third-straight NCAA berth.",
-      "url": "https://www.espn.com/video/clip/_/id/50864607/heard-saint-nick-well-now-introducing-jolly-old-saint-fish",
-      "source": "ESPN",
-      "published_at": "2026-12-23T04:16:49Z",
-      "sport": "basketball",
-      "teams": [],
-      "breaking": false
-    },
-    {
-      "id": "a6a688d9cb613cc7",
-      "title": "Bryson Tiller details home motivation, SEC zeal, Mizzou brotherhood",
-      "summary": "Tiller shares the Tigers' drive to defend home court vs Chicago State as he discusses areas of improvement, what he is most excited for in SEC play and the Missouri comradery.",
-      "url": "https://www.espn.com/video/clip/_/id/50864573/bryson-tiller-details-home-motivation-sec-zeal-mizzou-brotherhood",
-      "source": "ESPN",
-      "published_at": "2026-12-23T04:16:21Z",
-      "sport": "basketball",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
       "id": "b726615c90c39ee1",
       "title": "2027 March Madness bracket predictions: Top seed lines projected on December 22",
       "summary": "Top-seeded Illinois, Houston, Texas, and Arizona headline Andy Katz's 2027 March Madness men's basketball bracket projections from December 22, 2026.",
@@ -222,19 +198,6 @@
       "sport": "football",
       "teams": [
         "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0d14f88a2d277684",
-      "title": "Inside Missouri’s December gauntlet in men’s college basketball",
-      "summary": "The Missouri Tigers have had a challenging schedule, with more ranked teams a head. The question remains, can the Tigers grab a ranked win and turn it around?",
-      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-18/inside-missouris-december-gauntlet-mens-college-basketball",
-      "source": "NCAA",
-      "published_at": "2026-12-18T13:41:51Z",
-      "sport": "basketball",
-      "teams": [
-        "Missouri"
       ],
       "breaking": false
     }
