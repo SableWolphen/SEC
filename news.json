@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T14:40:27.466659Z",
-  "checked_at": "2026-12-27T14:40:27.466659Z",
+  "updated_at": "2026-12-27T19:50:16.302233Z",
+  "checked_at": "2026-12-27T19:50:16.302233Z",
   "sources": [
     "NCAA",
     "ESPN"
@@ -120,19 +120,6 @@
       "sport": "football",
       "teams": [
         "Oklahoma"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "af09d43ab0549375",
-      "title": "G.J. Kinne gets new deal to remain Texas State head coach, sources say",
-      "summary": "G.J. Kinne, who had been a target of Ole Miss's offensive coordinator search, will remain at Texas State as head coach with a new contract, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50867085/gj-kinne-gets-new-deal-texas-state-hc-sources-say",
-      "source": "ESPN",
-      "published_at": "2026-12-23T15:56:03Z",
-      "sport": "football",
-      "teams": [
-        "Ole Miss"
       ],
       "breaking": false
     },
