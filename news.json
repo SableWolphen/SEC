@@ -1,21 +1,47 @@
 {
-  "updated_at": "2026-12-28T06:46:02.829581Z",
-  "checked_at": "2026-12-28T06:46:02.829581Z",
+  "updated_at": "2026-12-28T17:53:17.438787Z",
+  "checked_at": "2026-12-28T17:53:17.438787Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "37dee557695617b9",
-      "title": "Missouri Baptist Spartans vs. Saint Louis Billikens: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50894869/game-highlights",
+      "id": "f635f9031cd50608",
+      "title": "Wake Forest hires Florida QB coach Joe Craddock as offensive coordinator",
+      "summary": "Wake Forest has hired Florida quarterbacks coach Joe Craddock as its new offensive coordinator.",
+      "url": "https://www.espn.com/college-football/story/_/id/50901688/wake-forest-hires-florida-qb-coach-joe-craddock-oc",
       "source": "ESPN",
-      "published_at": "2026-12-27T22:08:27Z",
-      "sport": "basketball",
+      "published_at": "2026-12-28T17:23:38Z",
+      "sport": "football",
       "teams": [
-        "Missouri"
+        "Florida"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "7ec1659b33b1defb",
+      "title": "Sources: Ole Miss set to hire Texas Tech's Mack Leftwich as OC",
+      "summary": "Texas Tech offensive coordinator Mack Leftwich has informed school officials that he's leaving for the same role at Ole Miss, sources told ESPN's Pete Thamel on Monday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50900883/sources-ole-miss-set-hire-texas-tech-mack-leftwich-oc",
+      "source": "ESPN",
+      "published_at": "2026-12-28T15:38:13Z",
+      "sport": "football",
+      "teams": [
+        "Ole Miss"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9b2a8bff149271a3",
+      "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
+      "summary": "Odds and FPI predictions for the quarterfinal round of the CFP.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
+      "source": "ESPN",
+      "published_at": "2026-12-28T14:37:58Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
       ],
       "breaking": false
     },
@@ -42,6 +68,19 @@
       "sport": "football",
       "teams": [
         "Ole Miss"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "463a935625d764ef",
+      "title": "LSU continues to climb in Andy Katz's latest Power 44 rankings",
+      "summary": "Top five holds, while LSU continues to climb in Andy Katz's latest Power 44 rankings. Check out Katz's newest rendition.",
+      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-27/lsu-continues-climb-andy-katzs-latest-power-44-rankings",
+      "source": "NCAA",
+      "published_at": "2026-12-27T15:00:07Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
       ],
       "breaking": false
     },
@@ -85,32 +124,6 @@
       "breaking": false
     },
     {
-      "id": "9b2a8bff149271a3",
-      "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-      "summary": "Odds and FPI predictions for the quarterfinal round of the CFP.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
-      "source": "ESPN",
-      "published_at": "2026-12-24T16:10:59Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "69c45d5ea9e79628",
-      "title": "Men's Power Rankings: Kentucky returns, Illinois remains at the top",
-      "summary": "The Wildcats are back in the Power Rankings after a pre-holiday break hot streak.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867410/mens-college-basketball-power-rankings-kentucky",
-      "source": "ESPN",
-      "published_at": "2026-12-24T12:36:30Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
       "id": "28e67806b862bd41",
       "title": "Louisiana Ragin' Cajuns vs. Jacksonville State Gamecocks: Full Highlights",
       "summary": "",
@@ -120,45 +133,6 @@
       "sport": "football",
       "teams": [
         "South Carolina"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "50d6ea4e24cebd12",
-      "title": "Texas A&M hiring UConn athletic director David Benedict as new AD",
-      "summary": "Texas A&M is hiring UConn athletic director David Benedict as the school's new athletic director.",
-      "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict",
-      "source": "ESPN",
-      "published_at": "2026-12-23T22:08:47Z",
-      "sport": "football",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "50d6ea4e24cebd12",
-      "title": "Texas A&M hiring UConn athletic director David Benedict as new AD",
-      "summary": "Texas A&M is hiring UConn athletic director David Benedict as the school's new athletic director.",
-      "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict",
-      "source": "ESPN",
-      "published_at": "2026-12-23T22:08:47Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0e67c1b5526dec97",
-      "title": "UC Davis Aggies vs. Seattle U Redhawks: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50864913/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-23T05:11:07Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
       ],
       "breaking": false
     },
