@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:19:39.681865Z",
+  "updated_at": "2026-12-28T23:56:30.144782Z",
   "sports": {
     "basketball": {
       "season": 2027,
@@ -4408,23 +4408,6 @@
           "provisional": false
         },
         {
-          "id": "basketball-2027-401902309",
-          "sport": "basketball",
-          "season": 2027,
-          "week": 9,
-          "kickoff_at": "2027-01-02T19:00:00Z",
-          "away_code": "238",
-          "home_code": "2633",
-          "away_name": "Vanderbilt Commodores",
-          "home_name": "Tennessee Volunteers",
-          "away_score": null,
-          "home_score": null,
-          "winner_code": null,
-          "game_status": "scheduled",
-          "source": "ESPN",
-          "provisional": false
-        },
-        {
           "id": "basketball-2027-401902304",
           "sport": "basketball",
           "season": 2027,
@@ -4485,6 +4468,23 @@
           "home_code": "251",
           "away_name": "Florida Gators",
           "home_name": "Texas Longhorns",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
+          "id": "basketball-2027-401902309",
+          "sport": "basketball",
+          "season": 2027,
+          "week": 10,
+          "kickoff_at": "2027-01-03T01:00:00Z",
+          "away_code": "238",
+          "home_code": "2633",
+          "away_name": "Vanderbilt Commodores",
+          "home_name": "Tennessee Volunteers",
           "away_score": null,
           "home_score": null,
           "winner_code": null,
@@ -8256,22 +8256,22 @@
         "99": 32
       },
       "sec_team_game_counts": {
-        "245": 42,
-        "238": 44,
-        "57": 47,
-        "2633": 50,
-        "333": 43,
-        "344": 43,
-        "2579": 44,
-        "251": 46,
         "145": 43,
+        "251": 46,
+        "57": 47,
         "8": 45,
+        "245": 42,
+        "142": 45,
+        "238": 44,
         "2": 52,
-        "61": 45,
+        "2633": 50,
+        "2579": 44,
+        "333": 43,
         "99": 43,
         "96": 44,
         "201": 42,
-        "142": 45
+        "344": 43,
+        "61": 45
       },
       "warning": null
     },
@@ -13990,22 +13990,22 @@
         "99": 54
       },
       "sec_team_game_counts": {
-        "245": 0,
-        "238": 0,
-        "57": 18,
-        "2633": 0,
-        "333": 0,
-        "344": 0,
-        "2579": 0,
-        "251": 0,
         "145": 46,
+        "251": 0,
+        "57": 18,
         "8": 0,
+        "245": 0,
+        "142": 54,
+        "238": 0,
         "2": 0,
-        "61": 55,
+        "2633": 0,
+        "2579": 0,
+        "333": 0,
         "99": 54,
         "96": 55,
         "201": 56,
-        "142": 54
+        "344": 0,
+        "61": 55
       },
       "warning": null
     }
