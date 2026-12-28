@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T00:13:29.264571Z",
+  "updated_at": "2026-12-28T10:19:39.681865Z",
   "sports": {
     "basketball": {
       "season": 2027,
@@ -8256,22 +8256,22 @@
         "99": 32
       },
       "sec_team_game_counts": {
-        "142": 45,
-        "96": 44,
-        "2633": 50,
-        "333": 43,
-        "99": 43,
-        "2579": 44,
+        "245": 42,
         "238": 44,
         "57": 47,
-        "8": 45,
-        "61": 45,
-        "2": 52,
+        "2633": 50,
+        "333": 43,
+        "344": 43,
+        "2579": 44,
         "251": 46,
         "145": 43,
-        "344": 43,
-        "245": 42,
-        "201": 42
+        "8": 45,
+        "2": 52,
+        "61": 45,
+        "99": 43,
+        "96": 44,
+        "201": 42,
+        "142": 45
       },
       "warning": null
     },
@@ -10268,6 +10268,23 @@
           "provisional": false
         },
         {
+          "id": "baseball-2027-401955503",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 7,
+          "kickoff_at": "2027-03-19T23:00:00Z",
+          "away_code": "57",
+          "home_code": "320",
+          "away_name": "South Alabama Jaguars",
+          "home_name": "Arkansas State Red Wolves",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "baseball-2027-401954191",
           "sport": "baseball",
           "season": 2027,
@@ -10404,6 +10421,23 @@
           "provisional": false
         },
         {
+          "id": "baseball-2027-401955504",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 7,
+          "kickoff_at": "2027-03-20T23:00:00Z",
+          "away_code": "57",
+          "home_code": "320",
+          "away_name": "South Alabama Jaguars",
+          "home_name": "Arkansas State Red Wolves",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
+        },
+        {
           "id": "baseball-2027-401943201",
           "sport": "baseball",
           "season": 2027,
@@ -10436,6 +10470,23 @@
           "game_status": "scheduled",
           "source": "ESPN",
           "provisional": true
+        },
+        {
+          "id": "baseball-2027-401955505",
+          "sport": "baseball",
+          "season": 2027,
+          "week": 7,
+          "kickoff_at": "2027-03-21T18:00:00Z",
+          "away_code": "57",
+          "home_code": "320",
+          "away_name": "South Alabama Jaguars",
+          "home_name": "Arkansas State Red Wolves",
+          "away_score": null,
+          "home_score": null,
+          "winner_code": null,
+          "game_status": "scheduled",
+          "source": "ESPN",
+          "provisional": false
         },
         {
           "id": "baseball-2027-401954193",
@@ -13933,28 +13984,28 @@
         "201": 56,
         "333": 0,
         "344": 0,
-        "57": 15,
+        "57": 18,
         "61": 55,
         "96": 55,
         "99": 54
       },
       "sec_team_game_counts": {
-        "142": 54,
-        "96": 55,
+        "245": 0,
+        "238": 0,
+        "57": 18,
         "2633": 0,
         "333": 0,
-        "99": 54,
+        "344": 0,
         "2579": 0,
-        "238": 0,
-        "57": 15,
-        "8": 0,
-        "61": 55,
-        "2": 0,
         "251": 0,
         "145": 46,
-        "344": 0,
-        "245": 0,
-        "201": 56
+        "8": 0,
+        "2": 0,
+        "61": 55,
+        "99": 54,
+        "96": 55,
+        "201": 56,
+        "142": 54
       },
       "warning": null
     }
