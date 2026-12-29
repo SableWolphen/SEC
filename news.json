@@ -1,18 +1,68 @@
 {
-  "updated_at": "2026-12-28T17:53:17.438787Z",
-  "checked_at": "2026-12-28T17:53:17.438787Z",
+  "updated_at": "2026-12-29T01:57:19.383862Z",
+  "checked_at": "2026-12-29T01:57:19.383862Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "08c09fa932ff27fd",
+      "title": "Rose Bowl organizers say safety top of mind with heavy rain expected for game",
+      "summary": "With heavy rainfall expected in the Pasadena area and throughout Los Angeles on Friday, Rose Bowl organizers are tracking weather forecasts for potential safety risks ahead of the CFP quarterfinal between No.",
+      "url": "https://www.espn.com/college-football/story/_/id/50905536/rose-bowl-organizers-monitoring-weather-forecasts-confident-preparations-heavy-rainfall-expected",
+      "source": "ESPN",
+      "published_at": "2026-12-29T01:50:20Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a320b800aec1b858",
+      "title": "Pat Bradley describes the state of the SEC in college basketball",
+      "summary": "With eight teams from the conference ranked in the AP Top 25, SEC Now's Bradley breaks down how the Southeastern Conference looks going into conference play.",
+      "url": "https://www.espn.com/video/clip/_/id/50904912/pat-bradley-describes-state-sec-college-basketball",
+      "source": "ESPN",
+      "published_at": "2026-12-29T00:25:58Z",
+      "sport": "basketball",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "2c499fcdf69b8e61",
+      "title": "5-seed Texas illustrates the excitement of preparing for the Rose Bowl",
+      "summary": "The Longhorns share the thrill of gearing up to face 4-seed Wake Forest in what Justin Cryer calls \"the best game in college football\" as Arch Manning shares a Rose Bowl memory.",
+      "url": "https://www.espn.com/video/clip/_/id/50904908/5-seed-texas-illustrates-excitement-preparing-rose-bowl",
+      "source": "ESPN",
+      "published_at": "2026-12-29T00:25:05Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9dad3554610d719c",
+      "title": "Rose Bowl weather forecast worsens, impacting betting line",
+      "summary": "As a series of storms takes aim at Southern California, the total for Friday's Rose Bowl between Wake Forest and Texas dropped five points on Monday to 46.5.",
+      "url": "https://www.espn.com/college-football/story/_/id/50903044/rose-bowl-weather-forecast-worsens-impacting-betting-line",
+      "source": "ESPN",
+      "published_at": "2026-12-28T22:06:49Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
       "id": "f635f9031cd50608",
       "title": "Wake Forest hires Florida QB coach Joe Craddock as offensive coordinator",
       "summary": "Wake Forest has hired Florida quarterbacks coach Joe Craddock as its new offensive coordinator.",
       "url": "https://www.espn.com/college-football/story/_/id/50901688/wake-forest-hires-florida-qb-coach-joe-craddock-oc",
       "source": "ESPN",
-      "published_at": "2026-12-28T17:23:38Z",
+      "published_at": "2026-12-28T21:52:04Z",
       "sport": "football",
       "teams": [
         "Florida"
@@ -20,17 +70,30 @@
       "breaking": true
     },
     {
+      "id": "737ba01ec1a5a107",
+      "title": "Florida Tech Panthers vs. Florida Gulf Coast Eagles: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50903246/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-28T20:58:30Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
       "id": "7ec1659b33b1defb",
-      "title": "Sources: Ole Miss set to hire Texas Tech's Mack Leftwich as OC",
-      "summary": "Texas Tech offensive coordinator Mack Leftwich has informed school officials that he's leaving for the same role at Ole Miss, sources told ESPN's Pete Thamel on Monday.",
+      "title": "Ole Miss hires Texas Tech OC Mack Leftwich for same role",
+      "summary": "Ole Miss has hired Texas Tech offensive coordinator Mack Leftwich for the same role, the Rebels announced on Monday.",
       "url": "https://www.espn.com/college-football/story/_/id/50900883/sources-ole-miss-set-hire-texas-tech-mack-leftwich-oc",
       "source": "ESPN",
-      "published_at": "2026-12-28T15:38:13Z",
+      "published_at": "2026-12-28T20:25:57Z",
       "sport": "football",
       "teams": [
         "Ole Miss"
       ],
-      "breaking": false
+      "breaking": true
     },
     {
       "id": "9b2a8bff149271a3",
@@ -38,7 +101,7 @@
       "summary": "Odds and FPI predictions for the quarterfinal round of the CFP.",
       "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
       "source": "ESPN",
-      "published_at": "2026-12-28T14:37:58Z",
+      "published_at": "2026-12-28T19:25:35Z",
       "sport": "football",
       "teams": [
         "Georgia"
@@ -120,19 +183,6 @@
       "sport": "football",
       "teams": [
         "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "28e67806b862bd41",
-      "title": "Louisiana Ragin' Cajuns vs. Jacksonville State Gamecocks: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50870860/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-24T03:48:17Z",
-      "sport": "football",
-      "teams": [
-        "South Carolina"
       ],
       "breaking": false
     },
