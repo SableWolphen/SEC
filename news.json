@@ -1,11 +1,63 @@
 {
-  "updated_at": "2026-12-29T09:40:45.071294Z",
-  "checked_at": "2026-12-29T09:40:45.071294Z",
+  "updated_at": "2026-12-29T18:05:37.713095Z",
+  "checked_at": "2026-12-29T18:05:37.713095Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "b6d54c5c91306a18",
+      "title": "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
+      "summary": "Tennessee All-America DT Xavier Gilliam, the top interior defensive lineman in college football, will declare for the NFL draft, reports ESPN's Adam Schefter and Pete Thamel.",
+      "url": "https://www.espn.com/college-football/story/_/id/50910559/vols-gilliam-espn-top-ranked-dt-declare-nfl-draft",
+      "source": "ESPN",
+      "published_at": "2026-12-29T16:58:55Z",
+      "sport": "football",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d0553b24404c6d25",
+      "title": "Desmond Howard: Arch needs to play his ‘A-Game’ for Texas to beat Wake Forest",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50909556/arch-needs-play-a-game-texas-beat-wake-forest",
+      "source": "ESPN",
+      "published_at": "2026-12-29T14:07:30Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9b2a8bff149271a3",
+      "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
+      "summary": "Odds and FPI predictions for the quarterfinal round of the CFP.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
+      "source": "ESPN",
+      "published_at": "2026-12-29T13:57:22Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "40864b86e22eb6de",
+      "title": "NCAA Bracketology: Predicting the 2027 men's March Madness field",
+      "summary": "The Longhorns remain overlooked -- but could finally change that by handling the gauntlet that is the SEC.",
+      "url": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
+      "source": "ESPN",
+      "published_at": "2026-12-29T13:12:31Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
     {
       "id": "21fd294aff29a5f6",
       "title": "How Chris Beard's recruiting strategy uniquely strengthens Ole Miss",
@@ -33,151 +85,6 @@
       "breaking": false
     },
     {
-      "id": "6e14539e9153deaf",
-      "title": "Pat Bradley challenges No. 25 Kentucky after defeating Gardner-Webb",
-      "summary": "SEC Network's Bradley analyzes the Wildcats' performance against the Runnin' Bulldogs as he challenges them to win aspects like the turnover battle heading into SEC play.",
-      "url": "https://www.espn.com/video/clip/_/id/50906744/pat-bradley-challenges-no-25-kentucky-defeating-gardner-webb",
-      "source": "ESPN",
-      "published_at": "2026-12-29T04:47:38Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia",
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b53b9b9c08875dea",
-      "title": "Kam Williams credits No. 25 Kentucky's mindset during win streak",
-      "summary": "After scoring a career-high 21 points and adding six assists in the win over Gardner-Webb, Williams joins SEC Now to explain how Kentucky's mentality has fueled its seven-game winning streak.",
-      "url": "https://www.espn.com/video/clip/_/id/50906213/kam-williams-credits-no-25-kentucky-mindset-win-streak",
-      "source": "ESPN",
-      "published_at": "2026-12-29T03:21:49Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "bd134dc8d8422297",
-      "title": "Tennessee Southern Firehawks vs. Austin Peay Governors: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50906194/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T03:16:30Z",
-      "sport": "basketball",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "847f3eb95fcab69d",
-      "title": "West Florida Argonauts vs. Tarleton Texans: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50906182/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T03:13:52Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9f76c8df71d13e86",
-      "title": "UL Monroe Warhawks vs. Oklahoma Sooners: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50906121/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T03:10:17Z",
-      "sport": "basketball",
-      "teams": [
-        "Oklahoma"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "483f12a9f4be49e9",
-      "title": "Washington State Cougars vs. LSU Tigers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50906014/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T03:02:33Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "8638e1c939838e63",
-      "title": "Stetson Hatters vs. Central Arkansas Bears: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50905919/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T02:47:41Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9ee79c477b52166d",
-      "title": "Campbell Fighting Camels vs. Mississippi State Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50905886/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T02:41:23Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia",
-        "Mississippi State"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e46c0faced4382bf",
-      "title": "Ilias Kamardine talks Ole Miss' defensive mentality, conference play",
-      "summary": "Kamardine recalls how the No. 19 Rebels' focus on playing hard fueled 31 Jackson State turnovers as he discusses an intentional approach ahead of their conference opener vs. UGA.",
-      "url": "https://www.espn.com/video/clip/_/id/50905884/ilias-kamardine-talks-ole-miss-defensive-mentality-conference-play",
-      "source": "ESPN",
-      "published_at": "2026-12-29T02:40:40Z",
-      "sport": "basketball",
-      "teams": [
-        "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b488d26f6761e7ac",
-      "title": "Bethel (TN) Wildcats vs. Western Kentucky Hilltoppers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50905856/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T02:35:11Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "cf921562f8c8e3c5",
-      "title": "Jackson State Tigers vs. Ole Miss Rebels: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50905705/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T02:08:24Z",
-      "sport": "basketball",
-      "teams": [
-        "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
       "id": "08c09fa932ff27fd",
       "title": "Rose Bowl organizers say safety top of mind with heavy rain expected for game",
       "summary": "With heavy rainfall expected in the Pasadena area and throughout Los Angeles on Friday, Rose Bowl organizers are tracking weather forecasts for potential safety risks ahead of the CFP quarterfinal between No.",
@@ -188,44 +95,6 @@
       "teams": [
         "Texas"
       ],
-      "breaking": false
-    },
-    {
-      "id": "76f57efe82e07681",
-      "title": "Gardner-Webb Bulldogs vs. Kentucky Wildcats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50905676/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T02:00:30Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia",
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "62fcd4298867cf85",
-      "title": "Notre Dame (MD) Gators vs. James Madison Dukes: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50905633/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T01:57:03Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a320b800aec1b858",
-      "title": "Pat Bradley describes the state of the SEC in college basketball",
-      "summary": "With eight teams from the conference ranked in the AP Top 25, SEC Now's Bradley breaks down how the Southeastern Conference looks going into conference play.",
-      "url": "https://www.espn.com/video/clip/_/id/50904912/pat-bradley-describes-state-sec-college-basketball",
-      "source": "ESPN",
-      "published_at": "2026-12-29T00:25:58Z",
-      "sport": "basketball",
-      "teams": [],
       "breaking": false
     },
     {
@@ -281,19 +150,6 @@
       "breaking": false
     },
     {
-      "id": "9b2a8bff149271a3",
-      "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-      "summary": "Odds and FPI predictions for the quarterfinal round of the CFP.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
-      "source": "ESPN",
-      "published_at": "2026-12-28T19:25:35Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
       "id": "838fd2488762dc4d",
       "title": "Sources: Mark Stoops to take over as Missouri DC as Batoon leaves for Stanford",
       "summary": "Mark Stoops has agreed to a deal to become the new defensive coordinator at Missouri, sources said, after Corey Batoon accepted the job as Stanford's DC.",
@@ -333,32 +189,6 @@
       "breaking": false
     },
     {
-      "id": "1cf211645dc869a2",
-      "title": "Virginia Cavaliers vs. Northwestern Wildcats: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50886133/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-26T20:27:01Z",
-      "sport": "football",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b14b32050f3e2d13",
-      "title": "Georgia starting safety Rasean Dinkins arrested on misdemeanor speeding charges",
-      "summary": "Georgia starting safety Rasean Dinkins was arrested on misdemeanor speeding charges on Friday, according to online jail records.",
-      "url": "https://www.espn.com/college-football/story/_/id/50884444/georgia-rasean-dinkins-arrested-misdemeanor-speeding-charges",
-      "source": "ESPN",
-      "published_at": "2026-12-26T15:46:01Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
       "id": "b726615c90c39ee1",
       "title": "2027 March Madness bracket predictions: Top seed lines projected on December 22",
       "summary": "Top-seeded Illinois, Houston, Texas, and Arizona headline Andy Katz's 2027 March Madness men's basketball bracket projections from December 22, 2026.",
@@ -394,19 +224,6 @@
       "sport": "basketball",
       "teams": [
         "Alabama"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1eaa1b9d44ebbfe3",
-      "title": "Quinn Ewers: College football career, stats, highlights, records",
-      "summary": "Here's what you need to know about quarterback Quinn Ewers' college career at Ohio State and Texas.",
-      "url": "https://www.ncaa.com/news/football/article/2026-12-20/quinn-ewers-college-football-career-stats-highlights-records",
-      "source": "NCAA",
-      "published_at": "2026-12-20T16:01:38Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     }
