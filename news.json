@@ -1,21 +1,219 @@
 {
-  "updated_at": "2026-12-29T01:57:19.383862Z",
-  "checked_at": "2026-12-29T01:57:19.383862Z",
+  "updated_at": "2026-12-29T09:40:45.071294Z",
+  "checked_at": "2026-12-29T09:40:45.071294Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "21fd294aff29a5f6",
+      "title": "How Chris Beard's recruiting strategy uniquely strengthens Ole Miss",
+      "summary": "After capping a strong nonconference schedule with a statement win, SEC Network's Pat Bradley dissects how Beard's approach to the transfer portal benefits the No. 19 Rebels.",
+      "url": "https://www.espn.com/video/clip/_/id/50906785/how-chris-beard-recruiting-strategy-uniquely-strengthens-ole-miss",
+      "source": "ESPN",
+      "published_at": "2026-12-29T04:48:23Z",
+      "sport": "basketball",
+      "teams": [
+        "Ole Miss"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "3f342dbbb59f16f8",
+      "title": "Pat Bradley says LSU has one of college hoops most productive PGs",
+      "summary": "Bradley praises Donovan Dent's efficiency and play-making ability, ranking him amongst the top \"in all of college basketball\" as he highlights how the No. 4 Tigers impress him.",
+      "url": "https://www.espn.com/video/clip/_/id/50906771/pat-bradley-says-lsu-one-college-hoops-most-productive-pgs",
+      "source": "ESPN",
+      "published_at": "2026-12-29T04:48:05Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "6e14539e9153deaf",
+      "title": "Pat Bradley challenges No. 25 Kentucky after defeating Gardner-Webb",
+      "summary": "SEC Network's Bradley analyzes the Wildcats' performance against the Runnin' Bulldogs as he challenges them to win aspects like the turnover battle heading into SEC play.",
+      "url": "https://www.espn.com/video/clip/_/id/50906744/pat-bradley-challenges-no-25-kentucky-defeating-gardner-webb",
+      "source": "ESPN",
+      "published_at": "2026-12-29T04:47:38Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia",
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b53b9b9c08875dea",
+      "title": "Kam Williams credits No. 25 Kentucky's mindset during win streak",
+      "summary": "After scoring a career-high 21 points and adding six assists in the win over Gardner-Webb, Williams joins SEC Now to explain how Kentucky's mentality has fueled its seven-game winning streak.",
+      "url": "https://www.espn.com/video/clip/_/id/50906213/kam-williams-credits-no-25-kentucky-mindset-win-streak",
+      "source": "ESPN",
+      "published_at": "2026-12-29T03:21:49Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "bd134dc8d8422297",
+      "title": "Tennessee Southern Firehawks vs. Austin Peay Governors: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50906194/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T03:16:30Z",
+      "sport": "basketball",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "847f3eb95fcab69d",
+      "title": "West Florida Argonauts vs. Tarleton Texans: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50906182/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T03:13:52Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9f76c8df71d13e86",
+      "title": "UL Monroe Warhawks vs. Oklahoma Sooners: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50906121/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T03:10:17Z",
+      "sport": "basketball",
+      "teams": [
+        "Oklahoma"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "483f12a9f4be49e9",
+      "title": "Washington State Cougars vs. LSU Tigers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50906014/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T03:02:33Z",
+      "sport": "basketball",
+      "teams": [
+        "LSU"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "8638e1c939838e63",
+      "title": "Stetson Hatters vs. Central Arkansas Bears: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50905919/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T02:47:41Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9ee79c477b52166d",
+      "title": "Campbell Fighting Camels vs. Mississippi State Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50905886/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T02:41:23Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia",
+        "Mississippi State"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e46c0faced4382bf",
+      "title": "Ilias Kamardine talks Ole Miss' defensive mentality, conference play",
+      "summary": "Kamardine recalls how the No. 19 Rebels' focus on playing hard fueled 31 Jackson State turnovers as he discusses an intentional approach ahead of their conference opener vs. UGA.",
+      "url": "https://www.espn.com/video/clip/_/id/50905884/ilias-kamardine-talks-ole-miss-defensive-mentality-conference-play",
+      "source": "ESPN",
+      "published_at": "2026-12-29T02:40:40Z",
+      "sport": "basketball",
+      "teams": [
+        "Ole Miss"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b488d26f6761e7ac",
+      "title": "Bethel (TN) Wildcats vs. Western Kentucky Hilltoppers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50905856/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T02:35:11Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "cf921562f8c8e3c5",
+      "title": "Jackson State Tigers vs. Ole Miss Rebels: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50905705/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T02:08:24Z",
+      "sport": "basketball",
+      "teams": [
+        "Ole Miss"
+      ],
+      "breaking": false
+    },
+    {
       "id": "08c09fa932ff27fd",
       "title": "Rose Bowl organizers say safety top of mind with heavy rain expected for game",
       "summary": "With heavy rainfall expected in the Pasadena area and throughout Los Angeles on Friday, Rose Bowl organizers are tracking weather forecasts for potential safety risks ahead of the CFP quarterfinal between No.",
       "url": "https://www.espn.com/college-football/story/_/id/50905536/rose-bowl-organizers-monitoring-weather-forecasts-confident-preparations-heavy-rainfall-expected",
       "source": "ESPN",
-      "published_at": "2026-12-29T01:50:20Z",
+      "published_at": "2026-12-29T02:06:34Z",
       "sport": "football",
       "teams": [
         "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "76f57efe82e07681",
+      "title": "Gardner-Webb Bulldogs vs. Kentucky Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50905676/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T02:00:30Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia",
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "62fcd4298867cf85",
+      "title": "Notre Dame (MD) Gators vs. James Madison Dukes: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50905633/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T01:57:03Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida"
       ],
       "breaking": false
     },
@@ -67,19 +265,6 @@
       "teams": [
         "Florida"
       ],
-      "breaking": true
-    },
-    {
-      "id": "737ba01ec1a5a107",
-      "title": "Florida Tech Panthers vs. Florida Gulf Coast Eagles: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50903246/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-28T20:58:30Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida"
-      ],
       "breaking": false
     },
     {
@@ -93,7 +278,7 @@
       "teams": [
         "Ole Miss"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "9b2a8bff149271a3",
@@ -170,19 +355,6 @@
       "sport": "football",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "7b179303122902ab",
-      "title": "Sources: CB Dijon Lee Jr. to enter transfer portal after two seasons at Alabama",
-      "summary": "Former five-star sophomore cornerback Dijon Lee Jr. is planning to enter the transfer portal, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50875719/cb-dijon-lee-jr-enter-transfer-portal-two-seasons-alabama",
-      "source": "ESPN",
-      "published_at": "2026-12-25T00:40:37Z",
-      "sport": "football",
-      "teams": [
-        "Alabama"
       ],
       "breaking": false
     },
