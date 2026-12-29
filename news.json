@@ -1,11 +1,76 @@
 {
-  "updated_at": "2026-12-29T18:05:37.713095Z",
-  "checked_at": "2026-12-29T18:05:37.713095Z",
+  "updated_at": "2026-12-29T23:43:08.193623Z",
+  "checked_at": "2026-12-29T23:43:08.193623Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "b6194a3249c5a53d",
+      "title": "East Carolina Pirates vs. South Carolina Gamecocks: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50913875/full-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T22:52:38Z",
+      "sport": "football",
+      "teams": [
+        "South Carolina"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "45882450cc04edd3",
+      "title": "Best of Kirby Smart's pregame speeches with Georgia",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50913349/best-kirby-smart-pregame-speeches-georgia",
+      "source": "ESPN",
+      "published_at": "2026-12-29T22:04:54Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "48a4c2be31eb6222",
+      "title": "Spartanburg Methodist Pioneers vs. UNC Asheville Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50912883/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T21:10:56Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c29fcd643f9afdbc",
+      "title": "Texas A&M-CC Islanders vs. Houston Cougars: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50912776/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T21:03:40Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ad10504d586da386",
+      "title": "Harvard Crimson vs. Bryant Bulldogs: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50912717/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-29T20:56:06Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
     {
       "id": "b6d54c5c91306a18",
       "title": "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
@@ -55,32 +120,6 @@
       "sport": "basketball",
       "teams": [
         "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "21fd294aff29a5f6",
-      "title": "How Chris Beard's recruiting strategy uniquely strengthens Ole Miss",
-      "summary": "After capping a strong nonconference schedule with a statement win, SEC Network's Pat Bradley dissects how Beard's approach to the transfer portal benefits the No. 19 Rebels.",
-      "url": "https://www.espn.com/video/clip/_/id/50906785/how-chris-beard-recruiting-strategy-uniquely-strengthens-ole-miss",
-      "source": "ESPN",
-      "published_at": "2026-12-29T04:48:23Z",
-      "sport": "basketball",
-      "teams": [
-        "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3f342dbbb59f16f8",
-      "title": "Pat Bradley says LSU has one of college hoops most productive PGs",
-      "summary": "Bradley praises Donovan Dent's efficiency and play-making ability, ranking him amongst the top \"in all of college basketball\" as he highlights how the No. 4 Tigers impress him.",
-      "url": "https://www.espn.com/video/clip/_/id/50906771/pat-bradley-says-lsu-one-college-hoops-most-productive-pgs",
-      "source": "ESPN",
-      "published_at": "2026-12-29T04:48:05Z",
-      "sport": "basketball",
-      "teams": [
-        "LSU"
       ],
       "breaking": false
     },
