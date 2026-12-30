@@ -1,61 +1,21 @@
 {
-  "updated_at": "2026-12-30T06:38:41.363495Z",
-  "checked_at": "2026-12-30T06:38:41.363495Z",
+  "updated_at": "2026-12-30T15:14:43.431730Z",
+  "checked_at": "2026-12-30T15:14:43.431730Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "879e777c2fab7f36",
-      "title": "Yale Bulldogs vs. San Francisco Dons: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50917300/game-highlights",
+      "id": "0a03799138fbdff6",
+      "title": "Inside Georgia coach Kirby Smart's viral pregame speeches",
+      "summary": "The Bulldogs coach knows how to get his guys fired up, but initially he was anxious about speaking to the team.",
+      "url": "https://www.espn.com/college-football/story/_/id/50910456/georgia-kirby-smart-pregame-speeches",
       "source": "ESPN",
-      "published_at": "2026-12-30T05:16:09Z",
-      "sport": "basketball",
+      "published_at": "2026-12-30T12:05:09Z",
+      "sport": "football",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "26c1707cf15ed0d3",
-      "title": "Samford Bulldogs vs. Alabama Crimson Tide: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50917143/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-30T05:05:14Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama",
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "e6311eeff8120974",
-      "title": "Fresno State Bulldogs vs. UC Irvine Anteaters: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50916671/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-30T04:09:48Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "854c8b80cb167e19",
-      "title": "Alcorn State Braves vs. Vanderbilt Commodores: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50916214/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-30T03:24:52Z",
-      "sport": "basketball",
-      "teams": [
-        "Vanderbilt"
       ],
       "breaking": false
     },
@@ -190,19 +150,6 @@
       "breaking": false
     },
     {
-      "id": "7ec1659b33b1defb",
-      "title": "Ole Miss hires Texas Tech OC Mack Leftwich for same role",
-      "summary": "Ole Miss has hired Texas Tech offensive coordinator Mack Leftwich for the same role, the Rebels announced on Monday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50900883/sources-ole-miss-set-hire-texas-tech-mack-leftwich-oc",
-      "source": "ESPN",
-      "published_at": "2026-12-28T20:25:57Z",
-      "sport": "football",
-      "teams": [
-        "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
       "id": "463a935625d764ef",
       "title": "LSU continues to climb in Andy Katz's latest Power 44 rankings",
       "summary": "Top five holds, while LSU continues to climb in Andy Katz's latest Power 44 rankings. Check out Katz's newest rendition.",
@@ -225,32 +172,6 @@
       "sport": "basketball",
       "teams": [
         "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "7d0db6f833e9515d",
-      "title": "2027 March Madness men's bracket predictions: Andy Katz's first projections of the season",
-      "summary": "Check out Andy Katz's first bracket predictions of the season with Illinois, Houston, Texas and Arizona getting the No. 1 seeds.",
-      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-21/2027-march-madness-mens-bracket-predictions-andy-katzs-first-projections-season",
-      "source": "NCAA",
-      "published_at": "2026-12-21T14:10:12Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "09d9c21e9243aed5",
-      "title": "Alabama, Purdue rejoin Andy Katz's latest Power 44 rankings",
-      "summary": "The top five holds, and six newcomers join Andy Katz's latest Power 44. Check out the rankings from Katz's newest rendition.",
-      "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-21/alabama-purdue-rejoin-andy-katzs-latest-power-44-rankings",
-      "source": "NCAA",
-      "published_at": "2026-12-21T12:47:27Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama"
       ],
       "breaking": false
     }
