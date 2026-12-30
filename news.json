@@ -1,11 +1,77 @@
 {
-  "updated_at": "2026-12-29T23:43:08.193623Z",
-  "checked_at": "2026-12-29T23:43:08.193623Z",
+  "updated_at": "2026-12-30T06:38:41.363495Z",
+  "checked_at": "2026-12-30T06:38:41.363495Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "879e777c2fab7f36",
+      "title": "Yale Bulldogs vs. San Francisco Dons: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50917300/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-30T05:16:09Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "26c1707cf15ed0d3",
+      "title": "Samford Bulldogs vs. Alabama Crimson Tide: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50917143/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-30T05:05:14Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama",
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e6311eeff8120974",
+      "title": "Fresno State Bulldogs vs. UC Irvine Anteaters: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50916671/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-30T04:09:48Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "854c8b80cb167e19",
+      "title": "Alcorn State Braves vs. Vanderbilt Commodores: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50916214/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-30T03:24:52Z",
+      "sport": "basketball",
+      "teams": [
+        "Vanderbilt"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "cb5ab4bb006e40fb",
+      "title": "Sources: Kentucky's Kenny Minchey expected to enter portal, miss Music City Bowl",
+      "summary": "Kentucky quarterback Kenny Minchey is expected to enter the portal, and Notre Dame is likely to be a contender as it prepares for the likelihood CJ Carr will enter the draft, sources told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50914241/sources-kentucky-kenny-minchey-likely-miss-bowl-transfer",
+      "source": "ESPN",
+      "published_at": "2026-12-30T00:06:10Z",
+      "sport": "football",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
     {
       "id": "b6194a3249c5a53d",
       "title": "East Carolina Pirates vs. South Carolina Gamecocks: Full Highlights",
@@ -27,45 +93,6 @@
       "source": "ESPN",
       "published_at": "2026-12-29T22:04:54Z",
       "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "48a4c2be31eb6222",
-      "title": "Spartanburg Methodist Pioneers vs. UNC Asheville Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50912883/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T21:10:56Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c29fcd643f9afdbc",
-      "title": "Texas A&M-CC Islanders vs. Houston Cougars: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50912776/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T21:03:40Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ad10504d586da386",
-      "title": "Harvard Crimson vs. Bryant Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50912717/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T20:56:06Z",
-      "sport": "basketball",
       "teams": [
         "Georgia"
       ],
@@ -107,19 +134,6 @@
       "sport": "football",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "40864b86e22eb6de",
-      "title": "NCAA Bracketology: Predicting the 2027 men's March Madness field",
-      "summary": "The Longhorns remain overlooked -- but could finally change that by handling the gauntlet that is the SEC.",
-      "url": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
-      "source": "ESPN",
-      "published_at": "2026-12-29T13:12:31Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     },
@@ -182,32 +196,6 @@
       "url": "https://www.espn.com/college-football/story/_/id/50900883/sources-ole-miss-set-hire-texas-tech-mack-leftwich-oc",
       "source": "ESPN",
       "published_at": "2026-12-28T20:25:57Z",
-      "sport": "football",
-      "teams": [
-        "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "838fd2488762dc4d",
-      "title": "Sources: Mark Stoops to take over as Missouri DC as Batoon leaves for Stanford",
-      "summary": "Mark Stoops has agreed to a deal to become the new defensive coordinator at Missouri, sources said, after Corey Batoon accepted the job as Stanford's DC.",
-      "url": "https://www.espn.com/college-football/story/_/id/50893297/mark-stoops-missouri-dc-corey-batoon-stanford",
-      "source": "ESPN",
-      "published_at": "2026-12-27T21:35:32Z",
-      "sport": "football",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "40f62a6ee5c7f37c",
-      "title": "Source: Ole Miss' Austin Thomas changes mind, won't be taking UNC GM job",
-      "summary": "Ole Miss general manager Austin Thomas has changed his mind and has decided not to take the North Carolina football GM job, a source confirmed to ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50893710/ole-miss-austin-thomas-taking-unc-gm-job",
-      "source": "ESPN",
-      "published_at": "2026-12-27T20:50:34Z",
       "sport": "football",
       "teams": [
         "Ole Miss"
