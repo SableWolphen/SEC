@@ -1,11 +1,100 @@
 {
-  "updated_at": "2026-12-31T11:06:01.334519Z",
-  "checked_at": "2026-12-31T11:06:01.334519Z",
+  "updated_at": "2026-12-31T18:50:29.046067Z",
+  "checked_at": "2026-12-31T18:50:29.046067Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "7dd6b9928cf4eedb",
+      "title": "Arch Manning sidesteps future talk, says Texas ready for Rose Bowl rain",
+      "summary": "While avoiding questions on his future in the NFL or transfer portal, Texas quarterback Arch Manning said his team is prepared for the Rose Bowl weather woes.",
+      "url": "https://www.espn.com/college-football/story/_/id/50930899/arch-manning-avoids-future-talk-says-texas-ready-rain",
+      "source": "ESPN",
+      "published_at": "2026-12-31T18:49:06Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "561ccd34f8fd841e",
+      "title": "How could weather impact Texas and Wake Forest at the Rose Bowl",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50929296/how-weather-impact-texas-wake-forest-rose-bowl",
+      "source": "ESPN",
+      "published_at": "2026-12-31T18:25:56Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "deb1cc3f7d05e993",
+      "title": "Texas A&M QB Marcel Reed headed to transfer portal after rough finish to season",
+      "summary": "After a rough end to his season, Texas A&M quarterback Marcel Reed will enter the transfer portal with one year of eligibility remaining.",
+      "url": "https://www.espn.com/college-football/story/_/id/50930575/after-late-season-slide-qb-marcel-reed-headed-portal",
+      "source": "ESPN",
+      "published_at": "2026-12-31T18:21:31Z",
+      "sport": "football",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "b3920727a081c1d7",
+      "title": "Which SEC teams could make the NCAA tournament?",
+      "summary": "No one can match the SEC's record 14 bids from 2025. But if anyone can get close, it's the SEC.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50929564/sec-preview-march-madness-prediction-tiers",
+      "source": "ESPN",
+      "published_at": "2026-12-31T17:41:39Z",
+      "sport": "basketball",
+      "teams": [],
+      "breaking": false
+    },
+    {
+      "id": "bb4c0cbf37b5aa84",
+      "title": "Desmond Howard: Utah would prevail over Georgia in CFP title game",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50929743/utah-prevail-georgia-cfp-title-game",
+      "source": "ESPN",
+      "published_at": "2026-12-31T16:10:53Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "77e4e5fe61b30a10",
+      "title": "Texas' iconic win tops best moments for teams at their CFP bowl sites",
+      "summary": "For some teams, their College Football Playoff quarterfinal site brings memories their fans will never forget.",
+      "url": "https://www.espn.com/college-football/story/_/id/50924352/college-football-quarterfinals-site-notable-games",
+      "source": "ESPN",
+      "published_at": "2026-12-31T13:48:32Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2f92e51d496a20e4",
+      "title": "Rose Parade postponed, but game remains on as scheduled",
+      "summary": "The Rose Parade in Pasadena, scheduled for New Year's Day, has been postponed by organizers, who say the Rose Bowl game between Wake Forest and Texas will be played as scheduled.",
+      "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
+      "source": "ESPN",
+      "published_at": "2026-12-31T13:15:28Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
     {
       "id": "79ad60ba951dddc2",
       "title": "Tim Banks set to join Maryland as its next defensive coordinator, sources say",
@@ -16,19 +105,6 @@
       "sport": "football",
       "teams": [
         "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2f92e51d496a20e4",
-      "title": "Rose Parade postponed, but game remains on as scheduled",
-      "summary": "The Rose Parade in Pasadena, scheduled for New Year's Day, has been postponed by organizers, who say the Rose Bowl game between Wake Forest and Texas will be played as scheduled.",
-      "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
-      "source": "ESPN",
-      "published_at": "2026-12-31T03:38:10Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     },
@@ -112,32 +188,6 @@
       "breaking": false
     },
     {
-      "id": "cb5ab4bb006e40fb",
-      "title": "Sources: Kentucky's Kenny Minchey expected to enter portal, miss Music City Bowl",
-      "summary": "Kentucky quarterback Kenny Minchey is expected to enter the portal, and Notre Dame is likely to be a contender as it prepares for the likelihood CJ Carr will enter the draft, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50914241/sources-kentucky-kenny-minchey-likely-miss-bowl-transfer",
-      "source": "ESPN",
-      "published_at": "2026-12-30T18:39:17Z",
-      "sport": "football",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "0a03799138fbdff6",
-      "title": "Inside Georgia coach Kirby Smart's viral pregame speeches",
-      "summary": "The Bulldogs coach knows how to get his guys fired up, but initially he was anxious about speaking to the team.",
-      "url": "https://www.espn.com/college-football/story/_/id/50910456/georgia-kirby-smart-pregame-speeches",
-      "source": "ESPN",
-      "published_at": "2026-12-30T16:34:39Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
       "id": "5c967236af412092",
       "title": "Texas and LSU basketball programs remain perfect entering the SEC gauntlet",
       "summary": "At a combined 58-0 to open up the season, Texas and LSU each boast unblemished men's and women's programs as Baton Rouge and Austin turn their attentions to SEC play.",
@@ -152,32 +202,6 @@
       "breaking": false
     },
     {
-      "id": "b6194a3249c5a53d",
-      "title": "East Carolina Pirates vs. South Carolina Gamecocks: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50913875/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-29T22:52:38Z",
-      "sport": "football",
-      "teams": [
-        "South Carolina"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "45882450cc04edd3",
-      "title": "Best of Kirby Smart's pregame speeches with Georgia",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50913349/best-kirby-smart-pregame-speeches-georgia",
-      "source": "ESPN",
-      "published_at": "2026-12-29T22:04:54Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
       "id": "463a935625d764ef",
       "title": "LSU continues to climb in Andy Katz's latest Power 44 rankings",
       "summary": "Top five holds, while LSU continues to climb in Andy Katz's latest Power 44 rankings. Check out Katz's newest rendition.",
@@ -187,19 +211,6 @@
       "sport": "basketball",
       "teams": [
         "LSU"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b726615c90c39ee1",
-      "title": "2027 March Madness bracket predictions: Top seed lines projected on December 22",
-      "summary": "Top-seeded Illinois, Houston, Texas, and Arizona headline Andy Katz's 2027 March Madness men's basketball bracket projections from December 22, 2026.",
-      "url": "https://www.ncaa.com/video/basketball-men/2026-12-22/2027-march-madness-bracket-predictions-top-seed-lines-projected-december-22",
-      "source": "NCAA",
-      "published_at": "2026-12-22T17:05:18Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     }
