@@ -1,11 +1,275 @@
 {
-  "updated_at": "2026-12-31T18:50:29.046067Z",
-  "checked_at": "2026-12-31T18:50:29.046067Z",
+  "updated_at": "2027-01-01T00:44:00.535927Z",
+  "checked_at": "2027-01-01T00:44:00.535927Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "7fd2158890212a80",
+      "title": "USC Trojans vs. Ole Miss Rebels: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50933686/full-highlights",
+      "source": "ESPN",
+      "published_at": "2027-01-01T00:36:27Z",
+      "sport": "football",
+      "teams": [
+        "Ole Miss"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ff5f9b2213f63e9c",
+      "title": "Eastern Kentucky Colonels vs. West Florida Argonauts: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50933679/game-highlights",
+      "source": "ESPN",
+      "published_at": "2027-01-01T00:35:38Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida",
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b0afd71bca176e78",
+      "title": "Cornhuskers rally late, top Gators in ReliaQuest Bowl",
+      "summary": "Anthony Colandrea threw a 35-yard touchdown pass to Quinn Clark with 1:16 remaining as Nebraska rallied for a 22-18 victory over Florida in the ReliaQuest Bowl.",
+      "url": "https://www.espn.com/college-football/story/_/id/50932218/cornhuskers-rally-late-top-gators-reliaquest-bowl",
+      "source": "ESPN",
+      "published_at": "2027-01-01T00:13:26Z",
+      "sport": "football",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a43bfad83b976586",
+      "title": "Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50933392/game-highlights",
+      "source": "ESPN",
+      "published_at": "2027-01-01T00:03:31Z",
+      "sport": "basketball",
+      "teams": [
+        "South Carolina",
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d70811eefea50384",
+      "title": "Georgia's Rasean Dinkins available for CFP matchup vs. BYU despite arrest",
+      "summary": "Georgia safety Rasean Dinkins, who was arrested on Christmas Day on misdemeanor speeding charges, will be available vs. BYU on Friday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50933046/georgia-rasean-dinkins-available-cfp-matchup-vs-byu",
+      "source": "ESPN",
+      "published_at": "2026-12-31T23:39:53Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "7b0d7f13a073690e",
+      "title": "Southeast Missouri State Redhawks vs. Eastern Illinois Panthers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50933225/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-31T23:37:10Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5fe19299280f84d7",
+      "title": "Florida International Panthers vs. New Mexico State Aggies: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50933107/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-31T23:21:20Z",
+      "sport": "basketball",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c7d8b72c393fc698",
+      "title": "North Florida Ospreys vs. Abilene Christian Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50933103/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-31T23:20:25Z",
+      "sport": "basketball",
+      "teams": [
+        "Florida",
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "c5252102c7016d45",
+      "title": "Northern Arizona Lumberjacks vs. Weber State Wildcats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50932954/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-31T23:07:28Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ee09361c6694d32c",
+      "title": "Missouri State Bears vs. Sam Houston State Bearkats: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50932853/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-31T22:52:09Z",
+      "sport": "basketball",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ac2948b54f8a52b1",
+      "title": "West Georgia Wolves vs. Lipscomb Bisons: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50932627/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-31T22:23:29Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d3c82897c929d140",
+      "title": "Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50932595/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-31T22:17:22Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f2601d0d0de07955",
+      "title": "Gio Lopez, Wake Forest focused on CFP goals, not Jake Dickert's exit",
+      "summary": "Wake Forest QB Gio Lopez said the team has rallied around each other after the departure of coach Jake Dickert prior to the CFP quarterfinal vs. Texas.",
+      "url": "https://www.espn.com/college-football/story/_/id/50932326/gio-lopez-wake-forest-focused-cfp-not-dickert-exit",
+      "source": "ESPN",
+      "published_at": "2026-12-31T22:09:47Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1ed04349c0d5c5ef",
+      "title": "Arkansas St Red Wolves vs. James Madison Dukes: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50932341/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-31T21:43:38Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "66e54f814a43fd6c",
+      "title": "North Alabama Lions vs. Bellarmine Knights: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50932139/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-31T21:18:12Z",
+      "sport": "basketball",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ae8722dcf4d2c2ee",
+      "title": "Florida Gators vs. Nebraska Cornhuskers: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50931889/full-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-31T21:17:39Z",
+      "sport": "football",
+      "teams": [
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f12c70ac5125a5d5",
+      "title": "Florida Gulf Coast Eagles vs. Central Arkansas Bears: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50932136/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-31T21:17:00Z",
+      "sport": "basketball",
+      "teams": [
+        "Arkansas",
+        "Florida"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5676d25b180c3479",
+      "title": "BYU's Sitake hoping to match Georgia's physicality in Peach Bowl",
+      "summary": "BYU coach Kalani Sitake isn't shying away from the challenge of playing Georgia in the quarterfinals of the College Football Playoff on Friday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50931469/byu-sitake-hoping-match-georgia-physicality-peach-bowl",
+      "source": "ESPN",
+      "published_at": "2026-12-31T20:21:10Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "84f7368d5a552e63",
+      "title": "Southern Miss Golden Eagles vs. Georgia St Panthers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50931621/game-highlights",
+      "source": "ESPN",
+      "published_at": "2026-12-31T20:08:05Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "deb1cc3f7d05e993",
+      "title": "Texas A&M QB Marcel Reed headed to transfer portal after rough finish to season",
+      "summary": "After a rough end to his season, Texas A&M quarterback Marcel Reed will enter the transfer portal with one year of eligibility remaining.",
+      "url": "https://www.espn.com/college-football/story/_/id/50930575/after-late-season-slide-qb-marcel-reed-headed-portal",
+      "source": "ESPN",
+      "published_at": "2026-12-31T19:48:33Z",
+      "sport": "football",
+      "teams": [
+        "Texas A&M"
+      ],
+      "breaking": true
+    },
     {
       "id": "7dd6b9928cf4eedb",
       "title": "Arch Manning sidesteps future talk, says Texas ready for Rose Bowl rain",
@@ -30,30 +294,6 @@
       "teams": [
         "Texas"
       ],
-      "breaking": false
-    },
-    {
-      "id": "deb1cc3f7d05e993",
-      "title": "Texas A&M QB Marcel Reed headed to transfer portal after rough finish to season",
-      "summary": "After a rough end to his season, Texas A&M quarterback Marcel Reed will enter the transfer portal with one year of eligibility remaining.",
-      "url": "https://www.espn.com/college-football/story/_/id/50930575/after-late-season-slide-qb-marcel-reed-headed-portal",
-      "source": "ESPN",
-      "published_at": "2026-12-31T18:21:31Z",
-      "sport": "football",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": true
-    },
-    {
-      "id": "b3920727a081c1d7",
-      "title": "Which SEC teams could make the NCAA tournament?",
-      "summary": "No one can match the SEC's record 14 bids from 2025. But if anyone can get close, it's the SEC.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50929564/sec-preview-march-madness-prediction-tiers",
-      "source": "ESPN",
-      "published_at": "2026-12-31T17:41:39Z",
-      "sport": "basketball",
-      "teams": [],
       "breaking": false
     },
     {
@@ -109,32 +349,6 @@
       "breaking": false
     },
     {
-      "id": "c1d03d016ea80dcc",
-      "title": "Covenant Scots vs. Samford Bulldogs: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50925720/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T02:28:33Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ebb957c8d4ba48e6",
-      "title": "The Citadel Bulldogs vs. UNC Greensboro Spartans: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50925700/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T02:25:18Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
       "id": "ea3e855dfa85ba01",
       "title": "Penn State Nittany Lions vs. Kentucky Wildcats: Full Highlights",
       "summary": "",
@@ -144,46 +358,6 @@
       "sport": "football",
       "teams": [
         "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "eb47475155db419c",
-      "title": "Louisville Cardinals vs. Auburn Tigers: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50922051/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-30T22:13:33Z",
-      "sport": "football",
-      "teams": [
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "bc000abff5442389",
-      "title": "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
-      "summary": "Byrum Brown accounted for 383 yards and five TDs as No. 23 Auburn pummeled undermanned Louisville 61-17 in the Gator Bowl to end the year with a fifth consecutive victory.",
-      "url": "https://www.espn.com/college-football/story/_/id/50922213/auburn-pummels-louisville-gator-bowl-brown-big-day",
-      "source": "ESPN",
-      "published_at": "2026-12-30T20:41:33Z",
-      "sport": "football",
-      "teams": [
-        "Auburn",
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2f00a98f9827a787",
-      "title": "Saban tells McAfee how BYU can upset Georgia",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50921348/saban-tells-mcafee-how-byu-upset-georgia",
-      "source": "ESPN",
-      "published_at": "2026-12-30T18:53:08Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
       ],
       "breaking": false
     },
