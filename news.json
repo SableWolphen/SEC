@@ -1,18 +1,162 @@
 {
-  "updated_at": "2027-01-01T00:44:00.535927Z",
-  "checked_at": "2027-01-01T00:44:00.535927Z",
+  "updated_at": "2027-01-01T08:27:41.568493Z",
+  "checked_at": "2027-01-01T08:27:41.568493Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "3394887b0a339005",
+      "title": "Seven ejected in ugly Mizzou-Baylor brawl after late onside kick in Texas Bowl",
+      "summary": "Missouri and Baylor apologized after a Texas Bowl brawl in which Baylor's Micah Gifford appeared to kick a Missouri player in the head.",
+      "url": "https://www.espn.com/college-football/story/_/id/50935462/seven-ejected-missouri-baylor-brawl-texas-bowl",
+      "source": "ESPN",
+      "published_at": "2027-01-01T07:18:59Z",
+      "sport": "football",
+      "teams": [
+        "Missouri",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "659f18539886ccbd",
+      "title": "Biles, Manning detail what makes Texas dangerous to play against",
+      "summary": "As the Longhorns will face Wake Forest in the Rose Bowl, Rasheem Biles and Arch Manning explain why Texas is tough to face and how everyone has their mind on the national championship.",
+      "url": "https://www.espn.com/video/clip/_/id/50935881/biles-manning-detail-makes-texas-dangerous-play-against",
+      "source": "ESPN",
+      "published_at": "2027-01-01T06:10:55Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "eee24ceec4562727",
+      "title": "Smart, Stockton emphasize Georgia's need to be intentional against BYU",
+      "summary": "Kirby Smart and Gunner Stockton discuss the Bulldogs' focus points in practice as they explain why they must be intentional with every play against the Cougars.",
+      "url": "https://www.espn.com/video/clip/_/id/50935772/smart-stockton-emphasize-georgia-need-intentional-byu",
+      "source": "ESPN",
+      "published_at": "2027-01-01T05:44:05Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "18e9efa47f3d344d",
+      "title": "Steve Sarkisian emphasizes Texas' focus points ahead of Rose Bowl",
+      "summary": "Sarkisian emphasizes the importance of forcing their opponent to become one-dimensional as he explains why the game will ultimately be won at the line of scrimmage.",
+      "url": "https://www.espn.com/video/clip/_/id/50935752/steve-sarkisian-emphasizes-texas-focus-points-ahead-rose-bowl",
+      "source": "ESPN",
+      "published_at": "2027-01-01T05:31:40Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "1522fe84abc015d4",
+      "title": "Benjamin Watson details Georgia's mindset ahead of CFP quarterfinal",
+      "summary": "As the No. 1 Bulldogs look to get their first quarterfinal win, SEC Network's Watson joins The Paul Finebaum Show to explains how Georgia is preparing for a different outcome.",
+      "url": "https://www.espn.com/video/clip/_/id/50935473/benjamin-watson-details-georgia-mindset-ahead-cfp-quarterfinal",
+      "source": "ESPN",
+      "published_at": "2027-01-01T04:48:03Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0a717acf72c1eedd",
+      "title": "Baylor Bears vs. Missouri Tigers: Full Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50935379/full-highlights",
+      "source": "ESPN",
+      "published_at": "2027-01-01T04:30:37Z",
+      "sport": "football",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f59f3d2e2beb3134",
+      "title": "Tennessee State Tigers vs. Southern Indiana Screaming Eagles: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50935258/game-highlights",
+      "source": "ESPN",
+      "published_at": "2027-01-01T04:02:13Z",
+      "sport": "basketball",
+      "teams": [
+        "Tennessee"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "b3fd05a87037aa8b",
+      "title": "Highlighting Georgia's motivating factors ahead of matchup vs. BYU",
+      "summary": "ESPN's Holly Rowe joins The Paul Finebaum Show to elaborate on how Kirby Smart is motivating and preparing the Bulldogs for the Chick-fil-A Peach Bowl.",
+      "url": "https://www.espn.com/video/clip/_/id/50934930/highlighting-georgia-motivating-factors-ahead-matchup-vs-byu",
+      "source": "ESPN",
+      "published_at": "2027-01-01T03:16:22Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "fe3364a5f9dfb5a5",
+      "title": "How can Texas maintain its edge on the ground vs. Wake Forest?",
+      "summary": "Matt Barrie and Chase Daniel join The Paul Finebaum Show to preview the Rose Bowl and emphasize the importance of the Longhorns' run game strategy to beat the Demon Deacons.",
+      "url": "https://www.espn.com/video/clip/_/id/50934361/how-texas-maintain-edge-ground-vs-wake-forest",
+      "source": "ESPN",
+      "published_at": "2027-01-01T02:12:54Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "5c31da27b0fee5b9",
+      "title": "Texas' Justin Cryer recruits his Avengers squad at Rose Bowl Media Day",
+      "summary": "Cryer puts his Marvel fandom hat on as he describes which Avenger best suits each of his Longhorns teammates and coaches and why they would be a part of his squad.",
+      "url": "https://www.espn.com/video/clip/_/id/50934188/texas-justin-cryer-recruits-avengers-squad-rose-bowl-media-day",
+      "source": "ESPN",
+      "published_at": "2027-01-01T02:01:31Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "691fb1ba5c3dc980",
+      "title": "Western Kentucky Hilltoppers vs. Kennesaw State Owls: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50933929/game-highlights",
+      "source": "ESPN",
+      "published_at": "2027-01-01T01:21:46Z",
+      "sport": "basketball",
+      "teams": [
+        "Kentucky"
+      ],
+      "breaking": false
+    },
+    {
       "id": "7fd2158890212a80",
       "title": "USC Trojans vs. Ole Miss Rebels: Full Highlights",
       "summary": "",
       "url": "https://www.espn.com/video/clip/_/id/50933686/full-highlights",
       "source": "ESPN",
-      "published_at": "2027-01-01T00:36:27Z",
+      "published_at": "2027-01-01T00:51:02Z",
       "sport": "football",
       "teams": [
         "Ole Miss"
@@ -140,32 +284,6 @@
       "breaking": false
     },
     {
-      "id": "ac2948b54f8a52b1",
-      "title": "West Georgia Wolves vs. Lipscomb Bisons: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50932627/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T22:23:29Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d3c82897c929d140",
-      "title": "Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50932595/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T22:17:22Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
       "id": "f2601d0d0de07955",
       "title": "Gio Lopez, Wake Forest focused on CFP goals, not Jake Dickert's exit",
       "summary": "Wake Forest QB Gio Lopez said the team has rallied around each other after the departure of coach Jake Dickert prior to the CFP quarterfinal vs. Texas.",
@@ -179,32 +297,6 @@
       "breaking": false
     },
     {
-      "id": "1ed04349c0d5c5ef",
-      "title": "Arkansas St Red Wolves vs. James Madison Dukes: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50932341/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T21:43:38Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "66e54f814a43fd6c",
-      "title": "North Alabama Lions vs. Bellarmine Knights: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50932139/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T21:18:12Z",
-      "sport": "basketball",
-      "teams": [
-        "Alabama"
-      ],
-      "breaking": false
-    },
-    {
       "id": "ae8722dcf4d2c2ee",
       "title": "Florida Gators vs. Nebraska Cornhuskers: Full Highlights",
       "summary": "",
@@ -213,20 +305,6 @@
       "published_at": "2026-12-31T21:17:39Z",
       "sport": "football",
       "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f12c70ac5125a5d5",
-      "title": "Florida Gulf Coast Eagles vs. Central Arkansas Bears: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50932136/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T21:17:00Z",
-      "sport": "basketball",
-      "teams": [
-        "Arkansas",
         "Florida"
       ],
       "breaking": false
@@ -245,19 +323,6 @@
       "breaking": false
     },
     {
-      "id": "84f7368d5a552e63",
-      "title": "Southern Miss Golden Eagles vs. Georgia St Panthers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50931621/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T20:08:05Z",
-      "sport": "basketball",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
       "id": "deb1cc3f7d05e993",
       "title": "Texas A&M QB Marcel Reed headed to transfer portal after rough finish to season",
       "summary": "After a rough end to his season, Texas A&M quarterback Marcel Reed will enter the transfer portal with one year of eligibility remaining.",
@@ -268,7 +333,7 @@
       "teams": [
         "Texas A&M"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "7dd6b9928cf4eedb",
@@ -319,45 +384,6 @@
       "sport": "football",
       "teams": [
         "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2f92e51d496a20e4",
-      "title": "Rose Parade postponed, but game remains on as scheduled",
-      "summary": "The Rose Parade in Pasadena, scheduled for New Year's Day, has been postponed by organizers, who say the Rose Bowl game between Wake Forest and Texas will be played as scheduled.",
-      "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
-      "source": "ESPN",
-      "published_at": "2026-12-31T13:15:28Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "79ad60ba951dddc2",
-      "title": "Tim Banks set to join Maryland as its next defensive coordinator, sources say",
-      "summary": "Maryland is set to hire Auburn co-defensive coordinator Tim Banks as defensive coordinator under new coach Lance Taylor, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50926711/sources-maryland-set-hire-auburn-banks-next-dc",
-      "source": "ESPN",
-      "published_at": "2026-12-31T05:13:53Z",
-      "sport": "football",
-      "teams": [
-        "Auburn"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ea3e855dfa85ba01",
-      "title": "Penn State Nittany Lions vs. Kentucky Wildcats: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50924254/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T01:13:13Z",
-      "sport": "football",
-      "teams": [
-        "Kentucky"
       ],
       "breaking": false
     },
