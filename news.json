@@ -1,18 +1,83 @@
 {
-  "updated_at": "2027-01-01T08:27:41.568493Z",
-  "checked_at": "2027-01-01T08:27:41.568493Z",
+  "updated_at": "2027-01-01T17:30:11.424030Z",
+  "checked_at": "2027-01-01T17:30:11.424030Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "9b2a8bff149271a3",
+      "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
+      "summary": "Odds and FPI predictions for the quarterfinal round of the CFP.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
+      "source": "ESPN",
+      "published_at": "2027-01-01T16:18:20Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2c42471ef9e12f5f",
+      "title": "Finebaum: Arch Manning doesn't have to be 'Superman' for Texas vs. Wake Forest",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50938374/arch-manning-superman-texas-vs-wake-forest",
+      "source": "ESPN",
+      "published_at": "2027-01-01T15:50:17Z",
+      "sport": "football",
+      "teams": [
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "079eba06e0baf758",
+      "title": "Alabama offensive lineman Michael Carroll entering transfer portal",
+      "summary": "Alabama offensive lineman Michael Carroll is entering the transfer portal, with a social media message in which he said he was grateful for \"the opportunity to wear the crimson and white.\"",
+      "url": "https://www.espn.com/college-football/story/_/id/50938192/alabama-offensive-lineman-michael-carroll-entering-transfer-portal",
+      "source": "ESPN",
+      "published_at": "2027-01-01T15:16:55Z",
+      "sport": "football",
+      "teams": [
+        "Alabama"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "f30c0e34293d6cf2",
+      "title": "Herbstreit's dog Peter crashes his BYU-Georgia analysis",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50937921/herbstre-dog-peter-crashes-byu-georgia-analysis",
+      "source": "ESPN",
+      "published_at": "2027-01-01T14:25:41Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "a586fc3eca85e830",
+      "title": "DT Will Echoles declares for NFL draft, tells Ole Miss 'I hope I have made y'all proud'",
+      "summary": "Ole Miss defensive tackle Will Echoles declared for the NFL draft following the Rebels' bowl win over USC.",
+      "url": "https://www.espn.com/college-football/story/_/id/50937822/ole-miss-defensive-tackle-echoles-declares-nfl-draft",
+      "source": "ESPN",
+      "published_at": "2027-01-01T13:35:36Z",
+      "sport": "football",
+      "teams": [
+        "Ole Miss"
+      ],
+      "breaking": false
+    },
+    {
       "id": "3394887b0a339005",
-      "title": "Seven ejected in ugly Mizzou-Baylor brawl after late onside kick in Texas Bowl",
+      "title": "Eight ejected in ugly Mizzou-Baylor brawl after late onside kick in Texas Bowl",
       "summary": "Missouri and Baylor apologized after a Texas Bowl brawl in which Baylor's Micah Gifford appeared to kick a Missouri player in the head.",
       "url": "https://www.espn.com/college-football/story/_/id/50935462/seven-ejected-missouri-baylor-brawl-texas-bowl",
       "source": "ESPN",
-      "published_at": "2027-01-01T07:18:59Z",
+      "published_at": "2027-01-01T12:49:14Z",
       "sport": "football",
       "teams": [
         "Missouri",
@@ -86,19 +151,6 @@
       "breaking": false
     },
     {
-      "id": "f59f3d2e2beb3134",
-      "title": "Tennessee State Tigers vs. Southern Indiana Screaming Eagles: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50935258/game-highlights",
-      "source": "ESPN",
-      "published_at": "2027-01-01T04:02:13Z",
-      "sport": "basketball",
-      "teams": [
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
       "id": "b3fd05a87037aa8b",
       "title": "Highlighting Georgia's motivating factors ahead of matchup vs. BYU",
       "summary": "ESPN's Holly Rowe joins The Paul Finebaum Show to elaborate on how Kirby Smart is motivating and preparing the Bulldogs for the Chick-fil-A Peach Bowl.",
@@ -138,19 +190,6 @@
       "breaking": false
     },
     {
-      "id": "691fb1ba5c3dc980",
-      "title": "Western Kentucky Hilltoppers vs. Kennesaw State Owls: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50933929/game-highlights",
-      "source": "ESPN",
-      "published_at": "2027-01-01T01:21:46Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
       "id": "7fd2158890212a80",
       "title": "USC Trojans vs. Ole Miss Rebels: Full Highlights",
       "summary": "",
@@ -160,20 +199,6 @@
       "sport": "football",
       "teams": [
         "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ff5f9b2213f63e9c",
-      "title": "Eastern Kentucky Colonels vs. West Florida Argonauts: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50933679/game-highlights",
-      "source": "ESPN",
-      "published_at": "2027-01-01T00:35:38Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida",
-        "Kentucky"
       ],
       "breaking": false
     },
@@ -191,20 +216,6 @@
       "breaking": false
     },
     {
-      "id": "a43bfad83b976586",
-      "title": "Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50933392/game-highlights",
-      "source": "ESPN",
-      "published_at": "2027-01-01T00:03:31Z",
-      "sport": "basketball",
-      "teams": [
-        "South Carolina",
-        "Tennessee"
-      ],
-      "breaking": false
-    },
-    {
       "id": "d70811eefea50384",
       "title": "Georgia's Rasean Dinkins available for CFP matchup vs. BYU despite arrest",
       "summary": "Georgia safety Rasean Dinkins, who was arrested on Christmas Day on misdemeanor speeding charges, will be available vs. BYU on Friday.",
@@ -214,72 +225,6 @@
       "sport": "football",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "7b0d7f13a073690e",
-      "title": "Southeast Missouri State Redhawks vs. Eastern Illinois Panthers: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50933225/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T23:37:10Z",
-      "sport": "basketball",
-      "teams": [
-        "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "5fe19299280f84d7",
-      "title": "Florida International Panthers vs. New Mexico State Aggies: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50933107/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T23:21:20Z",
-      "sport": "basketball",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c7d8b72c393fc698",
-      "title": "North Florida Ospreys vs. Abilene Christian Wildcats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50933103/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T23:20:25Z",
-      "sport": "basketball",
-      "teams": [
-        "Florida",
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "c5252102c7016d45",
-      "title": "Northern Arizona Lumberjacks vs. Weber State Wildcats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50932954/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T23:07:28Z",
-      "sport": "basketball",
-      "teams": [
-        "Kentucky"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ee09361c6694d32c",
-      "title": "Missouri State Bears vs. Sam Houston State Bearkats: Game Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50932853/game-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T22:52:09Z",
-      "sport": "basketball",
-      "teams": [
-        "Missouri"
       ],
       "breaking": false
     },
@@ -323,64 +268,12 @@
       "breaking": false
     },
     {
-      "id": "deb1cc3f7d05e993",
-      "title": "Texas A&M QB Marcel Reed headed to transfer portal after rough finish to season",
-      "summary": "After a rough end to his season, Texas A&M quarterback Marcel Reed will enter the transfer portal with one year of eligibility remaining.",
-      "url": "https://www.espn.com/college-football/story/_/id/50930575/after-late-season-slide-qb-marcel-reed-headed-portal",
-      "source": "ESPN",
-      "published_at": "2026-12-31T19:48:33Z",
-      "sport": "football",
-      "teams": [
-        "Texas A&M"
-      ],
-      "breaking": false
-    },
-    {
       "id": "7dd6b9928cf4eedb",
       "title": "Arch Manning sidesteps future talk, says Texas ready for Rose Bowl rain",
       "summary": "While avoiding questions on his future in the NFL or transfer portal, Texas quarterback Arch Manning said his team is prepared for the Rose Bowl weather woes.",
       "url": "https://www.espn.com/college-football/story/_/id/50930899/arch-manning-avoids-future-talk-says-texas-ready-rain",
       "source": "ESPN",
       "published_at": "2026-12-31T18:49:06Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "561ccd34f8fd841e",
-      "title": "How could weather impact Texas and Wake Forest at the Rose Bowl",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50929296/how-weather-impact-texas-wake-forest-rose-bowl",
-      "source": "ESPN",
-      "published_at": "2026-12-31T18:25:56Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "bb4c0cbf37b5aa84",
-      "title": "Desmond Howard: Utah would prevail over Georgia in CFP title game",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50929743/utah-prevail-georgia-cfp-title-game",
-      "source": "ESPN",
-      "published_at": "2026-12-31T16:10:53Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "77e4e5fe61b30a10",
-      "title": "Texas' iconic win tops best moments for teams at their CFP bowl sites",
-      "summary": "For some teams, their College Football Playoff quarterfinal site brings memories their fans will never forget.",
-      "url": "https://www.espn.com/college-football/story/_/id/50924352/college-football-quarterfinals-site-notable-games",
-      "source": "ESPN",
-      "published_at": "2026-12-31T13:48:32Z",
       "sport": "football",
       "teams": [
         "Texas"
