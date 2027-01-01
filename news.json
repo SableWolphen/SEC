@@ -1,44 +1,31 @@
 {
-  "updated_at": "2027-01-01T17:30:11.424030Z",
-  "checked_at": "2027-01-01T17:30:11.424030Z",
+  "updated_at": "2027-01-01T23:45:40.620774Z",
+  "checked_at": "2027-01-01T23:45:40.620774Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
-      "id": "9b2a8bff149271a3",
-      "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-      "summary": "Odds and FPI predictions for the quarterfinal round of the CFP.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
+      "id": "c0e59dda1bc467c1",
+      "title": "Drake Bulldogs vs. Murray State Racers: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50941087/game-highlights",
       "source": "ESPN",
-      "published_at": "2027-01-01T16:18:20Z",
-      "sport": "football",
+      "published_at": "2027-01-01T23:03:40Z",
+      "sport": "basketball",
       "teams": [
         "Georgia"
       ],
       "breaking": false
     },
     {
-      "id": "2c42471ef9e12f5f",
-      "title": "Finebaum: Arch Manning doesn't have to be 'Superman' for Texas vs. Wake Forest",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50938374/arch-manning-superman-texas-vs-wake-forest",
-      "source": "ESPN",
-      "published_at": "2027-01-01T15:50:17Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
       "id": "079eba06e0baf758",
-      "title": "Alabama offensive lineman Michael Carroll entering transfer portal",
-      "summary": "Alabama offensive lineman Michael Carroll is entering the transfer portal, with a social media message in which he said he was grateful for \"the opportunity to wear the crimson and white.\"",
+      "title": "Trio of Alabama offensive lineman starters entering transfer portal",
+      "summary": "Alabama's offensive line is once again facing a rebuilding effort, as three starters -- left guard William Sanders, right guard Michael Carroll and right tackle Jayvin James -- are entering the transfer portal.",
       "url": "https://www.espn.com/college-football/story/_/id/50938192/alabama-offensive-lineman-michael-carroll-entering-transfer-portal",
       "source": "ESPN",
-      "published_at": "2027-01-01T15:16:55Z",
+      "published_at": "2027-01-01T22:00:08Z",
       "sport": "football",
       "teams": [
         "Alabama"
@@ -46,12 +33,52 @@
       "breaking": true
     },
     {
-      "id": "f30c0e34293d6cf2",
-      "title": "Herbstreit's dog Peter crashes his BYU-Georgia analysis",
+      "id": "c520c1eed967aa1e",
+      "title": "Gardner-Webb Bulldogs vs. Winthrop Eagles: Game Highlights",
       "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50937921/herbstre-dog-peter-crashes-byu-georgia-analysis",
+      "url": "https://www.espn.com/video/clip/_/id/50940353/game-highlights",
       "source": "ESPN",
-      "published_at": "2027-01-01T14:25:41Z",
+      "published_at": "2027-01-01T21:22:03Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "43bd7aa2f8d69a71",
+      "title": "UNC Asheville Bulldogs vs. South Carolina Upstate Spartans: Game Highlights",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50940200/game-highlights",
+      "source": "ESPN",
+      "published_at": "2027-01-01T20:59:10Z",
+      "sport": "basketball",
+      "teams": [
+        "Georgia",
+        "South Carolina"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "ba6d1ee6528aa2ff",
+      "title": "Baylor's Micah Gifford sorry for brawl role; safety to enter portal, sources say",
+      "summary": "Baylor's Micah Gifford posted an apology after he was seen appearing to kick Missouri wide receiver Shaun Terry II in the head during a bowl brawl, as sources say the safety is entering the transfer portal.",
+      "url": "https://www.espn.com/college-football/story/_/id/50939551/baylor-micah-gifford-apologizes-role-brawl",
+      "source": "ESPN",
+      "published_at": "2027-01-01T20:24:56Z",
+      "sport": "football",
+      "teams": [
+        "Missouri"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9b2a8bff149271a3",
+      "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
+      "summary": "Odds and FPI predictions for the quarterfinal round of the CFP.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
+      "source": "ESPN",
+      "published_at": "2027-01-01T19:01:37Z",
       "sport": "football",
       "teams": [
         "Georgia"
@@ -199,84 +226,6 @@
       "sport": "football",
       "teams": [
         "Ole Miss"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b0afd71bca176e78",
-      "title": "Cornhuskers rally late, top Gators in ReliaQuest Bowl",
-      "summary": "Anthony Colandrea threw a 35-yard touchdown pass to Quinn Clark with 1:16 remaining as Nebraska rallied for a 22-18 victory over Florida in the ReliaQuest Bowl.",
-      "url": "https://www.espn.com/college-football/story/_/id/50932218/cornhuskers-rally-late-top-gators-reliaquest-bowl",
-      "source": "ESPN",
-      "published_at": "2027-01-01T00:13:26Z",
-      "sport": "football",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "d70811eefea50384",
-      "title": "Georgia's Rasean Dinkins available for CFP matchup vs. BYU despite arrest",
-      "summary": "Georgia safety Rasean Dinkins, who was arrested on Christmas Day on misdemeanor speeding charges, will be available vs. BYU on Friday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50933046/georgia-rasean-dinkins-available-cfp-matchup-vs-byu",
-      "source": "ESPN",
-      "published_at": "2026-12-31T23:39:53Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "f2601d0d0de07955",
-      "title": "Gio Lopez, Wake Forest focused on CFP goals, not Jake Dickert's exit",
-      "summary": "Wake Forest QB Gio Lopez said the team has rallied around each other after the departure of coach Jake Dickert prior to the CFP quarterfinal vs. Texas.",
-      "url": "https://www.espn.com/college-football/story/_/id/50932326/gio-lopez-wake-forest-focused-cfp-not-dickert-exit",
-      "source": "ESPN",
-      "published_at": "2026-12-31T22:09:47Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ae8722dcf4d2c2ee",
-      "title": "Florida Gators vs. Nebraska Cornhuskers: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50931889/full-highlights",
-      "source": "ESPN",
-      "published_at": "2026-12-31T21:17:39Z",
-      "sport": "football",
-      "teams": [
-        "Florida"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "5676d25b180c3479",
-      "title": "BYU's Sitake hoping to match Georgia's physicality in Peach Bowl",
-      "summary": "BYU coach Kalani Sitake isn't shying away from the challenge of playing Georgia in the quarterfinals of the College Football Playoff on Friday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50931469/byu-sitake-hoping-match-georgia-physicality-peach-bowl",
-      "source": "ESPN",
-      "published_at": "2026-12-31T20:21:10Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "7dd6b9928cf4eedb",
-      "title": "Arch Manning sidesteps future talk, says Texas ready for Rose Bowl rain",
-      "summary": "While avoiding questions on his future in the NFL or transfer portal, Texas quarterback Arch Manning said his team is prepared for the Rose Bowl weather woes.",
-      "url": "https://www.espn.com/college-football/story/_/id/50930899/arch-manning-avoids-future-talk-says-texas-ready-rain",
-      "source": "ESPN",
-      "published_at": "2026-12-31T18:49:06Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
       ],
       "breaking": false
     },
