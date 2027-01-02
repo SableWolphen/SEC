@@ -1,11 +1,77 @@
 {
-  "updated_at": "2027-01-01T23:45:40.620774Z",
-  "checked_at": "2027-01-01T23:45:40.620774Z",
+  "updated_at": "2027-01-02T06:32:27.238365Z",
+  "checked_at": "2027-01-02T06:32:27.238365Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
+    {
+      "id": "82ea114f20682022",
+      "title": "Georgia's Rasean Dinkins acknowledges CFP handcuffs celebration in poor taste",
+      "summary": "Georgia safety Rasean Dinkins acknowledged after Friday's Peach Bowl win that he erred in making a handcuffs celebration following a first-half INT.",
+      "url": "https://www.espn.com/college-football/story/_/id/50942302/georgia-rasean-dinkins-handcuffs-celebration-was-dumb",
+      "source": "ESPN",
+      "published_at": "2027-01-02T06:14:44Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "2767f6789e64de88",
+      "title": "Georgia believes Elijah Griffin's injury significant, but further testing needed",
+      "summary": "Top-seeded Georgia is bracing for playing the rest of the postseason without star defensive lineman Elijah Griffin, who left the Bulldogs' 31-15 victory over BYU in the Peach Bowl with a lower-body injury in…",
+      "url": "https://www.espn.com/college-football/story/_/id/50942123/sources-georgia-elijah-griffin-suffers-season-ending-injury",
+      "source": "ESPN",
+      "published_at": "2027-01-02T03:21:36Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": true
+    },
+    {
+      "id": "8cb66cc1dfe2a40e",
+      "title": "Georgia defense dominates Bear Bachmeier, BYU to reach CFP semifinals",
+      "summary": "Chris Cole recovered a blocked punt in the end zone, Gunner Stockton passed for two touchdowns and No. 1 Georgia dominated BYU to reach the CFP semifinals.",
+      "url": "https://www.espn.com/college-football/story/_/id/50941876/gunner-stockton-no-1-georgia-rout-byu-reach-cfp-semis",
+      "source": "ESPN",
+      "published_at": "2027-01-02T03:21:21Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "85b829df267ce3cf",
+      "title": "Backup QB Tramell Jones among three Gators heading to portal",
+      "summary": "Florida QB Tramell Jones Jr., who started two games and won at Texas, said he plans to transfer. CB Cormani McClain and DE Kam James are also entering the portal.",
+      "url": "https://www.espn.com/college-football/story/_/id/50941592/backup-qb-tramell-jones-three-gators-portal",
+      "source": "ESPN",
+      "published_at": "2027-01-02T00:56:39Z",
+      "sport": "football",
+      "teams": [
+        "Florida",
+        "Texas"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "d08731406c26b6ea",
+      "title": "Georgia rolls past BYU to win Peach Bowl, advance in CFP",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50941634/georgia-rolls-byu-win-peach-bowl-advance-cfp",
+      "source": "ESPN",
+      "published_at": "2027-01-02T00:55:49Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
     {
       "id": "c0e59dda1bc467c1",
       "title": "Drake Bulldogs vs. Murray State Racers: Game Highlights",
@@ -30,7 +96,7 @@
       "teams": [
         "Alabama"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "c520c1eed967aa1e",
@@ -187,45 +253,6 @@
       "sport": "football",
       "teams": [
         "Georgia"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "fe3364a5f9dfb5a5",
-      "title": "How can Texas maintain its edge on the ground vs. Wake Forest?",
-      "summary": "Matt Barrie and Chase Daniel join The Paul Finebaum Show to preview the Rose Bowl and emphasize the importance of the Longhorns' run game strategy to beat the Demon Deacons.",
-      "url": "https://www.espn.com/video/clip/_/id/50934361/how-texas-maintain-edge-ground-vs-wake-forest",
-      "source": "ESPN",
-      "published_at": "2027-01-01T02:12:54Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "5c31da27b0fee5b9",
-      "title": "Texas' Justin Cryer recruits his Avengers squad at Rose Bowl Media Day",
-      "summary": "Cryer puts his Marvel fandom hat on as he describes which Avenger best suits each of his Longhorns teammates and coaches and why they would be a part of his squad.",
-      "url": "https://www.espn.com/video/clip/_/id/50934188/texas-justin-cryer-recruits-avengers-squad-rose-bowl-media-day",
-      "source": "ESPN",
-      "published_at": "2027-01-01T02:01:31Z",
-      "sport": "football",
-      "teams": [
-        "Texas"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "7fd2158890212a80",
-      "title": "USC Trojans vs. Ole Miss Rebels: Full Highlights",
-      "summary": "",
-      "url": "https://www.espn.com/video/clip/_/id/50933686/full-highlights",
-      "source": "ESPN",
-      "published_at": "2027-01-01T00:51:02Z",
-      "sport": "football",
-      "teams": [
-        "Ole Miss"
       ],
       "breaking": false
     },
