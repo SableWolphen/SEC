@@ -1,18 +1,31 @@
 {
-  "updated_at": "2027-01-02T06:32:27.238365Z",
-  "checked_at": "2027-01-02T06:32:27.238365Z",
+  "updated_at": "2027-01-02T14:35:38.686633Z",
+  "checked_at": "2027-01-02T14:35:38.686633Z",
   "sources": [
     "NCAA",
     "ESPN"
   ],
   "articles": [
     {
+      "id": "b854605ce71afcf5",
+      "title": "Finebaum: Georgia 'makes boring look good'",
+      "summary": "",
+      "url": "https://www.espn.com/video/clip/_/id/50944764/georgia-makes-boring-look-good",
+      "source": "ESPN",
+      "published_at": "2027-01-02T14:01:00Z",
+      "sport": "football",
+      "teams": [
+        "Georgia"
+      ],
+      "breaking": false
+    },
+    {
       "id": "82ea114f20682022",
-      "title": "Georgia's Rasean Dinkins acknowledges CFP handcuffs celebration in poor taste",
+      "title": "Georgia's Rasean Dinkins admits CFP handcuffs celebration in poor taste",
       "summary": "Georgia safety Rasean Dinkins acknowledged after Friday's Peach Bowl win that he erred in making a handcuffs celebration following a first-half INT.",
       "url": "https://www.espn.com/college-football/story/_/id/50942302/georgia-rasean-dinkins-handcuffs-celebration-was-dumb",
       "source": "ESPN",
-      "published_at": "2027-01-02T06:14:44Z",
+      "published_at": "2027-01-02T13:14:47Z",
       "sport": "football",
       "teams": [
         "Georgia"
@@ -30,7 +43,7 @@
       "teams": [
         "Georgia"
       ],
-      "breaking": true
+      "breaking": false
     },
     {
       "id": "8cb66cc1dfe2a40e",
@@ -240,19 +253,6 @@
       "sport": "football",
       "teams": [
         "Missouri"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b3fd05a87037aa8b",
-      "title": "Highlighting Georgia's motivating factors ahead of matchup vs. BYU",
-      "summary": "ESPN's Holly Rowe joins The Paul Finebaum Show to elaborate on how Kirby Smart is motivating and preparing the Bulldogs for the Chick-fil-A Peach Bowl.",
-      "url": "https://www.espn.com/video/clip/_/id/50934930/highlighting-georgia-motivating-factors-ahead-matchup-vs-byu",
-      "source": "ESPN",
-      "published_at": "2027-01-01T03:16:22Z",
-      "sport": "football",
-      "teams": [
-        "Georgia"
       ],
       "breaking": false
     },
